@@ -1,4 +1,4 @@
-//===== rAthena Script =======================================
+﻿//===== rAthena Script =======================================
 //= Umbala Town script
 //===== By: ==================================================
 //= jAthena (1.0) Fusion Dev Team (1.1) Muad Dib (1.2) Darkchild (1.3)
@@ -24,288 +24,257 @@
 //= 2.1 Updated to Aegis 10.3 standards. [L0ne_W0lf]
 //============================================================
 
-comodo,170,137,7	script	La Ed#um	84,{
+comodo,170,137,7	script	拉艾德#um	4_M_02,{
 	end;
 }
 
-comodo,171,137,1	script	Haith#um	92,{
-	mes "[La Ed]";
-	mes "There MUST be a treasure hidden in that place!";
+comodo,171,137,1	script	黑伊司#um	4_F_03,{
+	mes "[拉艾德]";
+	mes "一定是藏有驚人的寶物啊!";
 	next;
-	mes "[Haith]";
-	mes "If we find it, people will no longer think we're losers~!!";
+	mes "[黑伊司]";
+	mes "找到寶物的話, 一直以來把我們當笨蛋二人組看待的那些人, 也會消失吧!!";
 	next;
-	mes "[La Ed]";
-	mes "Finally!";
+	mes "[拉艾德]";
+	mes "終於!";
 	next;
-	mes "[Haith]";
-	mes "Let's go find that treasure!";
+	mes "[黑伊司]";
+	mes "我們也來去尋找寶物吧!";
 	next;
-	mes "[La Ed]";
-	mes "Let's do it~ !!";
+	mes "[拉艾德]";
+	mes "說幹就幹~ !!";
 	emotion ET_KIK;
 	next;
-	mes "[Haith]";
-	mes "................";
+	mes "[拉艾德]";
+	mes "............";
 	next;
-	mes "[La Ed]";
-	mes "By the way...do you think he";
-	mes "would tell us about such a";
-	mes "great treasure so easily?";
+	mes "[拉艾德]";
+	mes "話說回來...你覺得他";
+	mes "會輕易的開口嗎?";
+	mes "應該沒呢?簡單.";
 	emotion ET_SCRATCH;
-	emotion ET_SCRATCH, getnpcid(0, "La Ed#um");
+	emotion ET_SCRATCH, getnpcid(0, "拉艾德#um");
 	next;
-	select("Hm? What treasure?");
-	mes "[La Ed]";
-	mes "Wha--?! when did you start listening to us?!";
+	select("唔? 寶物?");
+	mes "[拉艾德]";
+	mes "啊, 你從什?時候開始聽的啊?!";
 	next;
-	mes "[Haith]";
-	mes "Huh...seems like you wanna know";
-	mes "more about the treasure. Well,";
-	mes "this information doesn't come cheap...";
+	mes "[黑伊司]";
+	mes "呵喔, 你也想要聽有關寶物的事情啊?";
+	mes "當然你也是冒險家的話, 應該知道對重要的東西,";
+	mes "總是需要妥當的補償吧?";
 	emotion ET_KIK;
 	next;
-	mes "[La Ed]";
-	mes "Plus, we'll need a little";
-	mes "a little something in case";
-	mes "*cough!* ^555555we don't find";
-	mes "anything at all.^000000";
+	mes "[拉艾德]";
+	mes "看來, 我們需要小心";
+	mes "小心再小心一些";
+	mes "*日!* ^555555沒有";
+	mes "可疑的人物了.^000000";
 	next;
-	mes "[La Ed, Haith]";
-	mes "If you pay us 1,000 zeny, we will tell you!";
+	mes "[拉艾德, 黑伊司]";
+	mes "給我1000金幣的話, 我會告訴你的!";
 	emotion ET_KIK;
-	emotion ET_KIK, getnpcid(0, "La Ed#um");
+	emotion ET_KIK, getnpcid(0, "拉艾德#um");
 	next;
-	if (select("Pay 1,000 zeny:Refuse to pay") == 1) {
-		if (Zeny > 999) {
-			set Zeny, Zeny-1000;
-			mes "[Haith]";
-			mes "Hahahaha! You the man!";
+	if (select("付1000金幣給他:不付給他") == 1) {
+		if(Zeny > 999) {
+			set Zeny, Zeny - 1000;
+			mes "[黑伊司]";
+			mes "呼呼 蠻懂事的家夥嘛!";
 			next;
-			mes "[La Ed]";
-			mes "Okay, not too long ago, a famous";
-			mes "adventurer named Niels came back from his travels.";
+			mes "[拉艾德]";
+			mes "..老實說, 不久前在這個地方, ";
+			mes "有位著名的冒險家尼爾斯結束旅行回來. ";
 			next;
-			mes "[Haith]";
-			mes "*Whispers*";
-			mes "^555555He brought a big box with him.^000000";
+			mes "[黑伊司]";
+			mes "輕聲細語";
+			mes "^555555兩手抱著大箱子回來了.^000000 ";
 			next;
-			mes "[La Ed]";
-			mes "Also, he came back in the middle";
-			mes "of the night without telling";
-			mes "anyone. So, of course he's got";
-			mes "some secret, don't you think?";
+			mes "[拉艾德]";
+			mes "在半夜偷偷回來,";
+			mes "一定是怕被別人?現吧?";
+			mes "肯定沒好事!";
+			mes "你怎?看?";
 			next;
-			mes "[Haith]";
-			mes "What could be inside that box~?";
-			mes "It just has to be treasure!!";
+			mes "[黑伊司]";
+			mes "大箱子里所裝的寶貴東西~...";
+			mes "除了寶物外還有別的嗎?!!";
 			next;
-			mes "[La Ed]";
-			mes "So! We decided to go on a journey to find treasure of our own-!!";
+			mes "[拉艾德]";
+			mes "所以說我們也要去尋找寶物-!!";
 			next;
-			mes "[Haith]";
-			mes "The problem is, we are not sure";
-			mes "whether or not Niels would tell";
-			mes "us the location of where he";
-			mes "found the treasure...";
+			mes "[黑伊司]";
+			mes "可是問題是, ";
+			mes "尼爾斯真的會輕易的告訴我們, ";
+			mes "寶物的所在地點嗎..";
+			mes "你怎?看?";
 			emotion ET_SCRATCH;
 			next;
-			mes "[La Ed]";
-			mes "Because Niels always treat us like";
-			mes "we're stupid!! Bah~!!";
+			mes "[拉艾德]";
+			mes "尼爾斯平時都把我們當笨蛋看待!!";
+			mes "哼-!!";
 			next;
-			select("Where is this Niels person?");
-			mes "[La Ed]";
-			mes "He's staying at the northern part";
-			mes "of this village.";
+			menu "那個叫尼爾斯的人在哪里呢?",-;
+			mes "[拉艾德]";
+			mes "他居住在村落的北邊";
+			mes "就在這個村.";
 			next;
-			mes "[Haith]";
-			mes "Since we gave you good information,";
-			mes "we expect that you pay us back!";
+			mes "[黑伊司]";
+			mes "我告訴你有利的情報了, 如果你也得知了什?情報也得告訴我, ";
+			mes "這才是人之常情啊!";
 			next;
-			mes "[La Ed, Haith]";
-			mes "Good luck!";
+			mes "[拉艾德、黑伊司]";
+			mes "那?祝你好運了!";
 			close;
 		}
-		mes "[La Ed]";
-		mes "Oh well~! If you don't have the money, then we can't give you the information~";
+		mes "[拉艾德]";
+		mes "嗨, 你沒錢啊";
 		close;
 	}
 	mes "[Haith]";
-	mes "Bah! Whatever~";
+	mes "哼! 不要就算了~";
 	emotion ET_SCRATCH;
-	emotion ET_SCRATCH, getnpcid(0, "La Ed#um");
+	emotion ET_SCRATCH;
 	close;
 }
 
-cmd_in01,175,120,3	script	Iriya#um	69,{
-	mes "[Iriya]";
-	mes "Mr. Niels is at the table in the";
-	mes "corner. He has many interesting";
-	mes "stories about the world.";
+cmd_in01,175,120,3	script	伊立亞#um	1_F_04,{
+	mes "[伊立亞]";
+	mes "位在那角落桌的那位是, 冒險家尼爾斯, ";
+	mes "他會到處旅遊而且會講一些有趣的話";
 	next;
-	mes "[Iriya]";
-	mes "I am not sure where he has been";
-	mes "this time. He just laughs and";
-	mes "says 'I don't think I am fit";
-	mes "for this teaching job.'";
+	mes "[伊立亞]";
+	mes "這次到底去哪回來了呢, ";
+	mes "他只是呵呵的笑著說";
+	mes "- 我果然不適合當老師的樣子 -";
 	next;
-	mes "[Iriya]";
-	mes "In the meantime, people keep";
-	mes "visiting Mr. Niels... and I";
-	mes "can't help but wonder...";
-	mes "Where has he gone?";
+	mes "[伊立亞]";
+	mes "人們又一直來找尼爾斯..";
+	mes "到底是去哪里回來了呢?";
 	close;
 }
 
-cmd_in01,164,115,1	script	Niels#um	731,{
-	mes "[Niels]";
-	mes "Hmm? What's that look for?";
-	mes "Ah~ You must of heard the rumors";
-	mes "of me finding some kind of";
-	mes "treasure. Yeah, that's understandable...";
+cmd_in01,164,115,1	script	尼爾斯#um	4_M_JOB_BLACKSMITH,{
+	mes "[尼爾斯]";
+	mes "...呵呵? 什?";
+	mes "喔- 你也是聽到謠言而跑來的笨蛋嗎?";
+	mes "也不能太勉強吧. . .喀喀";
 	next;
-	mes "[Niels]";
-	mes "Well, those rumors of me stumbling";
-	mes "on some wonderful treasure is";
-	mes "just the result of overactive";
-	mes "imaginations. All I've found";
-	mes "was a little something to add";
-	mes "to my collection.";
+	mes "[尼爾斯]";
+	mes "說什?世上最好的寶物那類的話, ";
+	mes "那只是從人們的誤解而引起的, ";
+	mes "應該不是寶物而只是我的收集品吧~";
 	next;
-	mes "[Niels]";
-	mes "But...since I've proven to myself";
-	mes "that 'it' actually exists by";
-	mes "seeing it with my own eyes,";
-	mes "to me, what I've obtained is a";
-	mes "valuable treasure.";
+	mes "[尼爾斯]";
+	mes "也對... '假如那個是'";
+	mes "實際上真的存在的事實, ";
+	mes "也許只要用我雙眼確認而已, 就像是得到了值錢的寶石一樣, ";
 	next;
-	mes "[Niels]";
-	mes "This village of Comodo!";
-	mes "Don't you think the caves are too";
-	mes "small and narrow for some reason?";
+	mes "[尼爾斯]";
+	mes "這里這克魔島村落!";
+	mes "不覺得它的洞穴有點過份的小嗎?";
 	next;
-	mes "[Niels]";
-	mes "So I was thinking about it...";
-	mes "And I came to the conclusion that";
-	mes "there should be something hidden";
-	mes "inside the cave...";
+	mes "[尼爾斯]";
+	mes "所以我想過了..";
+	mes "一定是有什?東西藏在里面..";
 	next;
-	mes "[Niels]";
-	mes "And then!";
-	mes "I finally found it.";
-	mes "The patch to 'the place'";
-	mes "that no one has ever found!";
+	mes "[尼爾斯]";
+	mes "然後呢 !";
+	mes "就終於找到了, ";
+	mes "直到目前還沒找到的, 通往'那里'的路!";
 	next;
-	mes "[Niels]";
-	mes "................";
+	mes "[尼爾斯]";
+	mes "............";
 	next;
-	mes "[Niels]";
-	mes ".......Hm?";
+	mes "[尼爾斯]";
+	mes "......什?呢?";
 	next;
-	mes "[Niels]";
-	mes "I was expecting a spectacular and";
-	mes "rather dramatic sound effect";
-	mes "for my declaration!";
-	mes "Eh, oh well...";
+	mes "[尼爾斯]";
+	mes "這時候應該要來點 '咚咚' 的效果音不是嗎!";
+	mes "沒意思..";
 	emotion ET_SCRATCH;
 	next;
-	mes "[Niels]";
-	mes "Well, in the spirit of discovery,";
-	mes "don't ever think of asking me";
-	mes "about directions to 'the place'";
-	mes "or about what is in 'the place.'";
-	mes "I wouldn't want to spoil the";
-	mes "surprise.";
+	mes "[尼爾斯]";
+	mes "反正呢, 最好是不要問我 '那里' 怎?去, 還有 '那里' 有什?";
 	next;
-	mes "[Niels]";
-	mes "If you're a real adventurer,";
-	mes "I expect you to scream at the";
-	mes "top of your lungs...";
+	mes "[尼爾斯]";
+	mes "如果是真正的探險家的話!!!";
+	mes "我講到這里時!";
+	mes "應該要有著<啊啊啊啊! 想知道想到快瘋了!>";
+	mes "的表情並把門踹開跑出去, 用動物般的感覺及本能去尋找那個地方!!";
 	next;
-	mes "[Niels]";
-	mes "'Ahhhh! I need to know what it";
-	mes "is!!' Kick the door open and run";
-	mes "like hell to find this place on";
-	mes "your own!!";
+	mes "[尼爾斯]";
+	mes "好! 快點!";
+	mes "出去吧 !!!!!!";
 	next;
-	mes "[Niels]";
-	mes "Now! Hurry and seek this place";
-	mes "out! Will this place be a totally";
-	mes "new world, or will it be a trap";
-	mes "to hell?! Go forth, meet your";
-	mes "destiny, adventurer!";
+	mes "[尼爾斯]";
+	mes "在我面前呈現的是?現耀眼的未知世界呢! 還是死亡的陷阱呢!";
+	mes "喀 哈 哈 哈 !!!!";
 	close;
 }
 
-umbala,70,106,3	script	Utan Kid#um	781,{
+umbala,70,106,3	script	雨檀族 小孩#um	4_F_UMGIRL,{
 	if (event_umbala >= 3) {
 		mes "[???]";
-		mes "Huh?";
-		mes "You're not one of us, are you?";
+		mes "哎呀?您..";
+		mes "不是我們汶巴拉的人啊?";
 		next;
 		mes "[???]";
-		mes "Heh! Hi!";
-		mes "My name is Haatan.";
+		mes "嚇一跳!但是很高興認識你";
+		mes "我叫哈坦";
 		emotion ET_SMILE;
 		next;
-		mes "[Haatan]";
-		mes "...*Sigh*";
-		mes "I am sorry, but I cannot play with";
-		mes "you right now. My parent's house";
-		mes "was struck by lightning yesterday";
-		mes "and it burned down our roof...";
+		mes "[哈坦]";
+		mes "....但是, 現在很可惜的是";
+		mes "不能和您一起玩";
+		mes "最近, 突然在我家有雷落下後";
+		mes "把屋頂弄破了....";
 		emotion ET_CRY;
 		next;
-		mes "[Haatan]";
-		mes " . . . !";
-		next;
-		mes "[Haatan]";
-		mes "Oh yes! Could you help me?";
-		mes "You look pretty well off...";
-		mes "Can donate some money for";
-		mes "re-constructing my parents' house?";
-		mes "You Rune-Midgartsians are all";
-		mes "richer than Utans! I beg you!";
+		mes "[哈坦]";
+		mes "對了!請等一下, ";
+		mes "可請求你嗎?";
+		mes "你的日子好像過的還不錯, ";
+		mes "有多余的錢可以借我嗎?";
+		mes "拜托你!";
 		emotion ET_SMILE;
 		next;
-		if (select("(Nod head):(Shake head)") == 1) {
-			mes "[Haatan]";
-			mes "Whoaaaa!!";
-			mes "You the man~!";
-			mes "Thank you so much, yay~!";
+		if (select("給他:不給他") == 1) {
+			mes "[哈坦]";
+			mes "給我嗎!!";
+			mes "你真是個好人啊~";
+			mes "太好了!";
 			if (Zeny > 1000) {
-				set Zeny, Zeny-1000;
+				set Zeny, Zeny - 1000;
 				if (checkweight(517,1)) {
-					getitem 517,1;// Meat
+					getitem 517,1; //Meat
 				}
 				emotion ET_PROFUSELY_SWEAT;
 			}
 			else {
 				next;
-				mes "[Haatan]";
-				mes "Uh...";
-				mes "It looks like...";
-				mes "You don't have much";
-				mes "yourself...";
+				mes "[哈坦]";
+				mes "什?!沒有錢";
+				mes "卻裝作有錢....";
 				emotion ET_HNG;
 				close;
 			}
 			next;
-			mes "[Haatan]";
-			mes "Thank you so much!";
+			mes "[哈坦]";
+			mes "這是我的一點小意思, 謝謝你";
 			emotion ET_SMILE;
 			close;
 		}
-		mes "[Haatan]";
-		mes ".............*Sob*...";
+		mes "[哈坦]";
+		mes "........這樣啊";
 		emotion ET_CRY;
 		close;
 	}
 	else {
 		mes "[???]";
-		mes "Umbah?";
-		mes "Umbala umbabah umbah?";
+		mes "汶巴汶巴!!";
+		mes "汶~巴汶巴~汶~巴汶巴~";
+		mes "拉~巴汶巴~汶~巴汶巴拉~";
 		next;
 		mes "[???]";
 		mes "Umbah! Umbaumbah!";
@@ -363,54 +332,53 @@ umbala,70,106,3	script	Utan Kid#um	781,{
 	close;
 }
 
-umbala,59,243,5	script	Utan Kid#1	787,{
+umbala,59,243,5	script	雨檀族 小孩#1	4_M_UMKID,{
 	if (event_umbala >= 3) {
-		mes "[Kotan]";
-		mes "............";
-		mes ".........poop!";
-		mes ".....me like Meat.";
-		mes "....gimme a Meat.";
+		mes "[寇坦]";
+		mes ".........";
+		mes ".......嘻嘻";
+		mes "....肉好吃";
+		mes "...給我肉";
 		emotion ET_ROCK;
 		next;
-		if (select("Give him Meat.:Refuse.") == 1) {
+		if (select("給他:不給他") == 1) {
 			if (countitem(517) > 0) {
-				mes "[Kotan]";
-				mes "Whoa, are you really giving me";
-				mes "Meat? Thanks! I will pay you";
-				mes "back with these.";
-				delitem 517,1;// Meat
-				getitem 909,2;// Jellopy
-				getitem 914,2;// Fluff
-				getitem 705,2;// Clover
+				mes "[寇坦]";
+				mes "真的要給我嗎? 謝謝!";
+				mes "這沒什?是我給你的謝禮";
+				delitem 517,1; //Meat
+				getitem 909,2; //Jellopy
+				getitem 914,2; //Fluff
+				getitem 705,2; //Clover
 				emotion ET_SCISSOR;
 				close;
 			}
-			mes "[Kotan]";
-			mes "Hah! You don't have Meat,";
-			mes "but pretend that you do?!";
-			mes "I hate people who lie";
-			mes "to me!!";
+			mes "[寇坦]";
+			mes "什?嘛, 沒有肉, ";
+			mes "還裝作有!";
+			mes "雨檀族是非常";
+			mes "討厭詐欺的!";
 			percentheal -20,0;
 			emotion ET_FRET;
 			close;
 		}
-		mes "[Kotan]";
-		mes ".........";
-		mes ".....hungwee.";
-		mes ".....I want Meat.";
+		mes "[寇坦]";
+		mes ".......";
+		mes "....肚子餓";
+		mes "....想吃肉";
 		percentheal -1,0;
 		emotion ET_CRY;
 		close;
 	}
 	else {
 		mes "[???]";
-		mes "............";
-		mes "........umbah.";
-		mes ".......umbabah.";
-		mes "......humbah.";
+		mes ".........";
+		mes "......汶巴";
+		mes ".....汶巴巴";
+		mes ".....呼巴";
 		emotion ET_ROCK;
 		next;
-		if (select("Umbah:Umbaboo") == 1) {
+		if (select("給他:不給他") == 1) {
 			if (countitem(517) > 0) {
 				mes "[???]";
 				mes "Umbaumbaumbabababah.";
@@ -439,176 +407,125 @@ umbala,59,243,5	script	Utan Kid#1	787,{
 	}
 }
 
-umbala,177,153,3	script	Pasto#um	97,{
-	mes "[Pasto]";
-	emotion ET_SURPRISE;
-	mes "Oh my god~! Finally,";
-	mes "another Rune-Midgartsian!";
-	mes "I've never seen anyone from";
-	mes "home in this place before!";
-	mes "Nice to meet you, my name is Pasto!";
+umbala,177,153,3	script	帕斯托#um	4W_M_01,{
+	mes "[帕斯托]";
+	emotion ET_SURPRISE;	
+	mes "嗚哇-! 有人耶!?";
+	mes "沒想到在這種偏僻的地方會?現人!";
+	mes "反正很高興見到你, 我叫帕斯托";
 	next;
-	mes "[Pasto]";
-	mes "This place is called Umbala.";
-	mes "The local people in this village";
-	mes "have formed a culture that's";
-	mes "totally different from other";
-	mes "places I've been.";
+	mes "[帕斯托]";
+	mes "這里是叫做汶巴拉的村落, ";
+	mes "可能是位於這種深山叢林里, 所以與其他村落形成完全不同的文化圈";
 	next;
-	mes "[Pasto]";
-	mes "I guess it's because this";
-	mes "place has been isolated from";
-	mes "other regions because of its";
-	mes "geographical features.";
+	mes "[帕斯托]";
+	mes "膚色也不同, 語言也是跟我們用的語言完全不同啊, ";
+	mes "來到這里之後最荒唐的就是,  ";
+	mes "他們表達感情的方式與我們不同";
 	next;
-	mes "[Pasto]";
-	mes "They look different from us, and";
-	mes "use a language that is still very";
-	mes "confusing to me. I was also";
-	mes "confounded by their different use";
-	mes "of facial expression.";
+	mes "[帕斯托]";
+	mes "當然也有相似的地方, ";
+	mes "不過有幾項事情沒有注意的話, 可能會很難堪喔, ";
+	mes "還會有包含著完全相反的意思";
 	next;
-	mes "[Pasto]";
-	mes "Of course, there are some";
-	mes "similarities. However, you might";
-	mes "want to be careful about certain";
-	mes "issues.";
+	mes "[帕斯托]";
+	mes "不要以為他們的臉在笑,  ";
+	mes "就覺得他們的心里也在笑, ";
+	mes "懂了嗎?";
 	next;
-	mes "[Pasto]";
-	mes "Sometimes, what you say or do";
-	mes "or do could be misinterpreted as";
-	mes "having the totally opposite meaning.";
-	next;
-	mes "[Pasto]";
-	mes "I wish I could speak their";
-	mes "language...*Sigh*";
-	mes "...Or I wish I could meet more";
-	mes "people here that speak my";
-	mes "language...I...I'm...";
-	mes "So very lonely...*Sob*";
+	mes "[帕斯托]";
+	mes "倒不如語言相通的話...";
+	mes "不知道有沒有人懂得我們的語言呢..";
+	mes "唉唷 真郁悶啊 - ! !";
 	emotion ET_CRY;
 	close;
 }
 
-umbala,80,146,4	script	Yuwooki#um	753,{
-	mes "[Yuwooki]";
-	mes "Umbah umbah woogawoo...";
-	mes "oops, sorry! I'm so used";
-	mes "to speaking in Utan by now.";
-	mes "It's a pleasure to meet you.";
+umbala,80,146,4	script	優武克#um	4_M_MONK,{
+	mes "[優武克]";
+	mes "不是...汶巴 汶巴 嗚嘎嗚, ";
+	mes "你也是別地方的人啊?";
+	mes "呀啊~ 很高興見到你, 沒想到";
+	mes "在這種地方還會見到";
+	mes "別的外地人啊, 哈哈哈";
 	next;
-	mes "[Yuwooki]";
-	mes "I never imagined that I would";
-	mes "meet another person from";
-	mes "the homeland in this village.";
-	mes "Hahahahah~!";
+	mes "[優武克]";
+	mes "為了尋找強者而來到了";
+	mes "這里是還可以啦, 可是語言";
+	mes "都不通該怎?辦呢...這本來";
+	mes "真是個令人抓狂的事, 不過";
+	mes "聽久了變得熟悉了, 哈哈哈";
 	next;
-	mes "[Yuwooki]";
-	mes "I came here to seek strong people";
-	mes "to help me master my fighting";
-	mes "skills. But I was soon frustrated";
-	mes "because it took me a long";
-	mes "time to learn the language...";
+	mes "[優武克]";
+	mes "在這村落語言不通是其次啦, ";
+	mes "真正曖昧的是這村落";
+	mes "男人們的種族保存之";
+	mes "需求很強烈, 真的";
+	mes "到處都像是風流鬼似的";
 	next;
-	mes "[Yuwooki]";
-	mes "Well, now I am kind of used to my";
-	mes "circumstances. Even though it";
-	mes "took me a while to used to";
-	mes "Utan culture. Hahahaha~!";
-	next;
-	mes "[Yuwooki]";
-	mes "But you know what was the weirdest";
-	mes "thing I found out about Utan";
-	mes "culture? At first the Utan men";
-	mes "seemed to have, shall we say, a";
-	mes "strong species preservation instinct.";
-	next;
-	mes "[Yuwooki]";
-	mes "There are many Utan playboys in";
-	mes "this village. Some may think";
-	mes "the Utans are primitive in";
-	mes "this respect, but...";
-	next;
-	mes "[Yuwooki]";
-	mes "As I learned more about them,";
-	mes "I eventually realized that their";
-	mes "courtship rituals are actually";
-	mes "more advanced than anything the";
-	mes "Rune-Midgarts culture has to offer.";
-	next;
-	mes "[Yuwooki]";
-	mes "It's really quite fascinating.";
-	mes "I'm actually still learning";
-	mes "quite much from the Utan";
-	mes "playboys and their awesome methods.";
+	mes "[優武克]";
+	mes "因為是比較接近原始的村落, ";
+	mes "好像不太適合以法律來阻擋... ";
+	mes "可是還是感覺到";
+	mes "很曖昧啊";
 	close;
 }
 
-umbala,140,157,6	script	Utan Man#1	785,{
+umbala,140,157,6	script	雨檀族 青年#1	4_M_UMDANCEKID2,{
 	if (event_umbala >= 3) {
-		mes "[Jertan]";
-		mes "Bungee jumping can be dangerous,";
-		mes "and you can risk your life doing";
-		mes "it. We Utans have consider";
-		mes "bungee jumping an important";
-		mes "part of the ceremony of";
-		mes "becoming an adult.";
+		mes "[且樂坦]";
+		mes "高空彈跳非常危險, ";
+		mes "因為是冒著生命危險的事情, ";
+		mes "所以成功的人, ";
+		mes "會被認定為是雨檀族里";
+		mes "的大人";
 		close;
 	}
 	else {
 		mes "[???]";
-		mes "Umbaumbah humba.";
-		mes "Woo umbaumbaumbabah woo humbah";
-		mes "Umbababah umba umba.";
+		mes "汶巴汶巴呼巴, ";
+		mes "嗚汶巴汶巴汶巴巴嗚呼巴";
+		mes "汶巴巴巴汶巴汶巴";
 		close;
 	}
 }
 
-umbala,146,157,4	script	Utan Man#2	786,{
+umbala,146,157,4	script	雨檀族 青年#2	4_M_UMDANCEKID,{
 	if (event_umbala >= 3) {
-		mes "[Arotan]";
-		mes "Completing the bungee jump";
-		mes "is very difficult to do.";
-		mes "Today, we are here in celebration";
-		mes "of the people that made it and";
-		mes "have shown their courage.";
+		mes "[阿羅坦]";
+		mes "順利的完成高空彈跳";
+		mes "是非常困難的, ";
+		mes "所以為了慶祝順利完成的人, 而聚集在這里舉行儀式的";
+		close;
+	}
+	else {
+		mes "[????]";
+		mes "汶巴汶巴汶巴巴汶巴巴";
+		mes "汶巴汶巴巴汶巴巴巴汶呼巴巴";
+		close;
+	}
+}
+
+umbala,149,165,4	script	雨檀族 小孩#3	4_F_UMGIRL,{
+	if (event_umbala >= 3) {
+		mes "[克露馬坦]";
+		mes "從那?高的地方掉下來";
+		mes "真是太可怕了, ";
+		mes "不過呢在我們雨檀族, ";
+		mes "要表現出那種樣子, ";
+		mes "才會被認定為有勇氣的人";
 		close;
 	}
 	else {
 		mes "[???]";
-		mes "Woo umbaumbaumbabah woo humbah";
-		mes "Umbababah umba umba.";
+		mes "汶巴汶巴汶巴巴巴, ";
+		mes "汶巴汶巴汶汶巴巴汶呼巴, ";
+		mes "汶巴汶巴汶汶巴呼巴, ";
 		close;
 	}
 }
 
-umbala,149,165,4	script	Utan Kid#3	781,{
-	if (event_umbala >= 3) {
-		mes "[Klumatan]";
-		mes "It's really scary, falling from";
-		mes "such a high place...";
-		mes "But I guess you have to do it,";
-		mes "otherwise no one will ever";
-		mes "consider you a grownup.";
-		next;
-		mes "[Klumatan]";
-		mes "I guess I don't want to";
-		mes "be a grownup right away.";
-		mes "But some kids my age are";
-		mes "in too big of a hurry";
-		mes "to not be kids anymore.";
-		close;
-	}
-	else {
-		mes "[???]";
-		mes "Umbahumba umumbah.";
-		mes "Umbahumbah umbabah.";
-		mes "Umbahumhumbabahum.";
-		close;
-	}
-}
-
-umbala,92,159,4	script	Bertan#um	785,{
+umbala,92,159,4	script	卑樂坦#um	785,{
 	if (event_umbala >= 3) {
 		mes "[Bertan]";
 		mes "What up, loser!";
@@ -789,51 +706,43 @@ umbala,92,159,4	script	Bertan#um	785,{
 	}
 	else {
 		mes "[????]";
-		mes "Umbaumba Umbaumbah";
+		mes "汶巴汶巴 汶巴汶巴";
+		mes "汶巴汶巴 汶巴汶巴";
+		mes "汶巴 汶巴 汶巴汶巴";
 		next;
 		mes "[????]";
-		mes "Bwahbwah hahbrah!";
-		mes "Umbaumba Umbaumbah";
-		mes "Umbaumba Umbaumbah";
-		next;
-		mes "[????]";
-		mes "Umbaumba Umbaumbah woo~";
+		mes "汶巴 汶巴巴 恩哈";
 		emotion ET_DELIGHT;
 		close;
 	}
 	close;
 }
 
-umbala,194,104,4	script	Utan Kid#2	787,{
+umbala,194,104,4	script	雨檀族 小孩#2	4_M_UMKID,{
 	if (event_umbala >= 3) {
-		mes "[Boorkatan]";
-		mes "Huh? You're from Rune-Midgarts,";
-		mes "aren't you? Have you ever been bungee jumping?";
+		mes "[布樂喀坦]";
+		mes "唉呀, 是外地人啊?";
+		mes "你有跳過高空彈跳嗎?";
 		next;
-		if (select("Yeah:No") == 1) {
-			mes "[Boorkatan]";
-			mes "Whoa, what a surprise! I never";
-			mes "would have thought someone from";
-			mes "outside would know how to do it.";
-			mes "Okay, I'll take your word for";
-			mes "it and welcome you to our village.";
+		if (select("有:沒有") == 1) {
+			mes "[布樂喀坦]";
+			mes "哇啊, 外地人會跳這個真是了不起啊, ";
+			mes "我們讚許你有這樣的勇氣, 雨檀族歡迎你";
 			close;
 		}
-		mes "[Boorkatan]";
-		mes "Er, I see...";
-		mes "As part of the ceremony of";
-		mes "adulthood, all Utans have to do";
-		mes "a bungee jump. When I grow up,";
-		mes "I'm gonna do it too, and prove";
-		mes "to everybody that I am a man!";
+		mes "[布樂喀坦]";
+		mes "還沒跳過啊...";
+		mes "想要被認定為大人的話, ";
+		mes "不管是誰都要經歷過的儀式啊, ";
+		mes "等我長大, 一定要來這里挑戰, 然後被大家認定是有勇氣的人!";
 		close;
 	}
 	else {
 		mes "[???]";
-		mes "Umbaumbababah umhumba.";
-		mes "Umbabaumumba umbaumbah?";
+		mes "汶巴汶巴巴巴汶呼巴, ";
+		mes "汶巴巴汶汶巴汶巴汶巴?";
 		next;
-		if (select("Yeah:No") == 1) {
+		if (select("有:沒有") == 1) {
 			mes "[???]";
 			mes "Umba, Umumbah umbabah.";
 			mes "Umbaumbah umumbabah.";
@@ -849,83 +758,59 @@ umbala,194,104,4	script	Utan Kid#2	787,{
 
 umbala,193,208,6	script	Utan Man#3	789,{
 	if (event_umbala >= 3) {
-		mes "[Weitan]";
-		mes "I too did the bungee jump when I";
-		mes "was young. I remember it well...";
-		mes "It was my first time, and the";
-		mes "ground rushed up to meet me...";
-		mes "For a moment, I thought I was";
-		mes "going to get myself killed...";
-		next;
-		mes "[Weitan]";
-		mes "But after I made it, I was so";
-		mes "proud of myself~";
-		mes "Some Utans may not agree, but";
-		mes "I think bungee jumping is an";
-		mes "important part of the ceremony";
-		mes "of adulthood.";
+		mes "[輝宜坦]";
+		mes "我年輕時也跳過高空彈跳, ";
+		mes "雖然差點沒命, 不過成功後的那種成就感是無法言喻的, ";
+		mes "也有人覺得很盲目, ";
+		mes "但我覺得那是年輕人的雄心啊";
 		close;
 	}
 	else {
 		mes "[???]";
-		mes "Umbahumba umumbah.";
-		mes "Umbahumbah umbabah.";
-		mes "Umbahumhumbabahum.";
+		mes "汶巴汶巴汶巴巴, ";
+		mes "汶巴汶巴呼巴汶汶巴巴汶, ";
+		mes "汶汶巴巴巴汶巴呼";
 		close;
 	}
 }
 
-umbala,139,205,4	script	Utan Man#5	785,{
+umbala,139,205,4	script	雨檀族 青年#5	4_M_UMDANCEKID2,{
 	if (event_umbala >= 3) {
-		mes "[Jooltan]";
-		mes "It's been a long time since I last";
-		mes "saw a Rune-Midgartsian~!";
-		mes "Welcome, stranger.";
+		mes "[朱坦]";
+		mes "好久不見的外地人啊!";
+		mes "這里是人們玩高空彈跳";
+		mes "的地方, ";
+		mes "很多雨檀族的年輕人, ";
+		mes "為了證明自己的勇氣, ";
+		mes "而在這跳下去";
 		next;
-		mes "[Jooltan]";
-		mes "We Utans use this place for";
-		mes "bungee jumping. Many Utan";
-		mes "youngsters have shown their";
-		mes "bravery, earned their";
-		mes "self-respect, and became";
-		mes "adults in this very place.";
+		mes "[朱坦]";
+		mes "再往前面走的話會掉下去的, ";
+		mes "最好是先做好心理準備喔";
 		next;
-		mes "[Jooltan]";
-		mes "Oh...right. A few unlucky people";
-		mes "just fell and died after";
-		mes "messing up their bungee jump. And";
-		mes "a few had heart attacks while";
-		mes "looking at other people jumping down...";
+		mes "[朱坦]";
+		mes "掉下去之後可以爬繩子上來, 不然在水里仔細找的話, ";
+		mes "有個可以通到對面的水中洞穴";
+		mes "對了, 偶而也有運氣差的人會直接掉下去而死亡的";
 		next;
-		mes "[Jooltan]";
-		mes "So...";
-		mes "Be careful when you walk around,";
-		mes "You don't want to fall off.";
-		mes "And if you want to try a bungee";
-		mes "jump, you should get yourself ready.";
-		next;
-		mes "[Jooltan]";
-		mes "Oh...right. Supposedly,";
-		mes "there's an unidentified";
-		mes "creature living in the water...";
-		mes "So if you happen to get dunked,";
-		mes "get out of there~!";
+		mes "[朱坦]";
+		mes "其中也有光看就嚇死的人, 所以要小心點, ";
+		mes "在水里還有不明的怪物, 你待久的話也會死掉的";
 		close;
 	}
 	else {
 		mes "[???]";
-		mes "Umbah umbah!";
-		mes "Umbaumbah bababah umbah.";
-		mes "Babaumm Utan umbah umbabah";
-		mes "Umbaba hum.";
-		mes "Umumhumbah umbaumbah umbabah.";
+		mes "汶巴汶巴!";
+		mes "汶巴汶巴巴巴巴汶汶巴, ";
+		mes "巴巴汶嗚坦汶巴汶巴巴, ";
+		mes "汶巴巴巴呼, ";
+		mes "汶汶呼巴巴汶巴汶巴汶巴巴";
 		next;
 		mes "[???]";
-		mes "Umbaum mahbababh umba,";
-		mes "Umbabatan umbaumbah.";
-		mes "Ba, umbaumbaumumbabaumm.";
-		mes "Umbabah umbaumumum.";
-		mes "Umbaumbaubahum.";
+		mes "汶巴呼嘛巴巴汶巴, ";
+		mes "汶巴巴坦汶巴汶巴, ";
+		mes "巴, 汶巴汶巴汶汶巴巴汶, ";
+		mes "汶巴汶巴汶巴呼";
 		close;
 	}
 }
@@ -982,20 +867,10 @@ um_in,158,71,3	script	Utan villager#um	787,{
 	}
 	else {
 		mes "[??????]";
-		mes "Umbaumbah umbahbah woomhah!";
-		mes "Umbah umbah umbabah umbah";
-		mes "Umbah umbah umbah";
-		mes "Umbabah umbah umbabbah";
-		next;
-		mes "[??????]";
-		mes "....";
-		mes "......";
-		mes "Umbah balooooga?";
-		mes "Umbah balooooooooga?";
-		next;
-		mes "[??????]";
-		mes "...";
-		mes "Moogahaloo schluloo.";
+		mes "汶巴汶巴 汶巴巴 汶哈!";
+		mes "汶巴 汶巴 汶巴巴巴 汶巴";
+		mes "汶巴 汶巴 汶巴";
+		mes "汶巴巴 汶巴 汶巴巴";
 	}
 	close;
 }
@@ -1005,11 +880,11 @@ OnTouch_:
 	switch(rand(1,3)) {
 	case 1:
 		percentheal -100,0;
-		mapannounce "umbala","Bungee Jump: "+strcharinfo(0)+" : Kyaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa~~~~~~~",bc_map;
+		mapannounce "umbala","在高空彈跳台上: "+strcharinfo(0)+" : 嘎呀呀呀呀呀呀啊啊啊啊~~~~~~~",bc_map;
 		end;
 	case 2:
 		percentheal -50,0;
-		mapannounce "umbala","Bungee Jump: "+strcharinfo(0)+" : Wooooooaaaaaaaaaaaaaahhhhhhhhhhhh~~~~~~!",bc_map;
+		mapannounce "umbala","在高空彈跳台上: "+strcharinfo(0)+" : 呼嘎啊啊啊啊啊啊~~~~~~!",bc_map;
 		end;
 	case 3:
 		if (rand(1,2) == 2) {

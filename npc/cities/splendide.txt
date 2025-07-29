@@ -1,4 +1,4 @@
-//===== rAthena Script =======================================
+﻿//===== rAthena Script =======================================
 //= Splendide Town
 //===== By: ==================================================
 //= L0ne_W0lf
@@ -13,10 +13,12 @@
 //= 1.0 First Version.
 //= 1.1 Added more town NPCs
 //= 1.2 Added more town NPCs
+//= 2016.03.21 英文直譯NPC大部分內容 [天狼管理員]
+//= 2016.03.21 TWRO修正一些角色名稱及對話[楊梅]
 //============================================================
 
 // cat_enhance
-splendide,218,193,3	script	Fairy#ep13_1	441,{
+splendide,218,193,3	script	精靈#ep13_1	441,{
 	if (isequipped(2782) == 1) {
 		mes "[Exhausted Fairy]";
 		mes "Wait, don't come any closer. I can't stand your smell, it makes me feel dizzy.";
@@ -29,28 +31,28 @@ splendide,218,193,3	script	Fairy#ep13_1	441,{
 	}
 }
 
-splendide,180,223,3	script	Fairy#ep13_2	440,{
+splendide,180,223,3	script	精靈#ep13_2	440,{
 	if (isequipped(2782) == 1) {
-		mes "[Kalua]";
-		mes "You don't look sophisticated, but I think you are better than those uncivilized guys who are around the snowfield.";
+		mes "[蓋璐兒]";
+		mes "你看起來不成熟， 我認為你比那些在雪地上不文明的人";
 		close;
 	}
 	else {
-		mes "[Kalua]";
+		mes "[蓋璐兒]";
 		mes "AlahCyamah U MeKoser Ir TimaurRiveh Di LarsRasTi Di AgolKones Or AlahUdenAndu Ee FusRe";
 		close;
 	}
 }
 
-splendide,125,227,3	script	Fairy#ep13_3	444,{
+splendide,125,227,3	script	精靈#ep13_3	444,{
 	if (isequipped(2782) == 1) {
-		mes "[Flowa]";
-		mes "No offense, I was not looking at you with sympathy.";
-		mes "I just wondered how you could walk with that heavy body...";
+		mes "[普羅爾]";
+		mes "無意冒犯,我不是看你同情。";
+		mes "我只是想知道你拖著沈重的身體可以走路……";
 		close;
 	}
 	else {
-		mes "[Flowa]";
+		mes "[普羅爾]";
 		mes "AnuFuloUor Ko CyaWosnes Ha WosAnuAsh O WosDuAno O ";
 		mes "FuloAndueo Ie WosGothLars Ee Tinarmaur Or AlahnahVa Or narAnuFulo So KoCya";
 		close;
@@ -58,16 +60,16 @@ splendide,125,227,3	script	Fairy#ep13_3	444,{
 }
 
 // ep13_2_hiki
-splendide,159,164,3	script	Fairy#13_2_1	461,{
+splendide,159,164,3	script	精靈#13_2_1	461,{
 	if ((isequipped(2782) == 1) && (ep13_2_rhea == 100)) {
-		mes "[Fairy]";
-		mes "It is shame that I have to";
-		mes "cope with those fat beasts.";
-		mes "I am just too delicate to fight with them.";
+		mes "[精靈]";
+		mes "這就是我不得不羞愧";
+		mes "應對這些脂肪野獸。";
+		mes "我只是太微妙的和他們戰鬥。";
 		close;
 	}
 	else {
-		mes "[Fairy]";
+		mes "[精靈]";
 		mes "RiniHirDieb Ie nahImanMe Di Mush";
 		mes "mahnarAsh So HirAnMod O Ras";
 		mes "neaLoDath Ha KoRivehWha So Thusnea";
@@ -75,24 +77,24 @@ splendide,159,164,3	script	Fairy#13_2_1	461,{
 	}
 }
 
-splendide,229,54,3	script	Fairy#13_2_2	439,{
+splendide,229,54,3	script	精靈#13_2_2	439,{
 	if ((isequipped(2782) == 1) && (ep13_2_rhea == 100)) {
-		mes "[Fairy]";
-		mes "Huh? You are a human.";
-		mes "You are better than those fat Saphas, but still you are not a beautiful thing also.";
+		mes "[精靈]";
+		mes "嗯?你是一個人。";
+		mes "你比這里的脂肪,但是你不是一個漂亮的東西。";
 		next;
-		mes "[Fairy]";
-		mes "How did you find this wonderful place?";
-		mes "This is a sophisticated place.";
-		mes "I don't think you can be here with us.";
+		mes "[精靈]";
+		mes "你怎?找到這個美妙的地方?";
+		mes "這是一個覆雜的地方。";
+		mes "我不認為你可以在這里和我們在一起。";
 		close;
 	}
 	else {
-		mes "[Fairy]";
+		mes "[精靈]";
 		mes "ImanAnuUor Yee NeUorVer Ir RivehAshOsa";
 		mes "AdorserHir er OsaAlahAno Mu RivehDath";
 		next;
-		mes "[Fairy]";
+		mes "[精靈]";
 		mes "LarsFuloSar Yu VilGotheor Yu nes";
 		mes "Anuneseor Ie remuSeDieb er ";
 		mes "WosLoNud Ko NuffDuIman Ir ";
@@ -100,51 +102,51 @@ splendide,229,54,3	script	Fairy#13_2_2	439,{
 	}
 }
 
-splendide,89,235,5	script	Fairy#13_2_3	446,{
+splendide,89,235,5	script	精靈#13_2_3	446,{
 	if ((isequipped(2782) == 1) && (ep13_2_rhea == 100)) {
-		mes "[Fairy]";
+		mes "[精靈]";
 		mes "Lalalalal~Lala~Lalala~";
-		mes "Let's sing a song~!";
-		mes "My voice is so fantastic!";
+		mes "讓我們唱一首歌~!";
+		mes "我的聲音是如此的神奇!";
 		next;
-		mes "[Fairy]";
-		mes "Don't even think about getting close to me!";
+		mes "[精靈]";
+		mes "不要接近我!";
 		close;
 	}
 	else {
-		mes "[Fairy]";
+		mes "[精靈]";
 		mes "WehVeldHir Or ThusNorAnu";
 		mes "ReImanWos Yu marFuloNor Yee ";
 		mes "SharneaVrum Ir Ruff";
 		next;
-		mes "[Fairy]";
+		mes "[精靈]";
 		mes "BurKoWeh Ie nesThusLu Ee ";
 		close;
 	}
 }
 
-splendide,245,243,3	script	Fairy#13_2_4	462,{
+splendide,245,243,3	script	精靈#13_2_4	462,{
 	if ((isequipped(2782) == 1) && (ep13_2_rhea == 100)) {
-		mes "[Fairy]";
-		mes "This land was such a waste land.";
-		mes "It was extremely cold and";
-		mes "nothing could live here.";
-		mes "but, once we inhabited this place, it has been changing day by day.";
+		mes "[精靈]";
+		mes "這里是一個荒蕪的的地方";
+		mes "是非常寒冷";
+		mes "什?也不能住在這里.";
+		mes "但是,一旦我們居住在這個地方,它就會改變.";
 		next;
-		mes "[Fairy]";
-		mes "Now, all the problems are gone.";
-		mes "Except those ugly fat Saphas.";
-		mes "How can we be rid of those things?";
+		mes "[精靈]";
+		mes "現在,所有的問題都消失了.";
+		mes "除了那些醜陋的脂肪Saphas.";
+		mes "我們怎樣才能擺脫這些事情?";
 		close;
 	}
 	else {
-		mes "[Fairy]";
+		mes "[精靈]";
 		mes "DiebVohlWeh Ko RasVeldFar Ie AshVohl";
 		mes "neaAmanIman Ie DorDuMe No Hireo";
 		mes "tassermaur Yee DorAdorNud Ee ";
 		mes "NohThorVe O FusImanAman";
 		next;
-		mes "[Fairy]";
+		mes "[精靈]";
 		mes "OsaVeldWeh U GothIyazVer Or ";
 		mes "LarsAnDor Yee TurVeldVil";
 		mes "LarsDanaFus An DiebImanmar er Dim";
@@ -153,29 +155,29 @@ splendide,245,243,3	script	Fairy#13_2_4	462,{
 	}
 }
 
-splendide,230,142,3	script	Fairy#13_2_5	439,{
+splendide,230,142,3	script	精靈#13_2_5	439,{
 	if ((isequipped(2782) == 1) && (ep13_2_rhea == 100)) {
-		mes "[Fairy]";
-		mes "Ah-Ha, I am so stunning.";
+		mes "[精靈]";
+		mes "啊哈,我非常震驚.";
 		close;
 	}
 	else {
-		mes "[Fairy]";
+		mes "[精靈]";
 		mes "AgolWhaNe O LoRini";
 		close;
 	}
 }
 
-splendide,274,203,3	script	Fairy#13_2_6	444,{
+splendide,274,203,3	script	精靈#13_2_6	444,{
 	if ((isequipped(2782) == 1) && (ep13_2_rhea == 100)) {
-		mes "[Fairy]";
-		mes "Hey, you~! Human! How did you find us?";
-		mes "What does your human world look like?";
-		mes "Is it fun to be there?";
+		mes "[精靈]";
+		mes "嘿,你~ !人類!你怎?找到我們?";
+		mes "你的人類世界是什?樣子的呢?";
+		mes "有趣嗎?";
 		close;
 	}
 	else {
-		mes "[Fairy]";
+		mes "[精靈]";
 		mes "AnnarNor So marFarAno Di NudThusNei Ir Ir ";
 		mes "narVaTi Mu SharDimmaur Or Ano";
 		mes "WhaModKo Or eoNeiNor Di ImanDunah O O ";
@@ -183,42 +185,42 @@ splendide,274,203,3	script	Fairy#13_2_6	444,{
 	}
 }
 
-splendide,275,141,3	script	Fairy#13_2_7	447,{
+splendide,275,141,3	script	精靈#13_2_7	447,{
 	if ((isequipped(2782) == 1) && (ep13_2_rhea == 100)) {
-		mes "[Fairy]";
-		mes "Don't talk to me. What do you want?";
-		mes "I know you will blame something on me right?";
+		mes "[精靈]";
+		mes "別跟我說話。你想要什??";
+		mes "我知道你會怪我嗎?";
 		next;
-		mes "[Fairy]";
-		mes "I don't want to listen to other people...";
-		mes "I am perfect as I am!";
+		mes "[精靈]";
+		mes "我不想聽……";
+		mes "我是完美的我!";
 		close;
 	}
 	else {
-		mes "[Fairy]";
+		mes "[精靈]";
 		mes "narnahNoh Di WehRiniLars Yee ModAnu";
 		mes "LuAlahNe Or FarAnduOsa No AgolKo";
 		next;
-		mes "[Fairy]";
+		mes "[精靈]";
 		mes "LarsVilDim No WhaVilFus Ha Ash";
 		mes "ReLarsShar Mu AnduLoLon Ie Nufftas";
 		close;
 	}
 }
 
-splendide,224,230,3	script	Fairy#13_2_8	440,{
+splendide,224,230,3	script	精靈#13_2_8	440,{
 	if ((isequipped(2782) == 1) && (ep13_2_rhea == 100)) {
-		mes "[Fairy]";
-		mes "Listen carefully and learn more!";
-		mes "Let's sing and dance!";
-		mes "You can be part of us!";
-		mes "Shake your hips!";
+		mes "[精靈]";
+		mes "仔細傾聽和了解更多!";
+		mes "讓我們唱歌跳舞!";
+		mes "你可以成為我們的一部分!";
+		mes "搖你的屁股!";
 		mes "Wow~Woo~Wow~";
-		mes "Dance~!";
+		mes "跳舞~!";
 		close;
 	}
 	else {
-		mes "[Fairy]";
+		mes "[精靈]";
 		mes "NuffMushLars Ra WehVilnah Ra DielWeh";
 		mes "RivehnarWos Ra YurSharRe";
 		mes "TalVaThor O VerWhatas";
@@ -229,27 +231,27 @@ splendide,224,230,3	script	Fairy#13_2_8	440,{
 	}
 }
 
-splendide,223,36,3	script	Fairy#13_2_9	462,{
+splendide,223,36,3	script	精靈#13_2_9	462,{
 	if ((isequipped(2782) == 1) && (ep13_2_rhea == 100)) {
-		mes "[Fairy]";
-		mes "I don't want to touch them at all.";
-		mes "But they are ruining my Yggdrasilberries.";
-		mes "I can't stand it anymore!";
+		mes "[精靈]";
+		mes "我不想觸摸它們。";
+		mes "但是他們毀了我的Yggdrasilberries.";
+		mes "我再也受不了了!";
 		next;
-		mes "[Fairy]";
-		mes "Fighting is not my thing...";
-		mes "But for our glory, I will fight!";
-		mes "They should feel honored to be battling with us!";
+		mes "[精靈]";
+		mes "戰鬥不是我的事情...";
+		mes "但是對於我們的榮耀,我將戰鬥!";
+		mes "他們應該感到榮幸與我們對抗!";
 		close;
 	}
 	else {
-		mes "[Fairy]";
+		mes "[精靈]";
 		mes "AshAmanNei Ir LonVeldremu O ";
 		mes "AnduSarHir No NudAnumaur Ha Veld";
 		mes "Semarmah U VeTingDieb Yu ";
 		mes "mahsertas Ra marAmanAdor Ir ";
 		next;
-		mes "[Fairy]";
+		mes "[精靈]";
 		mes "TingAgolLu So MushAndumah U neseor";
 		mes "WhaDuFulo er ImanThusNe Di Tur";
 		mes "DathUornah Ir MemaurDeh Yu Fulo";
@@ -258,27 +260,27 @@ splendide,223,36,3	script	Fairy#13_2_9	462,{
 	}
 }
 
-splendide,305,129,3	script	Fairy#13_2_10	436,{
+splendide,305,129,3	script	精靈#13_2_10	436,{
 	if ((isequipped(2782) == 1) && (ep13_2_rhea == 100)) {
-		mes "[Fairy]";
-		mes "Hu...feel sleepy.";
-		mes "I am so bored. I have nothing to do.";
-		mes "Even my friends are fighting with those giants, but it is not really my job to help them.";
+		mes "[精靈]";
+		mes "Hu…感覺困了。";
+		mes "我很無聊。我無事可做。";
+		mes "甚至我的朋友們與這些巨頭,來幫助他們但這不是我的工作。";
 		next;
-		mes "[Fairy]";
-		mes "I better check my make-up";
-		mes "in the dressing room.";
-		mes "Or should I get more beauty sleep?";
+		mes "[精靈]";
+		mes "我最好檢查我的妝";
+		mes "在更衣室里。";
+		mes "或者我應該得到更多的美容覺嗎?";
 		close;
 	}
 	else {
-		mes "[Fairy]";
+		mes "[精靈]";
 		mes "AnduNothUor O eomaurShar Mu AnduVeld";
 		mes "AdorFulotas Ko NorAlahAsh Ie Ala";
 		mes "KoOsaLon Ha AnuNeiNoh Di Ting";
 		mes "tasKoDiel O IyazGoth";
 		next;
-		mes "[Fairy]";
+		mes "[精靈]";
 		mes "OdesmahHir Or mahneaLars So ";
 		mes "HirNudAman O AdorWosDu";
 		mes "DimYurVa So DanaRuYur";
@@ -286,26 +288,26 @@ splendide,305,129,3	script	Fairy#13_2_10	436,{
 	}
 }
 
-splendide,142,315,3	script	Fairy#13_2_11	462,{
+splendide,142,315,3	script	精靈#13_2_11	462,{
 	if ((isequipped(2782) == 1) && (ep13_2_rhea == 100)) {
-		mes "[Fairy]";
-		mes "Flying in the sky is not easy.";
-		mes "But it is better than a walk on the ground.";
+		mes "[精靈]";
+		mes "天空中飛翔並不容易。";
+		mes "但它比走在地上。";
 		next;
-		mes "[Fairy]";
-		mes "Are you a human? Poor thing...";
-		mes "You can't have these beautiful wings?";
-		mes "Pathetic lives.";
-		mes "It is obvious that we are the only ones who are blessed.";
+		mes "[精靈]";
+		mes "你是人類嗎?可憐的東西...";
+		mes "你沒有這些美麗的翅膀嗎?";
+		mes "可悲的活著。";
+		mes "很明顯,我們是唯一的幸福";
 		close;
 	}
 	else {
-		mes "[Fairy]";
+		mes "[精靈]";
 		mes "WharemuLars Ur SharUdenWha Yu Agol";
 		mes "LontasSar Ra DathVeAlah Ee Noh";
 		mes "LarsLonnah Ko TalnesIman Ie Diel";
 		next;
-		mes "[Fairy]";
+		mes "[精靈]";
 		mes "tasSarNuff Or WehFarDieb Ir FarRu";
 		mes "FusYurnah So MeAshnar O Noth";
 		mes "YurBurDu Yu VeldVaMush So Thor";
@@ -314,17 +316,17 @@ splendide,142,315,3	script	Fairy#13_2_11	462,{
 	}
 }
 
-splendide,181,107,5	script	Fairy#13_2_12	462,{
+splendide,181,107,5	script	精靈#13_2_12	462,{
 	if ((isequipped(2782) == 1) && (ep13_2_rhea == 100)) {
-		mes "[Fairy]";
-		mes "Neatness, tidiness and cleanness!";
-		mes "Those are the words.";
-		mes "that can describe us!";
-		mes "Others are so dirty and messy!";
+		mes "[精靈]";
+		mes "整潔,整潔和清潔!!";
+		mes "這些單詞。.";
+		mes "能形容我們!";
+		mes "別人又臟又亂!";
 		close;
 	}
 	else {
-		mes "[Fairy]";
+		mes "[精靈]";
 		mes "FusYurnah So M ";
 		mes "WehFarDieb Ir FarRu ";
 		mes "FusYurnah ";
@@ -334,42 +336,42 @@ splendide,181,107,5	script	Fairy#13_2_12	462,{
 }
 
 // ep13_2_tre
-splendide,188,76,5	script	Splendide Soldier#tre1	461,{
+splendide,188,76,5	script	史波浪壯麗戰士#tre1	461,{
 	if ((isequipped(2782) == 1) && (ep13_2_rhea == 100)) {
-		mes "[Splendide Soldier]";
-		mes "This is Splendide, the garrison base of the Laphine.";
+		mes "[史波浪壯麗戰士]";
+		mes "這是史波浪的駐軍基地.";
 		close;
 	}
 	else {
-		mes "[Splendide Soldier]";
+		mes "[史波浪壯麗戰士]";
 		mes "SeAshLu Di YurDiebTing Ee VeModTur No NuffLarsVa No ";
 		close;
 	}
 }
 
-splendide,201,76,3	script	Splendide Soldier#tre2	461,{
+splendide,201,76,3	script	史波浪壯麗戰士#tre2	461,{
 	if ((isequipped(2782) == 1) && (ep13_2_rhea == 100)) {
-		mes "[Splendide Soldier]";
-		mes "This is Splendide, the garrison base of the Laphine.";
+		mes "[史波浪壯麗戰士]";
+		mes "這是史波浪的駐軍基地.";
 		close;
 	}
 	else {
-		mes "[Splendide Soldier]";
+		mes "[史波浪壯麗戰士]";
 		mes "SeAshLu Di YurDiebTing Ee VeModTur No NuffLarsVa No ";
 		close;
 	}
 }
 
-splendide,207,97,5	script	Middle-Ranked Laphine#1	443,{
+splendide,207,97,5	script	一般守護精靈#1	443,{
 	if ((isequipped(2782) == 1) && (ep13_2_rhea == 100)) {
-		mes "[Middle-Ranked Laphine]";
-		mes "Haap-!";
-		mes "See? Same as a streetlight, right?";
+		mes "[一般守護精靈]";
+		mes "哈噗-!";
+		mes "看到了嗎?像路燈似的,對吧?";
 		specialeffect EF_LEVEL99_4;
 		close;
 	}
 	else {
-		mes "[Middle-Ranked Laphine]";
+		mes "[一般守護精靈]";
 		mes "sehrVa";
 		mes "IyazAnman Di TurHirCya";
 		specialeffect EF_LEVEL99_4;
@@ -377,33 +379,33 @@ splendide,207,97,5	script	Middle-Ranked Laphine#1	443,{
 	}
 }
 
-splendide,210,95,3	script	Middle-Ranked Laphine#2	442,{
+splendide,210,95,3	script	一般守護精靈#2	442,{
 	if ((isequipped(2782) == 1) && (ep13_2_rhea == 100)) {
-		mes "[Middle-Ranked Laphine]";
-		mes "Wow~ Great!!";
+		mes "[一般守護精靈]";
+		mes "喔~ 太壯觀了!!";
 		emotion ET_BEST;
 		close;
 	}
 	else {
-		mes "[Middle-Ranked Laphine]";
+		mes "[一般守護精靈]";
 		mes "MushIyazTur Ee YurDana";
 		emotion ET_BEST;
 		close;
 	}
 }
 
-spl_in01,190,314,5	script	Security Officer#tre	461,{
+spl_in01,190,314,5	script	安全官#tre	461,{
 	if ((isequipped(2782) == 1) && (ep13_2_rhea == 100)) {
-		mes "[Security Officer]";
-		mes "This is the underground prison of Splendide.";
-		mes "Those who are guilty and prisoners are detained here.";
+		mes "[安全官]";
+		mes "這是Splendide的地下監獄。";
+		mes "那些囚犯被關押在這里。";
 		next;
-		mes "[Security Officer]";
-		mes "If you do something suspicious, you must be detained here too, so you'd better to be careful!";
+		mes "[安全官]";
+		mes "如果你在這做一些壞事,你也必須被拘留在這里,所以你最好要小心!";
 		close;
 	}
 	else {
-		mes "[Security Officer]";
+		mes "[安全官]";
 		mes "GothremuAman Ha DimDielNuff";
 		mes "GothAnAsh er NohVaAgol Yee CyaOsaDor U Aman U ";
 		mes "TurOdesVrum Ir TalDathOsa Ie WosAgolVrum Ha neaNudHir Ha SeAnVil Di narAlahLars Yu";
@@ -411,14 +413,14 @@ spl_in01,190,314,5	script	Security Officer#tre	461,{
 	}
 }
 
-spl_in01,281,329,3	script	Splendide Guard#tre	447,{
+spl_in01,281,329,3	script	史波浪壯麗衛兵#tre	447,{
 	if ((isequipped(2782) == 1) && (ep13_2_rhea == 100)) {
-		mes "[Splendide Guard]";
-		mes "If you make too much noise, the prisoners will cause trouble. So try to keep quiet at all times.";
+		mes "[史波浪壯麗衛兵]";
+		mes "如果你制造太多的噪音,囚犯會帶來麻煩。所以盡量保持安靜";
 		close;
 	}
 	else {
-		mes "[Splendide Guard]";
+		mes "[史波浪壯麗衛兵]";
 		mes "AnduVeldRe Ko VeldReFulo So LomaurDu So	So ";
 		close;
 	}
@@ -426,13 +428,13 @@ spl_in01,281,329,3	script	Splendide Guard#tre	447,{
 
 spl_in01,287,306,3	script	#spl_prs	111,{
 	if ((isequipped(2782) == 1) && (ep13_2_rhea == 100)) {
-		mes "[Manuk Prisoner]";
-		mes "My, my body...!!";
-		mes "Injection! Please!! Help me!";
+		mes "[馬努克囚犯]";
+		mes "我,我的身體...!!";
+		mes "請! !幫幫我!";
 		close;
 	}
 	else {
-		mes "[Manuk Prisoner]";
+		mes "[馬努克囚犯]";
 		mes "Gi ha sd I das ";
 		mes "Yda sod ja si dsa";
 		close;
@@ -442,14 +444,14 @@ spl_in01,287,306,3	script	#spl_prs	111,{
 spl_in01,265,315,0	script	#spl_prs1	-1,5,5,{
 OnTouch:
 	if ((isequipped(2782) == 1) && (ep13_2_rhea == 100)) {
-		mes "[Voice from another side]";
-		mes "Sir, Please!!!";
-		mes "How can I communicate secretly with Manuk!!";
-		mes "I'm innocent. Please.";
+		mes "[從另一邊來的聲音]";
+		mes "先生!!!";
+		mes "我如何和馬奴克溝通!!";
+		mes "我是無辜的";
 		close;
 	}
 	else {
-		mes "[Voice from another side]";
+		mes "[從另一邊來的聲音]";
 		mes "RuffUdeneo Mu VilAsh";
 		mes "YurReDur Ha DielTalNe Ko Lars";
 		mes "HirVerWeh Yu AnuNud";
@@ -458,111 +460,111 @@ OnTouch:
 }
 
 // ep13_spl_extra
-spl_in01,172,225,3	script	Wandering Poet#ep13	51,{
+spl_in01,172,225,3	script	流浪詩人#ep13	51,{
 	cutin "god_nelluad02",2;
-	mes "[Poet Nell]";
-	mes "Hi~~ do you hear the beautiful music coming from afar~?";
+	mes "[流浪詩人內爾]";
+	mes "Hi~~ 你聽到美妙的音樂從遠處到來~?";
 	next;
-	select("Who are you?");
+	select("你是誰?");
 	cutin "god_nelluad01",2;
-	mes "[Poet Nell]";
-	mes "Who, me...?";
-	mes "I am just a poet enjoying the ambience...";
+	mes "[流浪詩人內爾]";
+	mes "誰, 我...?";
+	mes "我只是一個享受氛圍的詩人……";
 	next;
-	mes "[Poet Nell]";
-	mes "I cam here the other day, requesting to take notes of this new world and they allow me to follow the adventurers here.";
+	mes "[流浪詩人內爾]";
+	mes "我在這里一天,要求做記錄這個新世界,他們允許我跟隨冒險家.";
 	next;
-	mes "[Poet Nell]";
-	mes "I became familiar with the Lapine.";
-	mes "It was quite awkward at first... Since I didn't knew their language.";
-	mes "But, one I started to play my instruments... they loved it.";
+	mes "[流浪詩人內爾]";
+	mes "我只為了熟悉 Lapine.";
+	mes "起初很尷尬……因為我不知道他們的語言。";
+	mes "但是,我開始彈奏樂器…他們喜歡它。";
 	next;
-	mes "[Poet Nell]";
-	mes "They're fairies that know how to enjoy their lives..";
-	mes "How happy they are...";
-	mes "They are quite curious... I am honored to have met them...";
+	mes "[流浪詩人內爾]";
+	mes "他們是精靈,知道如何享受他們的生活..";
+	mes "他們是多?幸福...";
+	mes "他們非常好奇…我很榮幸遇到他們...";
 	next;
-	mes "[Poet Nell]";
-	mes "So do you want to listen to my playing?";
+	mes "[流浪詩人內爾]";
+	mes "所以你要聽我的演奏?";
 	next;
-	switch(select("Sure.:Not really.")) {
+	switch(select("是的:不完全是")) {
 	case 1:
-		mes "[Poet Nell]";
-		mes "What song do you want??";
+		mes "[流浪詩人內爾]";
+		mes "你想要什?歌??";
 		next;
-		switch(select("Poet of Bragie:Chaos in Eternity:Sunset Assassin:Ring of Nibelungen")) {
+		switch(select("布萊奇之詩:永遠的混沌:刺客的黃昏:尼貝隆根之戒指")) {
 		case 1:
 			cutin "god_nelluad02",2;
-			mes "[Poet Nell]";
-			mes "Poet of Bragie!";
-			mes "You must have a keen ear.";
+			mes "[流浪詩人內爾]";
+			mes "布萊奇之詩!";
+			mes "你必須用一雙敏銳的耳朵來聆聽。";
 			soundeffect "bragis_poem.wav",0;
 			break;
 		case 2:
 			cutin "god_nelluad02",2;
-			mes "[Poet Nell]";
-			mes "Chaos in Eternity...";
-			mes "This is a great piece but I wouldn't recommend it while dining...";
+			mes "[流浪詩人內爾]";
+			mes "混亂的永恒...";
+			mes "這個很好的但我不會推薦在用餐時聽它...";
 			soundeffect "chaos_of_eternity.wav",0;
 			break;
 		case 3:
 			cutin "god_nelluad02",2;
-			mes "[Poet Nell]";
-			mes "Sunset Assassin!";
-			mes "Do you like Assassins?";
-			mes "This song tells of a legendary Assassin Cross that lived in the desert.";
+			mes "[流浪詩人內爾]";
+			mes "刺客的黃昏!";
+			mes "你喜歡刺客嗎?";
+			mes "這首歌講述了一個生活在沙漠中傳奇刺客的故事。";
 			soundeffect "assassin_of_sunset.wav",0;
 			break;
 		case 4:
 			cutin "god_nelluad02",2;
-			mes "[Poet Nell]";
-			mes "Ring of Nibelungen...";
-			mes "This song has quite an interesting story~";
+			mes "[流浪詩人內爾]";
+			mes "尼貝隆根的指環...";
+			mes "這首歌是一個有趣的故事~";
 			next;
 			soundeffect "ring_of_nibelungen.wav",0;
-			mes "^4d4dff There was a river named Rhein that";
-			mes "that would shine as if made of gold.";
-			mes "It's secret hidden from all since";
-			mes "before this story was told...^000000";
+			mes "^4d4dff從前，有一條叫萊茵的河，它就好像";
+			mes "會?光似的,好像金子做的";
+			mes "在這個故事傳開之前";
+			mes "誰也不知道它蘊含著怎樣的秘密...^000000";
 			next;
-			mes "^4d4dff Valhalla was born from the goddess Freya.";
-			mes "The envious Rocky destroyed the goddess of beauty.^000000";
-			mes "^4d4dff Out of it's depths was born a ring made of fire.";
-			mes "A ring so strong it held the god's desires~^000000";
+			mes "^4d4dff瓦爾哈拉殿堂女神芙蕾婭出生";
+			mes "在洛基弒殺女神之時^000000";
+			mes "^4d4dff 她幻化成一枚熔火之戒";
+			mes "一枚承載了女神願望的戒指~^000000";
 			next;
-			mes "^4d4dff Alberich's treasure now holds that power.";
-			mes "The power of the ring that held all the god's desires.^000000";
+			mes "^4d4dff這就是承載了無限力量的尼貝隆根至寶";
+			mes "這枚指環代表了所有神的欲望^000000";
 			next;
-			mes "^4d4dff The treasure was used to buy the world's soul.";
-			mes "A soul purchased with the weight of gold.^000000";
+			mes "^4d4dff它就是當時世界的靈魂至寶";
+			mes "根本無法用金錢來衡量它^000000";
 			next;
-			mes "^4d4dff Rocky afraid of losing control. transforms poor Alberich to the shape of a toad.";
+			mes "^4d4dff 洛基害怕戒指失去控制。將尼貝隆根，也就是國王變幻成了蟾蜍的形狀.";
 			next;
-			mes "^4d4dff Alberich swears with the last of his breath, that his treasured ring will curse it's wearer till death.";
+			mes "^4d4dff 尼貝隆根死之前誓下毒咒，佩戴者將會很快迎接死亡。";
 			next;
-			mes "^4d4dff Forever will the bearer be, cursed with Rocky's jealousy.";
+			mes "^4d4dff 即便是死後，尼貝隆根的咒語也將永遠纏身。";
 			break;
 		}
 		break;
 	case 2:
 		cutin "god_nelluad03",2;
-		mes "[Poet Nell]";
-		mes "Why not?";
-		mes "Why would you stare at me like that if you didn't want to listen to my playing";
+		mes "[流浪詩人內爾]";
+		mes "你不想聽?";
+		mes "既然不想聽，那你為什?盯著我";
 		next;
-		select("You look like someone I know.");
+		select("你看起來像我認識的人");
 		cutin "god_nelluad04",2;
-		mes "[Poet Nell]";
-		mes "Eh?";
-		mes "No way!";
-		mes "Maybe you're confused..!";
+		mes "[流浪詩人內爾]";
+		mes "呃...";
+		mes "不!";
+		mes "也許你混淆了..!";
 		next;
-		mes "[Poet Nell]";
-		mes "Yes, I look quite common...";
-		mes "But I doubt we've ever met before.";
+		mes "[流浪詩人內爾]";
+		mes "看起來眼熟這也很正常...";
+		mes "我好像也覺得我們之前見過。";
 		next;
 		cutin "god_nelluad01",255;
-		mes "- Nell seems embarrassed, then starts playing very complicated music -";
+		mes "- 內爾似乎有點尷尬,然後開始玩弄覆雜的音樂 -";
 		break;
 	}
 	close2;
@@ -570,20 +572,20 @@ spl_in01,172,225,3	script	Wandering Poet#ep13	51,{
 	end;
 }
 
-spl_in01,182,213,1	script	Resting Laphine#ep13_1	438,{
+spl_in01,182,213,1	script	休息中的守護精靈#ep13_1	438,{
 	if ((isequipped(2782) > 0) && (ep13_2_rhea > 99)) {
-		mes "[Resting Laphine]";
-		mes "The poet on the stage is mysterious.";
-		mes "The moment you came here...";
-		mes "He arrived and started playing music.";
+		mes "[休息中的守護精靈]";
+		mes "詩人stagie是神秘的。";
+		mes "當你來到這里...";
+		mes "他來了,開始彈奏音樂。";
 		next;
-		mes "[Resting Laphine]";
-		mes "This is music from your country yes?";
-		mes "I think it sounds great.";
+		mes "[休息中的守護精靈]";
+		mes "這音樂是起源你的國家嗎?";
+		mes "我認為它聽起來不錯。";
 		close;
 	}
 	else {
-		mes "[Resting Laphine]";
+		mes "[休息中的守護精靈]";
 		mes "IyazLarsSe Or An.";
 		mes "marLoOsa Yee NeiBur";
 		mes "Rinisehrnea Mu...? ";
@@ -591,19 +593,19 @@ spl_in01,182,213,1	script	Resting Laphine#ep13_1	438,{
 	}
 }
 
-spl_in01,181,218,5	script	Resting Laphine#ep13_2	446,{
+spl_in01,181,218,5	script	休息中的守護精靈#ep13_2	446,{
 	if ((isequipped(2782) > 0) && (ep13_2_rhea > 99)) {
-		mes "- He is nodding his head to the sound of the music -";
+		mes "- 他點頭的音樂的聲音 -";
 		next;
-		mes "[Resting Laphine]";
-		mes "Do you know how to play a similar sound?";
-		mes "This tone is unbelievable.";
+		mes "[休息中的守護精靈]";
+		mes "你知道如何玩類似的聲音嗎?";
+		mes "這真是難以置信";
 		close;
 	}
 	else {
-		mes "- He is nodding his head to the sound of the music -";
+		mes "- 他點頭的音樂的聲音 -";
 		next;
-		mes "[Resting Laphine]";
+		mes "[休息中的守護精靈]";
 		mes "GothTingNoth Di~ nar..";
 		mes "DiebIyazNud Yu FarAn";
 		mes "nesFarDor U ~";
@@ -611,101 +613,101 @@ spl_in01,181,218,5	script	Resting Laphine#ep13_2	446,{
 	}
 }
 
-spl_in01,161,213,7	script	Dining Laphine#ep13	447,{
+spl_in01,161,213,7	script	用餐中的守護精靈#ep13	447,{
 	if ((isequipped(2782) > 0) && (ep13_2_rhea > 99)) {
-		mes "[Dining Laphine]";
-		mes "I got bored eating home cooked food.";
-		mes "The only thing that keeps me coming here is fruit soup...";
+		mes "[用餐中的守護精靈]";
+		mes "我無聊的吃煮熟的食物。";
+		mes "唯一讓我來這里是水果湯……";
 		next;
-		mes "[Dining Laphine]";
-		mes "Hey you!";
-		mes "Why are you staring at me eating dinner?";
+		mes "[用餐中的守護精靈]";
+		mes "嘿,你!";
+		mes "你為什?盯著我吃晚餐?";
 		close;
 	}
 	else {
-		mes "[Dining Laphine]";
+		mes "[用餐中的守護精靈]";
 		mes "NothFarLu Ra...? ";
 		mes "RuffYur..!";
 		next;
-		mes "- He is giving me a odd stare as he eats his dinner -";
+		mes "- 他給了我一個奇怪的盯著他吃晚飯 -";
 		close;
 	}
 }
 
-spl_in01,162,202,5	script	Laphine taking notes#1	436,{
+spl_in01,162,202,5	script	記事中的守護精靈#1	436,{
 	if ((isequipped(2782) > 0) && (ep13_2_rhea > 99)) {
-		mes "[Laphine taking notes]";
-		mes "We are quite impressed by the poet.";
-		mes "We Laphine love music as well.";
-		mes "I never imagined that I would ever hear such exotic music.";
+		mes "[記事中的守護精靈]";
+		mes "我們非常印象深刻的詩人.";
+		mes "我們Laphine愛音樂.";
+		mes "我從來沒有想到會聽到這樣奇異的音樂.";
 		next;
-		mes "[Laphine taking notes]";
-		mes "I want to study music someday.";
-		mes "I plan to write much about the study of instruments and music";
+		mes "[記事中的守護精靈]";
+		mes "有一天我想學習音樂.";
+		mes "我打算寫很多關於樂器和音樂的研究";
 		next;
-		mes "[Laphine taking notes]";
-		mes "Someday you should listen to mu people's music.";
+		mes "[記事中的守護精靈]";
+		mes "總有一天你應該聽人們的音樂.";
 		close;
 	}
 	else {
-		mes "[Laphine taking notes]";
+		mes "[記事中的守護精靈]";
 		mes "TiTalLars Ur tasThorNoth O AnImanWha.";
 		mes "FusLuRuff..... Mu TingLuAla Yee AnmanAndu";
 		next;
-		mes "- He seems frustrated that you don't understand him -";
+		mes "- 他似乎很失望,你不了解他 -";
 		close;
 	}
 }
 
-spl_in01,167,207,7	script	Silent Laphine#ep13	445,{
-	mes "- He is almost sleeping but he is still managing to hold a cup with a drink in it. He must be really tired-";
+spl_in01,167,207,7	script	靜寂的Laphine#ep13	445,{
+	mes "- 他幾乎是睡覺但他仍設法保持一個杯子喝。他一定很累了-";
 	close;
 }
 
-spl_in01,180,201,3	script	Laphine Soldier#ep13_1	461,{
+spl_in01,180,201,3	script	守護精靈士兵#ep13_1	461,{
 	if ((isequipped(2782) > 0) && (ep13_2_rhea > 99)) {
-		mes "[Laphine Soldier]";
-		mes "You are a stranger here, aren't you?";
-		mes "I am watching him to prevent anything bad from happening.";
+		mes "[守護精靈士兵]";
+		mes "你是一個陌生人,不是嗎?";
+		mes "我看著他阻止任何不好的事情?生.";
 		next;
-		mes "[Laphine Soldier]";
-		mes "Definitely you are involved.";
-		mes "The upper side people allow you to pass here...";
-		mes "But nobody knows what's going to happen in this battlefield.";
+		mes "[守護精靈士兵]";
+		mes "肯定你.";
+		mes "上面的人讓你通過這里...";
+		mes "但沒有人知道會?生什?在這個戰場.";
 		next;
-		mes "[Laphine Soldier]";
-		mes "Anyway, what's that instrument over there?";
-		mes "We have a similar one...";
-		mes "But it sounds totally different.";
+		mes "[守護精靈士兵]";
+		mes "不管怎?說,什?樂器??";
+		mes "我們有一個類似的。..";
+		mes "但是它聽起來完全不同.";
 		close;
 	}
 	else {
-		mes "[Laphine Soldier]";
+		mes "[守護精靈士兵]";
 		mes "FusVohlAnu Ur Lon.";
 		mes "LoUdenFar Ha Dormaur?";
 		mes "...marAmanYur Mu.";
 		next;
-		mes "-The Laphine Soldier wants to tell you something, but just stops talking as you give him a blank stare -";
+		mes "-守護精靈士兵想要告訴你一件事,但就停止說話當你給他瞪了他一眼 -";
 		close;
 	}
 }
 
-spl_in01,189,207,3	script	Laphine Staff#ep13_1	439,{
+spl_in01,189,207,3	script	服務生守護精靈#ep13_1	439,{
 	if ((isequipped(2782) > 0) && (ep13_2_rhea > 99)) {
-		mes "[Laphine Staff]";
-		mes "Hm, what's up?";
-		mes "I'm sorry, but we don't sell food to strangers.";
+		mes "[服務生守護精靈]";
+		mes "嗯,怎?了?";
+		mes "很抱歉,我們不出售食品陌生人.";
 		next;
-		mes "[Laphine Staff]";
-		mes "You guys also need to be careful of food here.";
-		mes "Food is scarce here.";
+		mes "[服務生守護精靈]";
+		mes "你們還需要食物.";
+		mes "這里食物缺乏.";
 		next;
-		mes "[Laphine Staff]";
-		mes "You're going to have to find food somewhere else.";
+		mes "[服務生守護精靈]";
+		mes "你在別處尋找食物.";
 		close;
 	}
 	else {
-		mes "[Laphine Staff]";
+		mes "[服務生守護精靈]";
 		mes "VeldAnoWeh Or ";
 		mes "TurWos";
 		mes "......ah...";
@@ -715,20 +717,20 @@ spl_in01,189,207,3	script	Laphine Staff#ep13_1	439,{
 	}
 }
 
-spl_in01,154,207,5	script	Laphine Staff#ep13_2	440,{
+spl_in01,154,207,5	script	服務生守護精靈#ep13_2	440,{
 	if ((isequipped(2782) > 0) && (ep13_2_rhea > 99)) {
-		mes "[Laphine Staff]";
-		mes "his camp serves a military purpose. But we also have a need for bars.";
+		mes "[服務生守護精靈]";
+		mes "他的陣營服務於軍事目的。但我們也需要有一個酒吧。";
 		next;
-		mes "[Laphine Staff]";
-		mes "How else can a soldier release stress if not through drinking...";
+		mes "[服務生守護精靈]";
+		mes "如何一個士兵還能釋放壓力,不是通過喝酒嗎...";
 		next;
-		mes "[Laphine Staff]";
-		mes "We are here to support the laphine soldier by giving good drinks and entertainment.";
+		mes "[服務生守護精靈]";
+		mes "我們在這里支持守護精靈士兵給好飲料和娛樂.";
 		close;
 	}
 	else {
-		mes "[Laphine Staff]";
+		mes "[服務生守護精靈]";
 		mes "NorVerNuff Ee Re!";
 		mes "remuDurOdes Mu AshFus~!";
 		mes "OdesTalWeh Ur??? ";
@@ -736,70 +738,70 @@ spl_in01,154,207,5	script	Laphine Staff#ep13_2	440,{
 	}
 }
 
-spl_in01,122,314,5	script	High-Ranked Soldier#ep13	461,{
+spl_in01,122,314,5	script	上級守護精靈戰士#ep13	461,{
 	if ((isequipped(2782) > 0) && (ep13_2_rhea > 99)) {
-		mes "[High-Ranked Soldier]";
-		mes "Are there any new supplies?";
+		mes "[上級守護精靈戰士]";
+		mes "其他任何新的供應嗎?";
 		next;
-		mes "[Laphine Soldier]";
-		mes "This sword just arrived...";
-		mes "This is inspired by stars, and we tested it by cutting the thread floating over the water.";
+		mes "[上級守護精靈戰士]";
+		mes "這把劍剛到...";
+		mes "這是靈感來自恒星,我們測試它通過減少線程漂浮在水面上.";
 		next;
-		mes "[High-Ranked Soldier]";
-		mes "Hmm, we rarely used swords. But it looks great as a decoration.";
+		mes "[上級守護精靈戰士]";
+		mes "嗯,我們很少使用劍。但是作為裝飾看起來偉大.";
 		next;
-		mes "- Seems their busy talking about weapons -";
+		mes "- 看來他們正在討論武器 -";
 		close;
 	}
 	else {
-		mes "[High-Ranked Soldier]";
+		mes "[上級守護精靈戰士]";
 		mes "NorVerNuff Ee Re....";
 		next;
-		mes "[Laphine Soldier]";
+		mes "[上級守護精靈戰士]";
 		mes "FusVerAlah Di ";
 		mes "ModNorNor U DimVohlWeh O DimAmannea An WosAnoNoh An AnduMeOdes So TalAdor.";
 		next;
-		mes "[High-Ranked Soldier]";
+		mes "[上級守護精靈戰士]";
 		mes "DurNohHir Ha UorVaThus Di AshNuffLon U mahNuffThus U RuAmanAgol Ir NohHir...?";
 		close;
 	}
 }
 
-spl_in01,122,311,1	script	Laphine Soldier#ep13_2	447,{
+spl_in01,122,311,1	script	一般守護精靈戰士#ep13_2	447,{
 	if ((isequipped(2782) > 0) && (ep13_2_rhea > 99)) {
-		mes "[Laphine Soldier]";
-		mes "Are you a stranger?";
-		mes "Have you come here to see the Laphine's military storage?";
+		mes "[一般守護精靈戰士]";
+		mes "你是陌生人嗎?";
+		mes "你來這里看Laphine軍方存儲?";
 		next;
-		mes "[High-Ranked Soldier]";
-		mes "Nevermind. These are useless to them...";
-		mes "How can this delicate sword be used by those brutes...?";
+		mes "[一般守護精靈戰士]";
+		mes "別介意。這些是無用的...";
+		mes "這種微小的劍如何對抗這些野獸...?";
 		next;
-		mes "[Laphine Soldier]";
+		mes "[一般守護精靈戰士]";
 		mes "O";
 		close;
 	}
 	else {
-		mes "[High-Ranked Soldier]";
+		mes "[士兵]";
 		mes "NorVerNuff Ee Re....";
 		next;
-		mes "[Laphine Soldier]";
+		mes "[士兵]";
 		mes "FusVerAlah Di ";
 		mes "ModNorNor U DimVohlWeh O DimAmannea An WosAnoNoh An AnduMeOdes So TalAdor.";
 		next;
-		mes "[High-Ranked Soldier]";
+		mes "[士兵]";
 		mes "DurNohHir Ha UorVaThus Di AshNuffLon U mahNuffThus U RuAmanAgol Ir NohHir...?";
 		close;
 	}
 }
 
 // ep33_2_dailybs
-splendide,121,259,3	script	Fairy#ep13bs1	436,{
+splendide,121,259,3	script	精靈#ep13bs1	436,{
 	if (isequipped(2782) == 1) {
-		mes "[Fairy]";
-		mes "Have you ever gone to the East side?";
-		mes "Theres lots of ice~";
-		mes "How cold...";
+		mes "[精靈]";
+		mes "你曾經去了東區嗎?";
+		mes "有大量的冰~";
+		mes "多冷...";
 		close;
 	}
 	else {
@@ -811,20 +813,20 @@ splendide,121,259,3	script	Fairy#ep13bs1	436,{
 	}
 }
 
-splendide,163,264,3	script	Fairy#ep13bs2	438,{
+splendide,163,264,3	script	精靈#ep13bs2	438,{
 	if (isequipped(2782) == 1) {
-		mes "[Fairy]";
-		mes "What are you looking at!";
+		mes "[精靈]";
+		mes "你在看什?!";
 		next;
-		mes "[Fairy]";
-		mes "Oh me! You know beauty when you see it don't you~?!";
+		mes "[精靈]";
+		mes "哦我!你知道當你看到它你不美~?!";
 		close;
 	}
 	else {
-		mes "[nes]";
+		mes "[精靈]";
 		mes "UorVeLars No Ador";
 		next;
-		mes "[nes]";
+		mes "[精靈]";
 		mes "SeGothShar An AshDur";
 		close;
 	}

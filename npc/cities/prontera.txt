@@ -1,4 +1,4 @@
-//===== rAthena Script =======================================
+﻿//===== rAthena Script =======================================
 //= Prontera Town
 //===== Description: =========================================
 //= NPCs in Prontera
@@ -19,210 +19,212 @@
 // Prontera
 //============================================================
 -	script	Guard#pront::prtguard	105,{
-	mes "[Prontera Guard]";
-	mes "Welcome to Prontera.";
+	mes "[普隆德拉 警備兵]";
+	mes "歡迎到普隆德拉.";
 	close;
 }
-prontera,223,99,1	duplicate(prtguard)	Guard#2pront	105
-prontera,229,104,5	duplicate(prtguard)	Guard#3pront	105
-prontera,47,339,5	duplicate(prtguard)	Guard#4pront	105
+prontera,223,99,1	duplicate(prtguard)	警備兵#2pront	8W_SOLDIER
+prontera,229,104,5	duplicate(prtguard)	警備兵#3pront	8W_SOLDIER
+prontera,47,339,5	duplicate(prtguard)	警備兵#4pront	8W_SOLDIER
 
-prontera,101,288,3	script	Shuger#pront	98,{
-	mes "[Shuger]";
-	mes "Outside the safety of the city, there is a pink beast known as ^000077Poring^000000.";
+prontera,101,288,3	script	夏格#pront	4W_M_02,{
+	mes "[夏格]";
+	mes "城外的原野有一種粉紅色的魔物叫做 '^FF8888波利^000000'.";
 	next;
-	mes "[Shuger]";
-	mes "Though it's cute in appearance and does not actively harm people, Poring is known to absorb items that are on the ground into its own body.";
+	mes "[夏格]";
+	mes "雖然他們長得很可愛而且不會攻擊人類, 但是他們會偷取戰利品的行為是眾所皆知的.";
 	next;
-	mes "[Shuger]";
-	mes "So if there's something on the ground that you want to pick up, be careful lest it be consumed by a Poring. Then again... Porings are pretty weak...";
+	mes "[夏格]";
+	mes "他們只要看到地上有東西就會撿, 小心自己掉落的物品不要被波利撿走, 否則有可能會被消化掉~ 不過他們非常弱..";
 	next;
-	mes "[Shuger]";
-	mes "The green colored ^000077Poporing^000000 is tougher than Poring. Newbies generally make the mistake of attacking it without being aware of its power... So be careful!";
-	close;
-}
-
-prontera,54,240,6	script	Tono#pront	97,{
-	mes "[Tono]";
-	mes "Did you know?";
-	next;
-	mes "[Tono]";
-	mes "The larva of Creamy is Fabre. So, those green little wormy things are actually the babies of those pinkish, purply butterfly things you see around.";
-	next;
-	mes "[Tono]";
-	mes "But before Fabres can become Creamys, they go into a pupa stage. When that happens, they turn into these dark purple cocoons we call Pupa. Simple, huh?";
-	next;
-	mes "[Tono]";
-	mes "There's another monster that goes through a really big change... Pickys.";
-	next;
-	mes "[Tono]";
-	mes "Pickys are so cute when they're young, but when they grow up, they turn into those big, gawky looking Peco Pecos. Talk about awkward puberty.";
+	mes "[夏格]";
+	mes "除了粉紅色的波利以外, 還有綠色的叫做 ^008800波波利^000000. 他們跟粉紅色的波利長得很像但是比較強壯.";
+	mes "初學者常常會把波波利誤認為和波利一樣弱小的魔物, 結果慘遭滅殺!";
 	close;
 }
 
-prontera,106,116,6	script	Merideth#pront	91,{
-	mes "[Merideth]";
-	mes "The weather was nice on my day off so my family and I went for a picnic. We chose to go to a slightly secluded area where I saw something really interesting...";
+prontera,54,240,6	script	圖諾#pront	4W_M_01,{
+	mes "[圖諾]";
+	mes "你知道嗎?";
 	next;
-	mes "[Merideth]";
-	mes "It was a large group of Giant Hornets! What was even weirder was that they were all controlled by this one Queen Bee, following her every command.";
+	mes "[圖諾]";
+	mes "克瑞米的幼蟲是綠棉蟲.在地上隨處可見的那些綠色小蟲子, 其實是那些粉紅色的蝴蝶的小寶寶.";
 	next;
-	mes "[Merideth]";
-	mes "They might just be bugs, but I think they've got the right idea. Men really ought to take commands from us women... We do things right!";
+	mes "[圖諾]";
+	mes "不過在綠棉蟲進化到克瑞米之前, 它們會進入成蛹階段.當?生這種情況的時候, 綠棉蟲會變成那些暗紫色蠶蛹, 一般我們稱之為——蟲蛹.很簡單, 對吧?";
+	next;
+	mes "[圖諾]";
+	mes "還有另外一個魔物, 它的變化我覺得更為巨大...這個魔物就是——小雞.";
+	next;
+	mes "[圖諾]";
+	mes "小雞在幼年期特別特別可愛, 萌呆眾生.不過當它長大之後, 會變成一只巨大的, 看起來笨笨的大嘴鳥.總覺得充滿喜感, 不是??^-^";
 	close;
 }
 
-prontera,160,133,2	script	YuPi#pront	102,{
-	mes "[YuPi]";
-	mes "Although many monsters may look the same, be careful! There are variations among monsters that have the same basic form.";
+prontera,106,116,6	script	梅麗德絲#pront	4_F_02,{
+	mes "[梅麗德絲]";
+	mes "因為休假時天氣很好, 所以和家人出來郊遊.在尋找一些悠閑的地方時, 在森林里?現了非常有趣的事——";
+	mes "看見了非常大量的蜂群!";
 	next;
-	mes "[YuPi]";
-	mes "One monster, that looks just like a peaceful and weak one that you've already encountered, may actually be wild and ferocious!";
+	mes "[梅麗德絲]";
+	mes "從出生以來沒有看過那?多的蜂群, 但是比那更驚訝的是, 我看到對蜂群?號施令的蜂後!";
 	next;
-	mes "[YuPi]";
-	mes "You can tell these kinds of monsters apart by their body color. Wilder and more powerful monsters have more dangerous looking colors.";
+	mes "[梅麗德絲]";
+	mes "不過峰後操縱的僅僅是些昆蟲, 我時常在想, 如果我可以像她那樣地操縱這世上的男人那該有多好...";
 	close;
 }
 
-prontera,149,202,2	script	YuNa#pront	700,{
-	mes "[YuNa]";
-	mes "Behold...";
-	mes "Mighty Odin!";
-	mes "God of wisdom!";
-	mes "God of war!";
+prontera,160,133,2	script	佑比#pront	8_F,{
+	mes "[佑比]";
+	mes "有很多樣子看起來差不多, 但是顏色略微有所不同的魔物.碰到這類型的魔物一定要小心, 不要被他們的外表蒙蔽!";
 	next;
-	mes "[YuNa]";
-	mes "Here, in Rune-Midgarts, we serve Odin, the fearsome god who sacrificed one of his eyes in order to acquire wisdom.";
+	mes "[佑比]";
+	mes "同一個外形的魔物也可能會變身為更兇暴猛烈的模樣, 要是隨便任意的觸碰到那種家夥的話, 那麻煩可就大咯.";
 	next;
-	mes "[YuNa]";
-	mes "The statue you see behind of me is a sculpture of mighty Odin. But, it's a shame because it's such a bad likeness.";
-	next;
-	mes "[YuNa]";
-	mes "I mean, this statue is totally different from our image of Odin. I guess the sculptor took too many artistic liberties.";
-	next;
-	mes "[YuNa]";
-	mes "I bet the first time you saw this statue, you thought, '^3355FFOh, what a nice muscle man on a horse^000000.'";
-	next;
-	mes "[YuNA]";
-	mes "But this statue is obviously not muscular enough, not godly enough to fairly represent a god! Maybe if he had a halo?";
+	mes "[佑比]";
+	mes "你可以用它們身體所?出的光芒來判斷, 力量越是強大的家夥, 身上就越是透漏著危險的光芒.";
 	close;
 }
 
-prontera,216,70,2	script	Strife#pront	48,{
+prontera,149,202,2	script	佑娜#pront	8_F_GIRL,{
+	mes "[佑娜]";
+	mes "奧丁";
+	mes "是我們所侍奉的神.";
+	mes "他被稱之為戰爭之神,.";
+	mes "也叫做智慧之神.";
+	next;
+	mes "[佑娜]";
+	mes "為了子女, 他甚至可以犧牲掉自己的一只眼睛.聽說那邊那座噴水池里的銅像就是仿照他的模樣雕塑出來的銅像.";
+	next;
+	mes "[佑娜]";
+	mes "但是也真是的..不知道雕塑家是誰..居然把他雕塑成那個怪模樣.那和我們心中的奧丁神的形象完全不符..真不知道那個雕塑家心里在想些什?~~";
+	next;
+	mes "[佑娜]";
+	mes "你看, 頭上沒戴著寬大的青色帽子, 也沒騎著神馬.一點都不像是奧丁神嘛.";
+	next;
+	mes "[佑娜]";
+	mes "我知道你第一次看到肯定會想, '^3355FF馬上面的男人真帥^000000.'";
+	next;
+	mes "[佑娜]";
+	mes "但是這個雕塑完全不能體現出奧丁的英勇和偉大, 你覺得呢?";
+	close;
+}
+
+prontera,216,70,2	script	斯特拉依普#pront	1_M_02,{
 	if (Class == Job_Novice) {
 		if (event_prt_nov_dreamtalk == 0) {
-			mes "[Strife]";
-			mes "Whew!";
-			mes "Man oh man...";
-			mes "I'm gonna be such";
-			mes "an awesome Knight!";
+			mes "[斯特拉依普]";
+			mes "哇!";
+			mes "好威風...";
+			mes "我應該能成為";
+			mes "很棒的騎士!";
 			next;
-			mes "[Strife]";
-			mes "I know, I know...";
-			mes "First, I gotta be a Swordie. But if I keep practicing, I can become an awesome Swordie. And then after that...";
+			mes "[斯特拉依普]";
+			mes "我明白, 我明白...";
+			mes "首先, 我必須成為劍士. 如果我繼續練習, 我就能成為一名劍士. 在那之後...";
 			next;
-			mes "[Strife]";
-			mes "I'll be the most";
-			mes "awesomest Knight around!";
-			mes "It's... It's my most precious dream.";
+			mes "[斯特拉依普]";
+			mes "我將會是, ";
+			mes "最棒的騎士, !";
+			mes "這是... 我最大的夢想.";
 			next;
-			mes "[Strife]";
-			mes "MAGNUM BREAK!";
+			mes "[斯特拉依普]";
+			mes "突破!";
 			next;
-			if (select("I wanna be strong too!:Um... Do you best.") == 1) {
+			if (select("我想變很強!:恩... 你是最好的.") == 1) {
 				set event_prt_nov_dreamtalk,1;
-				mes "[Strife]";
-				mes "Wow...!";
-				mes "That's so awesome!";
-				mes "We both share the";
-				mes "same dream!";
+				mes "[斯特拉依普]";
+				mes "哇...!";
+				mes "好棒!";
+				mes "我們有著, ";
+				mes "相同的夢想．!";
 				next;
-				mes "[Strife]";
-				mes "Hey, if you wanna become a Swordie, you gotta go to Izlude. There, you can go ahead and take the Swordman job test. The first time, I, um, failed miserably. But I won't fail again!";
+				mes "[斯特拉依普]";
+				mes "想成為劍士的話, 你得要到普隆德拉的衛星都市依斯魯得去通過測試才行.雖然不久前很可惜的測試失敗了, 但是!我現在不會再重蹈覆轍!";
 				next;
-				mes "[Strife]";
-				mes "Training! Training! Gotta keep training! You need to be strong too! Once we both get stronger, we'll meet again!";
+				mes "[斯特拉依普]";
+				mes "修練!修練!努力的修練!你要加油!等到我們都變強了再見吧!";
 				close;
 			}
-			mes "[Strife]";
-			mes "Heh heh! I will for sure! 'Strife, the courageous Knight.' It sounds cool, doesn't it?";
+			mes "[斯特拉依普]";
+			mes "嘿嘿! 我肯定是! '最響亮的, 勇敢騎士.' 聽起來很酷, 不是嗎?";
 			close;
 		}
 		else {
-			mes "[Strife]";
-			mes "Fight...!";
-			mes "Fight Fight FIGHT!";
+			mes "[斯特拉依普]";
+			mes "打擊...!";
+			mes "打擊 打擊 打擊!";
 			close;
 		}
 	}
 	else if (Class != Job_Novice) {
 		if (event_prt_nov_dreamtalk == 1) {
-			mes "[Strife]";
-			mes "Hey...!";
-			mes "You look different now. *Gasp* You've gotten... ^993333stronger^000000. Wow, that's so coooool!";
+			mes "[斯特拉依普]";
+			mes "阿...!";
+			mes "你看起來不太一樣了. *喘息* 你變得好... ^993333強^000000. 哇, 好酷喔!";
 			next;
-			mes "[Strife]";
-			mes "I'm so jealous!";
-			mes "I guess that means";
-			mes "that now, I gotta";
-			mes "train even harder!";
+			mes "[斯特拉依普]";
+			mes "我很嫉妒!";
+			mes "我想, ";
+			mes "我也要更努, ";
+			mes "的鍛煉了!";
 			next;
 			set event_prt_nov_dreamtalk,2;
 			getitem 2501,1; //Hood
-			mes "[Strife]";
-			mes "This is, well, for you to help you get even stronger. I guess I want to thank you for being such a good example.";
+			mes "[斯特拉依普]";
+			mes "所以嘛..我才要你奮?向上的啊.. 看來, 我也應該要更努力才是了喔!這就是收獲,";
 			close;
 		}
 		else if (event_prt_nov_dreamtalk == 2) {
-			mes "[Strife]";
-			mes "Fight! Fight!";
+			mes "[斯特拉依普]";
+			mes "戰鬥! 戰鬥!";
 			close;
 		}
-		mes "[Strife]";
-		mes "Whew!";
-		mes "Man oh man...";
-		mes "I'm gonna be such";
-		mes "an awesome Knight!";
+		mes "[斯特拉依普]";
+		mes "哇!";
+		mes "好威風...";
+		mes "我應該能成為";
+		mes "很棒的騎士!";
 		next;
-		mes "[Strife]";
-		mes "I know, I know...";
-		mes "First, I gotta be a Swordie. But if I keep practicing, I can become an awesome Swordie. And then after that...";
+		mes "[斯特拉依普]";
+		mes "知道了, 知道了...";
+		mes "想要成為騎士的話得要先成為劍士.然後再繼續修練啊...";
 		next;
-		mes "[Strife]";
-		mes "I'll be the most";
-		mes "awesomest Knight around!";
-		mes "It's... It's my most precious dream.";
+		mes "[斯特拉依普]";
+		mes "不知怎?的";
+		mes "只要看到騎士我就覺得全身熱血沸騰情緒高漲!";
+		mes "這是... 這是我最珍貴的夢想.";
 		next;
 		if (select("Do your best.:Quit it, kid.") == 1) {
-			mes "[Strife]";
-			mes "Yes, yes of course! Someday, I'll even be as strong as you! When that day comes, I hope that we can train together!";
+			mes "[斯特拉依普]";
+			mes "當然?!以後如果我變得跟你一樣強, 到各處去冒險, 在路上跟你碰面的話, 你可別裝做不認識我喔!";
 			close;
 		}
-		mes "[Strife]";
+		mes "[斯特拉依普]";
 		mes "Wha--?";
-		mes "Fine! But I'm gonna keep on training, and we'll see who gets the last laugh!";
+		mes "哈!哈!等著看吧!我以後一定會變的比你還強的!";
 		close;
 	}
 }
 
-prontera,78,150,3	script	Dairenne#pront	90,{
-	mes "[Towngirl Dairenne]";
+prontera,78,150,3	script	丹尼爾#pront	90,{
+	mes "[鄉村女孩 丹尼爾]";
 	mes "Ahh...";
-	mes "The streets are too crowded these days. *Cough Cough* Look at all this dust, not everything about living in the capital city is good. Anyway, may I help you?";
+	mes "這里的街道可真是擁擠, . *咳、咳、咳* 噢!沙土、灰塵, 這?臟, 我覺得現在的首都並不是什?都好. 有什?需要我幫忙的?";
 	next;
-	if (select("Talk:Cancel") == 1) {
-		mes "[Towngirl Dairenne]";
-		mes "I wonder if you are interested in parties or dresses. Hehehe. These days, the hot topic is definitely the colorful, extravagant, magnificent dresses you can wear.";
+	if (select("交談:取消") == 1) {
+		mes "[鄉村女孩 丹尼爾]";
+		mes "我不知道你是不是喜歡參加宴會和洋裝少女的東西, 霍霍霍……昨天, 我們當中最有趣的話題就是如果給那件漂亮的洋裝染上各種鮮艷的色彩..";
 		next;
-		mes "[Towngirl Dairenne]";
-		mes "To get such dazzling colors, I heard you have to use a dye that you can only get in Morocc. But I also heard that the price is beyond imagination.";
+		mes "[鄉村女孩 丹尼爾]";
+		mes "你必須使用夢羅克出產的染料, 才能夠和那些讓人眼花繚亂的衣服相比, 不過那要花費你很多的錢..";
 		next;
-		mes "[Towngirl Dairenne]";
-		mes "Aahhhh~ I wish I could wear such a dress. Even if it's just once...";
+		mes "[鄉村女孩 丹尼爾]";
+		mes "啊……我希望那件漂亮的洋裝可以陪我渡過人生的最浪漫的一次...";
 		close;
 	}
-	mes "[Towngirl Dairenne]";
-	mes "Eh~? Why talk to me in the first place? What a strange person.";
+	mes "[鄉村女孩 丹尼爾]";
+	mes "你真是一個奇怪的家夥.";
 	close;
 }
 
@@ -230,476 +232,478 @@ prontera,78,150,3	script	Dairenne#pront	90,{
 //============================================================
 /*
 //This NPC has been disabled officially.
-prt_in,178,92,0	script	Curator of Library#pront	57,{
-	mes "[Curator Guiss]";
-	mes "Here, in the Western branch of the Prontera Library, ";
-	mes "we keep records of monsters found in various dungeons scattered around the Rune-Midgarts Kingdom.";
+prt_in,178,92,0	script	圖書館管理員#pront	1_M_LIBRARYMASTER,{
+	mes "[管理員 奇司]";
+	mes "我們圖書館的資料是依照在盧恩 米德加爾特王國各個密穴里的魔物來分類的, ";
+	mes "讓你可以一目了然, 輕松的獲得你所想要的資料.";
 	next;
-	mes "[Curator Guiss]";
-	mes "You'll find that these Monster Encyclopedias are of great convenience,";
-	mes "as creatures are organized by the dungeon in which they reside.";
+	mes "[管理員 奇司]";
+	mes "你會?現這些怪物百科全書有多?方便,";
+	mes "這同時也是冒險家們必讀的書籍, 建議你看一看再離開.";
 	next;
-	mes "[Curator Guiss]";
-	mes "I must say, this is a most useful reference for you adventurers. When dealing with beasts, it's good to be informed and understand what you're up against.";
-	mes "If you would like to peruse monster records organized by their properties, please visit the Eastern branch of our library.";
+	mes "[管理員 奇司]";
+	mes "我必須說, 作為你的冒險參考是很有用的. 與怪物戰鬥時, 你能快速的做出最適當的反擊.";
+	mes "旁邊那間圖書館則是以魔物屬性作為分類的依據, 如果有需要你可以到那里去看看.";
 	close;
 }
 */
 
-prt_in,175,50,0	script	Library Girl#pront	71,{
-	mes "[Library Girl Ellen]";
-	mes "Here in the Eastern branch of the Prontera Library, we provide Monster Encyclopedias in which creatures are organized by their properties. We also have books on Merchant and Blacksmith skills.";
-	mes "Ooh~! The other branch of our library also has many interesting things to read! So if you get a chance, you just might want to visit.";
+prt_in,175,50,0	script	工讀生#pront	1_F_LIBRARYGIRL,{
+	mes "[工讀生 艾倫]";
+	mes "歡迎光臨, 這座圖書館里的資料是依照魔物屬性作為分類的依據, 你可以在這里閱讀相關的書籍.另外, 這里也有部分商人與制鐵匠技能說明的相關書籍.";
+	mes "??員唚羌渫際楣堇鏌燦瀉芏嘀檔靡豢吹暮檬榧? 你可以去參觀一下．";
 	close;
 }
 
-prt_in,47,141,0	script	An Old Man#pront	56,{
-	mes "[Old Man]";
-	mes "The Prontera Culvert sewers have been left unattended for a long time. Now that place is infested with ^000077Thief Bugs^000000!";
+prt_in,47,141,0	script	大叔#pront	1_M_KNIGHTMASTER,{
+	mes "[大叔]";
+	mes "地下水道很久沒有人在此出入.最近有聽說這樣的話：這里已經成為 ^000077盜蟲^000000的天堂了!";
 	next;
-	mes "[Old Man]";
-	mes "These Thief Bugs seem to quickly grab items dropped on the ground, and then run away with them... They're even more annoying than cockroaches!!";
+	mes "[大叔]";
+	mes "無論如何這家夥的盜蟲是無法食用, 並且繁殖力出眾.. 即使世界滅亡也會像蟑螂般存活的~";
 	close;
 }
 
-prt_in,26,31,0	script	An Old Man#2pront	54,{
-	mes "[Old Man]";
-	mes "I dunno if you'll believe me, but I saw the weirdest thing down in the ^000077Culvert Sewers^000000...";
+prt_in,26,31,0	script	大叔#2pront	1_M_JOBGUIDER,{
+	mes "[大叔]";
+	mes "雖然你不知道該不該相信我的話, 但是我在 ^000077下水道^000000中看過非常驚人的事情...";
 	next;
-	mes "[Old Man]";
-	mes "I've been training in the 3rd level for so long that there isn't anything that I don't know about in that area. But when I finally went to the 4th level...";
+	mes "[大叔]";
+	mes "我是第3代負責修理普隆德拉的地下水道, 透過祖先流傳下來的知識中, 在地下水道里沒有我不知道的地方.";
 	next;
-	mes "[Old Man]";
-	mes "There, I saw a shimmering light. I was completely captivated and went to approach it. It must have been some sort of beautiful fairy...";
+	mes "[大叔]";
+	mes "應該是在4樓吧!那時我好像在黑暗當中看見閃亮?光的....";
 	next;
-	mes "[Old Man]";
-	mes "But when I got";
-	mes "close enough,";
-	mes "I saw it was";
-	mes "a ^000077Thief Bug^000000!";
+	mes "[大叔]";
+	mes "當時, ";
+	mes "我一靠近時,";
+	mes "我看到了";
+	mes "^000077盜蟲^000000!";
 	next;
-	mes "[Old Man]";
-	mes "I've never seen a Thief Bug shining with light before! Man, just when you think you've seen it all...";
+	mes "[大叔]";
+	mes "?光的盜蟲嗎!!世界上不也?出那樣光的盜蟲會?出那樣聖潔的色澤!!或許...在世界的某處有無言歌呢...";
 	close;
 }
 
-prt_in,180,20,2	script	Bartender#pront	61,{
-	mes "[Bartender]";
-	mes "Sigh...as more and more people coming into Prontera,";
-	mes "better and better my business has become nowadays. But...";
-	mes "Well, I am having a hard time to keep a good stock of food ingredients.";
+prt_in,180,20,2	script	柏坦得#pront	1_M_PUBMASTER,{
+	mes "[柏坦得]";
+	mes "哎...普龍德拉的人越來越多了,";
+	mes "生意真是越來越難做了. 如果生意好一點就好了...";
+	mes "最近食材越來越難找了說.";
 	next;
-	mes "[Bartender]";
-	mes "As you see, the numbers of the monsters outside of town has been greatly increased and they have caused trouble to my suppliers to deliver the goods at a right time.";
-	mes "I cannot make my ultra nice menus with common ingredients because they are super special!";
+	mes "[柏坦得]";
+	mes "你四處行走應該也感覺到村莊周邊多了許多兇暴的動物吧, 它們已經影響我的供應商供應貨品的時間.";
+	mes "一般普通的材料根本就無法做出我們特級選單上的食物來.!";
 	next;
-	mes "[Bartender]";
-	mes "So I have been contacting super heavy champion hunters for fresh and special ingredients.";
-	mes "But the demand has exceeded the supply in these days.";
+	mes "[柏坦得]";
+	mes "所以我不停的與超級獵人接觸以獲得新鮮食材.";
+	mes "但是最近食材比較少.";
 	next;
-	mes "[Bartender]";
-	mes "I can't keep my business busy without my special menu 'Crunch Crunch Sour' and 'Savory Yum Yum'...*Sigh*";
+	mes "[柏坦得]";
+	mes "我不能少了我的特極菜色 '螞蟻上樹' 與 '蝗蟲香煙'...*嘆氣*";
 	while(1) {
 		next;
-		switch(select("'Crunch Crunch Sour'?:'Savory Yum Yum'?:Cancel.")) {
+		switch(select("'螞蟻上樹'?:'蝗蟲香煙'?:取消.")) {
 		case 1:
-			mes "[Bartender]";
-			mes "The basic ingredients of my Crunch Crunch Sour are the ants roaming inside the Ant Hell in the desert.";
-			mes "Rumor has it that the numbers of the ants have been greatly increased and they have become more violent, so that no one wants to get in the place.";
+			mes "[柏坦得]";
+			mes "那是用沙漠之都夢羅克螞蟻洞窟中的特級螞蟻做成的食物.";
+			mes "但是現在那里的螞蟻數量暴增, 變得更加兇猛, 大家也不願意再去擷取.";
 			next;
-			mes "[Bartender]";
-			mes "*Sigh*...I am afraid that my business days are numbered now.";
+			mes "[柏坦得]";
+			mes "*一聲嘆息*...我很擔心生意會越來越差.";
 			continue;
+
 		case 2:
-			mes "[Bartender]";
-			mes "Savory Yum Yum's basic ingredients are the grasshoppers romping in a place over the west forest. Yeah, it is the best selling menu ever.";
-			mes "Rumor has it that they have become very violent and Bees have built their habitat in the place, so that no one wants to get in there.";
+			mes "[柏坦得]";
+			mes "我們店里選單上人氣最暢銷的菜-西方樹林中蝗蟲所吸食的香煙, 香味十足.";
+			mes "但是現在蝗蟲肆虐為患, 蜜蜂又經常出現穿梭, 沒有人願意去那里獵捕了.";
 			next;
-			mes "[Bartender]";
-			mes "*Sigh*...I am afraid that my business days are numbered now.";
+			mes "[柏坦得]";
+			mes "*嘆氣*...在過不久店里也會漸漸不受歡迎了.";
 			continue;
 		case 3:
-			mes "[Bartender]";
-			mes "Take care of yourself~.";
+			mes "[柏坦得]";
+			mes "請保重~.";
 			close;
 		}
+
 	}
 	end;
 
 }
 
-prt_in,173,24,2	script	Shevild#pront	85,{
-	mes "[Shevild]";
-	mes "Hey, come on over and let's drink! I have lots of interesting stories to tell!";
-	mes "I know lots of things about Prontera. I have seen many fine views and I also have explored some monster lairs around this city.";
+prt_in,173,24,2	script	修畢特#pront	4_M_03,{
+	mes "[修畢特]";
+	mes "快來喔快來喔~快來這里喝一杯, 還有生動有趣的故事可以聽喔!";
+	mes "我常到普隆德拉附近的地方周遊, 可以說是閱歷豐富.其中有的是魔物肆虐的地方, 也有的是風景十分美麗的地方.";
 	next;
-	if (select("How could you enter monster lairs?:Cancel") == 1) {
-		mes "[Shevild]";
-		mes "I may appear to be a drunken man but I am more than meets the eye.";
-		mes "Well, I happened to enter the places for carrying weapons for hunters or for delivering stuffs and whatsoever.";
-		mes "You might think of me as a mere delivery guy,";
+	if (select("你怎?會到那種地方去呢?:取消") == 1) {
+		mes "[修畢特]";
+		mes "我啊, 可以稱的上是無所不能的人呢~";
+		mes "因為啊~我出外去打獵的時候常常會幫人家帶一些武器或是物品的.";
+		mes "可以說是閱歷豐富.其中有的是魔物肆虐的地方, 也有的是風景十分美麗的地方,";
 		next;
-		mes "[Shevild]";
-		mes "But I am very proud of my job. You know how tough the world has become?";
-		mes "No matter how hard a work is, I am not afraid of doing that.";
+		mes "[修畢特]";
+		mes "但是我對自己相當有自信, 最近出現了許多兇暴殘忍的魔物你知道吧?";
+		mes "面對它們, 我可是連眼睛都不眨一下的, 交付給我的事情我從來沒有失敗過.";
 		next;
-		mes "[Shevild]";
-		mes "Anyways, that is how I have explored some strange places like monster lairs...";
-		mes "That is also a reason why I keep my job.";
-		mes "Ah, I just recall being inside the maze and the spooky forest!";
+		mes "[修畢特]";
+		mes "也因為這樣, 所以我才走遍了各個地方甚至到過許多別人所沒去過的奇異地方...";
+		mes "所以我才會那?熱衷我的事業.";
+		mes "嗯...我...又想起那奇異的洞窟和危險的樹林了!";
 		next;
-		switch(select("The Maze?:The Spooky Forest?:Cancel")) {
+		switch(select("奇異的洞窟?:危險的樹林?:不要繼續聽故事")) {
 		case 1:
-			mes "[Shevild]";
-			mes "Yes. Few days ago, I have entered a mysterious maze following a group of hunters at the north of Prontera.";
+			mes "[修畢特]";
+			mes "嗯..說到這..我不久前曾經和一群獵人到普隆德拉北邊某個奇異的洞窟去.";
 			next;
-			mes "[Shevild]";
-			mes "They said that they could get lots and lots of rare items from the maze even if the maze was filled with awfully strong monsters.";
-			mes "So we went there but as soon as we entered, we were just stuck inside the maze, you know.";
+			mes "[修畢特]";
+			mes "雖然那里常有許多兇暴的魔物出沒, 但是那里同時也藏著許多珍奇異寶.";
+			mes "我是跟著技藝高超的獵人一塊去的, 但是一進到里頭還是迷了路.";
 			next;
-			mes "[Shevild]";
-			mes "We were just circling around and then we decided to leave the place. That was one hell of the maze.";
-			mes "But I made up my mind that I would successfully explore the maze one day.";
+			mes "[修畢特]";
+			mes "不管我們再怎?走, 好像都停留在原地的, 根本無法繼續向前進.";
+			mes "結果兩手空空無功而返, 我想有機會的話, 我一定要再去挑戰一次.";
 			next;
-			if (select("How can I get there?:Cancel") == 1) {
-				mes "[Shevild]";
-				mes "Err? Haven't you still toured the outside of Prontera?";
-				mes "The maze can be found inside a forest at the north of Prontera. Go check the north west side of the forest.";
+			if (select("H那個地方要怎?去呢?:不要繼續聽故事") == 1) {
+				mes "[修畢特]";
+				mes "什??我看你連普隆德拉外城都沒去過吧?";
+				mes "從北邊出城墻一直走會有一座森林, 那個地方就在森林的西北方.";
 				close;
 			}
-			mes "[Shevild]";
-			mes "Yeap, be careful when you adventure alone~";
+			mes "[修畢特]";
+			mes "好吧..你要去的話得要記得處處留意小心喔~";
 			close;
 
 		case 2:
-			mes "[Shevild]";
-			mes "When you go outside of Prontera heading to north east, you will arrive at the peaceful ruins. I have been there a while ago, to deliver something to a priest.";
-			mes "I had to pass a forest on the way to the ruins, and the forest was filled with monkeys and raccoons.";
+			mes "[修畢特]";
+			mes "沿著普隆德拉東北方一直走你會看到一座迷人的古代遺跡, 這是住在那里的神父告訴我的t.";
+			mes "神父說在進入遺跡之前許有多猴子與青蛙作用中.";
 			next;
-			mes "[Shevild]";
-			mes "Be forewarned that the forest is not a place to go on a picnic. If you drop something on the ground, the monkeys come out from nowhere and take away all of your possessions.";
+			mes "[修畢特]";
+			mes "了那里真的要處處小心才行, 要是不小心踩到地面上某個機關, 可能會使你掉落到陷阱里, 猴子們就會蹦蹦~ 的跳出來, 把你抓走.";
 			next;
-			if (select("How can I get there?:Cancel") == 1) {
-				mes "[Shevild]";
-				mes "There is no road directly leads to the ruins. But if you go north and keep heading to east, you will get there.";
-				mes "Oh, be careful on your way to the ruins because there are some weird plant things that assault passersby for no reason.";
+			if (select("那個地方要怎?去呢?:不要繼續聽") == 1) {
+				mes "[修畢特]";
+				mes "路走起來有點覆雜, 總之你朝北方出去, 然後繼續往東邊一直走的話, 就可以看見了.";
+				mes "喔, 前往的途中要千萬小心有些像植物的奇怪東西會攻擊路人.";
 				close;
 			}
-			mes "[Shevild]";
-			mes "Yeap, be careful when you adventure alone~";
+			mes "[修畢特]";
+			mes "好吧..你要去的話得要記得處處留意小心喔~";
 			close;
 
 		case 3:
-			mes "[Shevild]";
-			mes "Yeap, be careful when you adventure alone~";
+			mes "[修畢特]";
+			mes "好吧..你要去的話得要記得處處留意小心喔~";
 			close;
 		}
 	}
-	mes "[Shevild]";
-	mes "Come back any time~";
+	mes "[修畢特]";
+	mes "歡迎你隨時回來~";
 	close;
 }
 
-prt_in,177,20,2	script	TenSue#pront	97,{
+prt_in,177,20,2	script	譚修#pront	4W_M_01,{
 	switch(rand(3)) {
 	case 1:
-		mes "[TenSue]";
-		mes "What...?";
-		mes "Sick and tired of killing monsters on fields and in dungeons already? Come on...";
+		mes "[譚修]";
+		mes "什?...?";
+		mes "你已經厭倦在地牢擊殺魔物了? 拜托...";
 		next;
-		mes "[TenSue]";
-		mes "Hahaha, it seems you're pretty confident of your strength, huh? Hmm... Why don't you go join a guild? I mean, all the tough guys are going it.";
+		mes "[譚修]";
+		mes "哈哈哈, 看來你對自己的實力非常有信心, 對吧? 嗯... 你怎?不去加入公會, 我的意思是有很多勇者的公會.";
 		next;
-		mes "[TenSue]";
-		mes "Personally though, I don't know any guilds, so you'll have to ask around. Make some contacts, connections, you know, networking.";
+		mes "[譚修]";
+		mes "我並不知道關於任何一個公會. 你必須在附近打聽, 你懂的.";
 		next;
-		mes "[TenSue]";
-		mes "I don't even know if you don't like taking orders, but if that's the case, why don't you make your own guild?";
+		mes "[譚修]";
+		mes "如果你不喜歡聽命於人, 為何你不成立屬於自己的公會?";
 		close;
 
 	case 2:
-		mes "[TenSue]";
-		mes "One time I walked all the way to Al de Baran, instead of taking a warp. It was pretty dangerous with all those monsters!";
+		mes "[譚修]";
+		mes "有天我獨自前往艾爾帕蘭, 經過一些彎曲的道路. 路上那些怪物非常危險!";
 		next;
-		mes "[TenSue]";
-		mes "I almost died! Some of those monsters just kept following me and trying to kill me, even though I did nothing to them! It was pretty crazy.";
+		mes "[譚修]";
+		mes "那些怪物跟隨著並試圖殺了我, 即使我沒有什?東西能給它們! 這是不是很瘋狂.";
 		next;
-		mes "[TenSue]";
-		mes "Well, still, I feel that taking the scenic route was worth it. There were some pretty magnificent sights on the way.";
+		mes "[譚修]";
+		mes "雖然如此, 我仍然覺得是值得的. 沿途有許多非常壯麗優美的風景.";
 		next;
-		mes "[TenSue]";
-		mes "Even the city of Al de Baran is a splendid vision to the eyes, with its elegant architecture and romantic canal.";
+		mes "[譚修]";
+		mes "艾爾帕蘭城市非常燦爛美麗,有著優雅的建築和浪漫的運河.";
 		next;
-		mes "[TenSue]";
-		mes "The headquarters of Kafra Corporation is also located in Al de Baran. You should really stop by and check it out for yourself.";
+		mes "[譚修]";
+		mes "卡普拉總部也設立在艾爾帕蘭. 你真該去看看.";
 		close;
-	Default:
-		mes "[TenSue]";
-		mes "The kingdom of";
-		mes "Rune-Midgarts is ruled";
-		mes "by kind and benevolent";
-		mes "King Tristram III.";
+	default:
+		mes "[譚修]";
+		mes "統治著";
+		mes "盧恩-米德加王國的國王, ";
+		mes "有著善良和仁慈的性格, ";
+		mes "是第III世的國王.";
 		next;
-		mes "[TenSue]";
-		mes "We really owe the prosperity of Rune-Midgarts to him. He was able to convince the people to welcome outsiders into Prontera, as well as establish trade to foreign lands, like Amatsu and Kunlun.";
+		mes "[譚修]";
+		mes "我們將盧恩-米德加王國繁榮歸功於他. 他總能說服人民歡迎外人進入普隆德拉, 以及建立對外貿易, 就像天津町和昆侖一樣.";
 		next;
-		mes "[TenSue]";
-		mes "But sometimes...";
-		mes "It can be hard to believe he's such a brilliant and capable leader.";
+		mes "[譚修]";
+		mes "但有的時候...";
+		mes "很難想像他會是這樣一個有能力的領導者.";
 		next;
-		mes "[TenSue]";
-		mes "After all, the only time I see him is when he's conducting weddings. Even if a wedding isn't going on, he's still kind of loitering around the Prontera church!";
+		mes "[譚修]";
+		mes "畢竟, 在他的婚禮上那是我唯一見過他的一次. 即使沒有婚禮, 他依然在普龍德拉教堂周圍遊蕩!";
 		next;
-		mes "[TenSue]";
-		mes "But...";
-		mes "I guess you can get away with a lot of things when you happen to be lord and ruler of an entire nation.";
+		mes "[譚修]";
+		mes "我想...";
+		mes "當你偶然成為統治著整個王國的一國之尊時, 還是會想暫時拋開這些壓力享受平凡的生活.";
 		close;
 	}
 }
 
-prt_in,177,18,2	script	Marvin#pront	80,{
-	mes "[Marvin]";
-	mes "Whether it's schmoozing with a member of the opposite sex, or battling monsters, I gotta say, it's all about ^333399skills^000000.";
+prt_in,177,18,2	script	馬賓#pront	1_F_PUBGIRL,{
+	mes "[馬賓]";
+	mes "不管你是結交異性, 或與怪物戰鬥, 我得說, 這都跟 ^333399技能^000000有息息相關.";
 	next;
-	mes "[Marvin]";
+	mes "[馬賓]";
 	if (Sex == SEX_MALE)
-		mes "I can't help you much when it comes to the subject of talking to attractive women such as myself, but I can tell you a little more about skills that help in battle.";
+		mes "透漏太多能吸引到異性的話題了,我不能再幫你了, 但我能多告訴你一些在戰鬥中能幫上忙的技能.";
 	else
-		mes "I don't really have any advice for skills when it comes to talking to a cute guy, but I can let you in on what I know about skills that help in battle.";
+		mes "我真的不能再說更多關於如何吸引到可愛人的話題, 但能讓你知道能協助於戰鬥中應用的技能.";
 	next;
-	mes "[Marvin]";
-	mes "For most skills, the maximum level is level 10. It's easy to stress yourself out, since it takes so many points to completely master a skill. What skills should you choose?!";
+	mes "[馬賓]";
+	mes "對於大多數技能, 可以修煉到等級 10級. 自己需要計算拿捏修練的技能點數與技能?!";
 	next;
-	mes "[Marvin]";
-	mes "After all, if you spend too many skill points on one skill, you might not be able to learn another. That's right, there's a limit to the number of total skill points you can earn.";
+	mes "[馬賓]";
+	mes "如果你花太多技能點去修煉一種技能, 可能就無法學習其他技能. 你能修煉到的技能點數是有限制的.";
 	next;
-	mes "[Marvin]";
-	mes "But you know what? Not every skill is mastered at level 10. You can master some skills at only level 5. And even better, some skills are already mastered at level 1 or 2.";
+	mes "[馬賓]";
+	mes "但是你知道嗎? 並不是所有的技能只要修練到等級10就到了頂了. 有的技能修練到等級5就成為頂級, 甚至有的只要修練到等級2或1就可以到達頂級了.";
 	next;
-	mes "[Marvin]";
-	mes "So relax and plan ahead, so you can master all the skills that you really want to master the most. Also, don't just put skill points into anything. Remember to use your skill points wisely.";
+	mes "[馬賓]";
+	mes "收集好完整情報, 這樣你就可以掌握所有的技能. 不要盲目的修練一堆技能. 記得去聰明使用你的技能點.";
 	close;
 }
 
-prt_in,284,168,3	script	Ginedin Rephere#pront	55,{
-	mes "[Tailor Ginedin Rephere]";
+prt_in,284,168,3	script	吉內丁拉費爾#pront	1_M_JOBTESTER,{
+	mes "[裁縫 吉內丁拉費爾]";
 	mes "11...";
 	mes "12...";
-	mes "Mmm, good. I think I'll be able to finish before tonight's party.";
+	mes "嗯, 不錯.我想我可以在晚餐前結束.";
 	next;
-	mes "[Tailor Ginedin Rephere]";
-	mes "Oh! I didn't realize I had a guest. How may I help you?";
+	mes "[裁縫 吉內丁拉費爾]";
+	mes "噢! 我沒注意到有客人在. 需要什?服務嗎?";
 	next;
-	switch(select("Talk:Dye Clothing:Cancel")) {
+	switch(select("交談:服裝染料:沒事")) {
 	case 1:
-		mes "[Tailor Ginedin Rephere]";
-		mes "Life may have gotten a little better, but receiving all these orders? *Whew!* Young ladies these days must be very well off, so my services may no longer be a luxury.";
+		mes "[裁縫 吉內丁拉費爾]";
+		mes "雖然生活有改善了, 但是收到這些訂單? *哇!* 最近的年輕姑娘似乎都很富裕, 對於我的縫紉服務不再覺得是種奢侈.";
 		next;
-		mes "[Tailor Ginedin Rephere]";
-		mes "Well, people like them probably further the pursuit of beauty and fashion. But, of course, that's only my opinion.";
+		mes "[裁縫 吉內丁拉費爾]";
+		mes "很好, 這些人應該喜歡進一步的追求美麗與時尚. 當然, 這只是我個人的看法.";
 		next;
-		mes "[Tailor Ginedin Rephere]";
-		mes "I believe for us humans, clothes are one of the few ways to show our personality, style, and beauty.";
+		mes "[裁縫 吉內丁拉費爾]";
+		mes "我相信, 衣服是展現人類風格、個性和美感的, 途徑之一.";
 		next;
-		mes "[Tailor Ginedin Rephere]";
-		mes "Considering this, I personally think my job is very helpful and rather fancy. This in itself makes it all worthwhile. Coarse fabric and rough leather burst with energy and life when colored...";
+		mes "[裁縫 吉內丁拉費爾]";
+		mes "考量到這點, 我的職業是非常有用的. 這一切都很值得. 粗纖維和粗皮革充滿能量色彩與生命...";
 		next;
-		mes "[Tailor Ginedin Rephere]";
-		mes "It is a very hard and tedious process, but the happiness and delight you feel when your clothes are done makes up for all the hard work.";
+		mes "[裁縫 吉內丁拉費爾]";
+		mes "這過程是非常困難與繁瑣的, 但制作出來的衣服是充滿幸福與喜悅的, 也慰勞了過程中付出的辛勞.";
 		close;
 	case 2:
-		mes "[Tailor Ginedin Rephere]";
-		mes "Ah...!";
-		mes "You came to dye";
-		mes "your clothes as well.";
+		mes "[裁縫 吉內丁拉費爾]";
+		mes "阿...!";
+		mes "你拿來的染料, ";
+		mes "要染你的衣服.";
 		next;
-		mes "[Tailor Ginedin Rephere]";
-		mes "But... I'm so sorry.";
-		mes "I don't have enough time to dye your clothes right now. I have so many orders that are still waiting to be done.";
+		mes "[裁縫 吉內丁拉費爾]";
+		mes "但是... 很抱歉.";
+		mes "我沒有足夠的時間來幫你衣服染色. 我還有一堆訂單需要處理.";
 		next;
-		mes "[Tailor Ginedin Rephere]";
-		mes "I'm sorry for the inconvenience, but could you come back again next time?";
+		mes "[裁縫 吉內丁拉費爾]";
+		mes "很抱歉給您帶來不便, 能否下次在來?";
 		close;
 	case 3:
-		mes "[Tailor Ginedin Rephere]";
-		mes "Feel free to take your time and relax here. I apologize that I have nothing to serve you, though.";
+		mes "[裁縫 吉內丁拉費爾]";
+		mes "歡迎隨時過來. 很抱歉, 沒能為您服務到.";
 		close;
 	}
 }
 
 // Prontera Church
 //============================================================
-prt_church,103,76,0	script	Garnet#pront	67,{
-	mes "[Garnet]";
-	mes "Hello there~";
-	mes "Are you interested in learning more about helping and supporting other people?";
+prt_church,103,76,0	script	卡內#pront	1_F_02,{
+	mes "[卡內]";
+	mes "你好~";
+	mes "你有興趣學習如何去幫助周圍的人嗎?";
 	next;
-	mes "[Garnet]";
-	mes "The Acolytes and Priests trained in this church can heal people, cure them of certain conditions, and even awaken the battle potential of other adventurers.";
+	mes "[卡內]";
+	mes "教堂的牧師可以使人恢覆精氣神, 在某些情況下還能治愈他們, 甚至激?冒險家淺在的戰鬥力.";
 	next;
-	mes "[Garnet]";
-	mes "Go and ahead and ask if you have any questions about skills for Acolytes and Priests.";
+	mes "[卡內]";
+	mes "有什?問題不妨問我吧!雖然我每天板著一張臉, 但是跟我討論問題總強過看我的臭臉吧.";
 	while(1) {
 		next;
-		switch(select("About Heal:About Cure:About Increase AGI:About Angelus:About Blessing:About Warp Portal:End Conversation")) {
+		switch(select("關於治愈術:關於治療術:關於加速術:關於天使之障壁:關於天使之賜福:關於傳送之陣:結束對話")) {
 		case 1:
-			mes "[Garnet]";
-			mes "You can recover your own HP with the ^6666CCHeal^000000 skill. Healing is one of the most important ways you can help your friends in battle.";
+			mes "[卡內]";
+			mes "^6666CC治愈術^000000可以恢覆自己的 HP. 也能在戰鬥中幫助你的朋友, 這是重要方式之一.";
 			next;
-			mes "[Garnet]";
-			mes "Even though our powers are usually used to heal others, you can actually use the ^6666CCHeal^000000 skill to hurt Undead monsters.";
+			mes "[卡內]";
+			mes "盡管通常都用來醫治別人, 其實也能使用 ^6666CC治愈術^000000 技能對不死系怪物造成傷害.";
 			next;
-			mes "[Garnet]";
-			mes "Just remember to hold down the ^6666CCShift^000000 key when you use Cure or Heal on Undead monsters. Just be sure to hurt the monsters though, and don't use it to help monsters.";
+			mes "[卡內]";
+			mes "使用的時候只要按一下 ^6666CCShift^000000 鍵對怪物使用就可以了. 能對怪物造成一定傷害.";
 			next;
-			mes "[Garnet]";
-			mes "Later, if you've learned ^6666CCHeal^000000 as an Acolyte, you can learn ^6666CCSanctuary^000000 if you become a Priest.";
+			mes "[卡內]";
+			mes "身為服事如果學會了 ^6666CC治愈術^000000 , 當你成為牧師可以在學到 ^6666CC光耀之堂^000000 .";
 			next;
-			mes "[Garnet]";
-			mes "Priests use ^6666CCSantuary^000000 to create an area which will restore the HP of you and your friends if you rest within the Sanctuary's area.";
+			mes "[卡內]";
+			mes "牧師使用 ^6666CC光耀之堂^000000 能在指定範圍恢覆自己與朋友們的 HP.";
 			continue;
 		case 2:
-			mes "[Garnet]";
-			mes "Once you reach ^6666CCLevel 2 Heal^000000 as an Acolyte, you can learn ^6666CCCure^000000, which can be used to treat abnormal statuses.";
+			mes "[卡內]";
+			mes "身為服事一旦達到 ^6666CC２級 治愈術^000000, 你能在修煉到 ^6666CC治療術^000000, 用於治療異常狀態.";
 			next;
-			mes "[Garnet]";
-			mes "This skill can be such a life saver, since almost every abnormal status can be cured with the Cure skill. Just remember that you need ^6666CCLevel 2 Heal^000000 before you can learn Cure.";
+			mes "[卡內]";
+			mes "這技能是生命的救星, 可以治愈異常狀態. 記住你需要修煉 ^6666CC２級 治愈術^000000 才能學到治療術.";
 			continue;
 		case 3:
-			mes "[Garnet]";
-			mes "Now, the ^6666CCIncrease AGI^000000 skill can be used on you or your friends. For a while your AGI stat is increased, making you attack faster and dodge monster attacks more easily.";
+			mes "[卡內]";
+			mes "^6666CC加速術^000000 是一項可以讓移動速度加快的技能, 移動速度加快攻擊速度也會加快, 另外, 閃避敵人攻擊的速度自然也就跟著加快．";
 			next;
-			mes "[Garnet]";
-			mes "If you're an Acolyte that wants to learn ^6666CCIncrease AGI^000000, you need to learn ^6666CCLevel 3 Heal^000000 first.";
+			mes "[卡內]";
+			mes "如果你是服事想要學到 ^6666CC加速術^000000, 你必須修煉到 ^6666CC３級 治愈術^000000 才能學到.";
 			continue;
 		case 4:
-			mes "[Garnet]";
-			mes "You can use ^6666CCAngelus^000000 to increase your Defense, as well as the Defense of other party members. Remember though, you can only use ^6666CCAngelus^000000 on other people if they are in your party.";
+			mes "[卡內]";
+			mes "你能使用 ^6666CC天使之障壁^000000 增加自己以及其他隊員的防禦, 請記住 ^6666CC天使之障壁^000000 只能使用在隊員身上.";
 			next;
-			mes "[Garnet]";
-			mes "Before you can learn Angelus, you will need to have ^6666CCLevel 3 Divine Protection^000000.";
+			mes "[卡內]";
+			mes "學到天使之障壁之前, 你需要修煉到 ^6666CC3級 天使之護^000000.";
 			next;
-			mes "[Garnet]";
-			mes "Also, if you keep learning Angelus, you'll eventually be able to learn ^6666CCKyrie Eleison^000000. That skill helps you evade initial attacks automatically.";
+			mes "[卡內]";
+			mes "此外, 修煉天使之障壁, 你還能學習到 ^6666CC罷邪之陣^000000. 這技能能幫助你躲避攻擊.";
 			continue;
 		case 5:
-			mes "[Garnet]";
-			mes "^6666CCBlessing^000000 temporarily increases STR, DEX and INT. This skill will give you and your friends a great advantage in battle!";
+			mes "[卡內]";
+			mes "^6666CC天使之賜福^000000 是可以暫時提高STR,DEX,INT點數的技能. 還可以給同伴強大的力量!";
 			next;
-			mes "[Garnet]";
-			mes "Before you can learn Blessing, you must first learn ^6666CCLevel 5 Divine Protection^000000.";
+			mes "[卡內]";
+			mes "想使用天使之賜福這種技能, 你必須學會 ^6666CC5級 天使之護^000000.";
 			continue;
 		case 6:
-			mes "[Garnet]";
-			mes "^6666CCWarp Portal^000000 is a pretty complex skill, and you need to know some other skills before you can learn it.";
+			mes "[卡內]";
+			mes "^6666CC傳送之陣^000000 是個相當覆雜的技能, 修煉他之前你需要知道其他的技能.";
 			next;
-			mes "[Garnet]";
-			mes "First, you need to learn ^6666CCRuwach^000000 which lets you see invisible monsters. After Ruwach, you will need to learn the ^6666CCTeleport^000000 skill.";
+			mes "[卡內]";
+			mes "首先, 你需要學習 ^6666CC光獵^000000 它能讓你看見隱藏的對象. 然後再學習 ^6666CC瞬間移動^000000 技能.";
 			next;
-			mes "[Garnet]";
-			mes "Once you learn ^6666CCWarp Portal^000000, the level of the Warp Portal skill will determine how many warp destinations, or Warp Points, you can memorize.";
+			mes "[卡內]";
+			mes "等到可以使用^6666CC傳送之陣^000000, 依照修練程度的高低, 決定記憶移動地點多寡.";
 			next;
-			mes "[Garnet]";
-			mes "If you master the Warp Portal skill, you can have a maximum of 4 different Warp Points. But at least one Warp Point is designated as the Save Point that you've made with a Kafra Employee.";
+			mes "[卡內]";
+			mes "如果你掌握了傳送之陣技能, 最多可以記憶四個移動地點. 不過要切記, 到了某地點一定得要請卡普拉職員為你儲存.";
 			next;
-			mes "[Garnet]";
-			mes "Well, it's a bit of hassle, but if you want to make a certain place one of your Warp Points, you need to be physically there first. Then, type in ^6666CC/memo^000000 into the command prompt.";
+			mes "[卡內]";
+			mes "嗯, 這有點麻煩, 如果你想記憶移動地點, 你必須在現場. 然後輸入 ^6666CC/memo^000000 記憶地點.";
 			next;
-			mes "[Garnet]";
-			mes "Just so you know, you can't save a Warp Point inside of a dungeon. Oh, and don't forget, each time you make a Warp Portal, you must use 1 ^6666CCBlue Gemstone^000000 as a Catalyst.";
+			mes "[卡內]";
+			mes "在密穴中是無法記憶地點的, 還有使用時會消耗 1 顆^6666CC藍色魔力礦石^000000 為催化劑.";
 			continue;
 		case 7:
 			mes "["+ strcharinfo(0) +"]";
-			mes "Alright, I've";
-			mes "heard enough.";
+			mes "好吧,";
+			mes "我聽夠了.";
 			close;
 		}
 	}
 	end;
 }
 
-prt_church,103,71,0	script	Henson#pront	120,{
-	mes "[Henson]";
-	mes "We Priests and Acolytes are not only limited to easing the suffering of our fellow man...";
+prt_church,103,71,0	script	漢森#pront	2_M_PHARMACIST,{
+	mes "[漢森]";
+	mes "我們的牧師與服事努力的幫助人們減輕痛苦...";
 	next;
-	mes "[Henson]";
-	mes "We also mete swift and merciless punishment to the forces of evil. Well, purifying any poor souls that may have been turned into the Undead is also another duty.";
+	mes "[漢森]";
+	mes "我們也懲罰與抑制邪惡勢力迅速的擴展, 特別是能凈化不死的生命 .";
 	next;
-	mes "[Henson]";
-	mes "Did you have any questions about Acolyte and Priest skills?";
+	mes "[漢森]";
+	mes "你想了解關於?";
 	while(1) {
 		next;
-		switch(select("About Divine Protection:About Demon Bane:About Decrease AGI:About Signum Crusis :About Pneuma:About Ruwach:About Teleport:End conversation.")) {
+		switch(select("關於天使之護:關於天使之擊:關於緩速術:關於天使之光 :關於光之障壁:關於光獵:關於瞬間移動:結束對話.")) {
 		case 1:
-			mes "[Henson]";
-			mes "If you want to permanently improve your Defense against the Undead, learn ^6666CCDivine Protection^000000.";
+			mes "[漢森]";
+			mes "想要增加對於不死魔物的防禦力的話, 應該要修練 ^6666CC天使之護^000000.";
 			next;
-			mes "[Henson]";
-			mes "Learning Divine Protection to certain levels will also allow you to learn other skills, like ^6666CCAngelus^000000 and ^6666CCBlessing^000000, which Garnet can explain.";
+			mes "[漢森]";
+			mes "當學到的技能到達一定等級也將讓你能學到其他技能, 像是 ^6666CC天使之障壁^000000 和 ^6666CC天使之賜福^000000.";
 			next;
-			mes "[Henson]";
-			mes "When you learn ^6666CCLevel 3 Divine Protection^000000, you will then be able to learn the ^6666CCDemon Bane^000000 skill.";
+			mes "[漢森]";
+			mes "當你學習到 ^6666CC3級 天使之護^000000, 就能接著學到 ^6666CC天使之擊^000000 技能.";
 			next;
-			mes "[Henson]";
-			mes "With ^6666CCDemon Bane^000000, the damage of your attacks against the Undead will be increased. Permanently.";
+			mes "[漢森]";
+			mes "^6666CC天使之擊^000000, 永久增加你對惡魔種族、不死屬性的傷害.";
 			continue;
 		case 2:
-			mes "[Henson]";
-			mes "^6666CCDemon Bane^000000 increases the damage you will inflict upon the Undead. Permanently.";
+			mes "[漢森]";
+			mes "^6666CC天使之擊^000000 永久增加你對惡魔種族、不死屬性的傷害.";
 			next;
-			mes "[Henson]";
-			mes "First, you'll need to learn ^6666CCLevel 3 Divine Protection^000000 to be able to learn Demon Bane, so keep that in mind.";
+			mes "[漢森]";
+			mes "首先, 你要先學習 ^6666CC3級 天使之護^000000 是學習天使之擊的前置技能.";
 			next;
-			mes "[Henson]";
-			mes "When you learn ^6666CCLevel 3 Demon Bane^000000, you will be able to learn ^6666CCSignum Crusis^000000, which lowers the Defense of Undead monsters, as well as monsters with the Dark property.";
+			mes "[漢森]";
+			mes "當你學習到 ^6666CC3級 天使之擊^000000, 就能接著學到 ^6666CC天使之光^000000, 降低魔物的防禦力.";
 			continue;
 		case 3:
-			mes "[Henson]";
-			mes "Using ^6666CCDecrease AGI^000000 on monsters will slow their movement, attack speed, and the rate at which they can evade your own attacks. That way, you can maim them properly.";
+			mes "[漢森]";
+			mes "運用 ^6666CC緩速術^000000 能使敵人移動的速度變慢, 降低攻擊速度與回避速度, 從而逃開怪物的攻擊.";
 			next;
-			mes "[Henson]";
-			mes "Remember, you must first learn ^6666CCLevel 2 Increase AGI^000000 if you want to be able to learn the Decrease AGI skill.";
+			mes "[漢森]";
+			mes "記住, 你必須先學會 ^6666CC1級 加速術^000000 才能學會使用這項技能.";
 			continue;
 		case 4:
-			mes "[Henson]";
-			mes "The ^6666CCSignum Crusis^000000 skill lowers the Defense of monsters with the Undead or Dark properties. It has a wide range and can be quite powerful.";
+			mes "[漢森]";
+			mes "^6666CC天使之光^000000 能減少惡魔種族、不死屬性魔物的防禦力. 是相當強大的.";
 			next;
-			mes "[Henson]";
-			mes "However, it's a very difficult skill to use, and it has a relatively low success rate. But, do not despair if this skill is not successful all the time.";
+			mes "[漢森]";
+			mes "然而, 這技能不易使用, 使用的成功率不算高. 但是, 也別絕望還是有成功的時候.";
 			next;
-			mes "[Henson]";
-			mes "When it does work, it will give you a great battle advantage. Remember, you will ^6666CCLevel 3 Demon Bane^000000 to acquire this skill.";
+			mes "[漢森]";
+			mes "當施放成功時, 能帶給你一個戰鬥上的優勢. 記住了, 你需要修煉到 ^6666CC3級　天使之擊^000000 才能學到這技能.";
 			continue;
 		case 5:
-			mes "[Henson]";
-			mes "The ^6666CCPneuma^000000 allows you to generate a barrier that will block all long-range attacks in a certain range, creating a zone that will protect you from monsters that attack from a distance.";
+			mes "[漢森]";
+			mes "^6666CC光之障壁^000000 能生成一個防護罩, 能阻擋怪物遠距離的攻擊.";
 			next;
-			mes "[Henson]";
-			mes "In order to become ready to learn Pneuma, you must first completely master the ^6666CCWarp Portal^000000 skill.";
+			mes "[漢森]";
+			mes "你必須修煉到 ^6666CC傳送之陣^000000 技能, 才能學習到^6666CC光之障壁^000000.";
 			continue;
 		case 6:
-			mes "[Henson]";
-			mes "Nothing can escape the eyes of the Holy! ^6666CCRuwach^000000 allows you to see monsters, as well as other adventurers, that are hidden or invisible.";
+			mes "[漢森]";
+			mes "沒有任何東西能閃避神聖的眼睛! ^6666CC光獵^000000 能讓你?現隱藏的魔物, 以及其他隱藏的冒險者.";
 			next;
-			mes "[Henson]";
-			mes "Once you learn Ruwach, you will be able to learn the ^6666CCTeleport^000000 skill.";
+			mes "[漢森]";
+			mes "一旦學會光獵, 你就能學到 ^6666CC瞬間移動^000000 技能.";
 			continue;
 		case 7:
-			mes "[Henson]";
-			mes "First, you must learn the ^6666CCRuwach^000000 skill in order to learn how to Teleport.";
+			mes "[漢森]";
+			mes "首先, 你必須先學會 ^6666CC光獵^000000 技能, 這是為了學習瞬間移動.";
 			next;
-			mes "[Henson]";
-			mes "The ^6666CCTeleport^000000 skill teleports you to a random location in the field or city which you are currently in. Teleport will prove useful for quick escapes, but where you may end up is... unpredictable.";
+			mes "[漢森]";
+			mes "^6666CC瞬間移動^000000 能隨機移動到所在地的任一地點. 瞬間敵動能快速逃離, 但是... 很多狀況是不可預知的.";
 			next;
-			mes "[Henson]";
-			mes "Once the Teleport skill is mastered, you can Teleport to the latest Save Point that you have made with a Kafra Employee. I do not know why it is that way, but the Lord works in mysterious ways.";
+			mes "[漢森]";
+			mes "一旦掌握瞬間移動技能, 你可以傳送到你的儲存地點. 我無法得知這是如何運作, 但很不可思議.";
 			next;
-			mes "[Henson]";
-			mes "When Teleport is mastered, you can also learn the ^6666CCWarp Portal^000000 skill. Ask Garnet if you wish to know more about Warp Portal.";
+			mes "[漢森]";
+			mes "掌握了瞬間移動技能, 你也能學習到 ^6666CC傳送之陣^000000 技能.";
 			continue;
 		case 8:
-			mes "[Henson]";
-			mes "If you wish to understand more about an Acolyte or Priest skill, you are welcome to visit me at any time.";
+			mes "[漢森]";
+			mes "如果對技能還有疑問, 歡迎你隨時來找我.";
 			close;
 		}
 	}
@@ -708,23 +712,23 @@ prt_church,103,71,0	script	Henson#pront	120,{
 
 // Hidden Temple
 //============================================================
-prt_maze02,100,69,0	script	Soldier#pront	105,{
-	mes "[Soldier]";
-	mes "H-hey!";
-	mes "What are";
-	mes "you doing here?!";
+prt_maze02,100,69,0	script	士兵#pront	8W_SOLDIER,{
+	mes "[士兵]";
+	mes "阿!";
+	mes "你!";
+	mes "在這里幹嘛?!";
 	next;
-	mes "[Soldier]";
-	mes "Don't you know there's a Demon living in this forest?! I can't guarantee your safety";
-	mes "if you go in!";
+	mes "[士兵]";
+	mes "你不知道有惡魔在這里的森林中嗎?";
+	mes "如果你進去了我無法保證你的安全!";
 	close;
 }
 
-prt_maze02,110,69,0	script	Soldier#2pront	105,{
-	mes "[Soldier]";
-	mes "*Sigh...* The last guy that entered this place haven't come back at all. He didn't listen to me and went in to gather Herbs or something dumb like that...";
+prt_maze02,110,69,0	script	士兵#2pront	8W_SOLDIER,{
+	mes "[士兵]";
+	mes "*嘆氣...* 最後一個進入這里的人沒有平安回來. 不聽我的勸戒愚蠢的去采集草藥...";
 	next;
-	mes "[Soldier]";
-	mes "Whaaaat a stupid guy. Why would anyone want to throw his life away just to collect some silly Herbs?";
+	mes "[士兵]";
+	mes "多?愚蠢的人. 為何有人只是為了一些草藥而葬送自己美好的人生?";
 	close;
 }

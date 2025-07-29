@@ -1,4 +1,4 @@
-//===== rAthena Script =======================================
+﻿//===== rAthena Script =======================================
 //= Luoyang City NPCs
 //===== By: ==================================================
 //= Vidar (1.0)
@@ -7,14 +7,14 @@
 //= Mass Zero (1.3)
 //= MasterOfMuppets (2.0)
 //= rAthena Dev Team
-//===== Current Version: =====================================
+//===== Current Version: ===================================== 
 //= 3.0
-//===== Compatible With: =====================================
+//===== Compatible With: ===================================== 
 //= rAthena Project
-//===== Description: =========================================
+//===== Description: ========================================= 
 //= [Official Conversion]
 //= Luoyang Town Script
-//===== Additional Comments: =================================
+//===== Additional Comments: ================================= 
 //= 2.9 Rescripted to Aegis 10.3 Standards. [L0ne_W0lf]
 //= 3.0 Moved Alberta NPC to pre-re/re paths. [Euphy]
 //============================================================
@@ -22,92 +22,79 @@
 // Luoyang Transportation
 //============================================================
 -	script	::Girl_louyang	-1,{
-	mes "[Girl]";
-	mes "La la la la~";
-	mes "I feel so good today~";
-	mes "I'm in the mood to go";
-	mes "on a picnic somewhere~";
-	mes "La la la la~";
+	mes "[姑娘]";
+	mes "啦啦啦啦~";
+	mes "今天天氣真正好~";
+	mes "我要去野營~";
+	mes "啦啦啦啦~";
 	next;
-	switch(select("About Luoyang.:Go to Luoyang.:Cancel.")) {
+	switch(select("問問洛陽.:去洛陽.:取消.")) {
 	case 1:
-		mes "[Girl]";
-		mes "Oh, are you";
-		mes "interested in Luoyang?";
-		mes "It's a nice place to";
-		mes "visit for travelers.";
+		mes "[姑娘]";
+		mes "啊, 嘻嘻, 對洛陽感興趣嗎?";
+		mes "洛陽對觀光客們來說, 是個絕佳的地方吶.";
 		next;
-		mes "[Girl]";
-		mes "Luoyang has a long history";
-		mes "with stories of ancient magic and warriors. It's also rumored that many evil beasts roam the";
-		mes "Luoyang area.";
+		mes "[姑娘]";
+		mes "洛陽有一個很長的歷史, 這里有很多關於傳奇法師和戰士的故事.";
+		mes "也有傳聞說洛陽地區有很多怪物在遊蕩.";
 		next;
-		mes "[Girl]";
-		mes "You can find cure-all medicines, mysterious occurrences, and";
-		mes "martial artists all in one place!";
+		mes "[姑娘]";
+		mes "這里有很多關於治愈丹藥, 神秘時空的故事,";
+		mes "還有武術宗師!";
 		next;
-		mes "[Girl]";
-		mes "I used to train in the martial arts every morning back when I was in Luoyang. I might not look like it, but I'm pretty strong!";
+		mes "[姑娘]";
+		mes "我在洛陽的時候可是天天都學武術的喔. 呵呵, 看不出來其實我很強壯吧!";
 		next;
-		mes "[Girl]";
-		mes "If you want to visit";
-		mes "Luoyang, feel free to";
-		mes "tell me. Just give me";
-		mes "some Zeny and we'll go~";
+		mes "[姑娘]";
+		mes "想去洛陽的話, 就和我來說好了.";
+		mes "支付一些錢我就可以幫助你順利進入洛陽城~";
 		close;
 	case 2:
-		mes "[Girl]";
-		mes "I'll guide you to";
-		mes "Luoyang right away.";
-		mes "For my service, I am";
-		mes "accepting 10,000 Zeny.";
+		mes "[姑娘]";
+		mes "馬上就要去洛陽吧.";
+		mes "一次的費用為 10,000 Zeny.";
 		next;
-		mes "[Girl]";
-		mes "So, are you ready?";
+		mes "[姑娘]";
+		mes "準備好了莫?";
 		next;
-		if (select("Yes!:No.") == 1) {
+		if (select("是的, 準備好了!:還沒拉.") == 1) {
 			if (Zeny > 9999) {
-				mes "[Girl]";
-				mes "Okay~";
-				mes "Ready!";
-				mes "Have fun!";
+				mes "[姑娘]";
+				mes "好勒~";
+				mes "走起!";
+				mes "祝你玩得愉快!";
 				close2;
-				set Zeny, Zeny-10000;
+				set Zeny, Zeny - 10000;
 				warp "lou_fild01",190,101;
 				end;
 			}
-			mes "[Girl]";
+			mes "[姑娘]";
 			mes "...";
-			mes "You don't seem";
-			mes "to have 10,000 Zeny...";
-			mes "Go get some money first!";
+			mes "貌似你身上?有 10,000 Zeny...";
+			mes "先去拿點錢再說吧!";
 			close;
 		}
-		mes "[Girl]";
-		mes "Oh...";
-		mes "It's so disappointing";
-		mes "to hear you say that.";
-		mes "Well, have a good day!";
+		mes "[姑娘]";
+		mes "哦...";
+		mes "真失望啊.";
+		mes "那?, 再會咯!";
 		close;
 	case 3:
-		mes "[Girl]";
-		mes "Oh...";
-		mes "Have a good day!";
+		mes "[姑娘]";
+		mes "哦...";
+		mes "再會咯!";
 		close;
 	}
 }
 
-lou_fild01,190,100,7	script	Girl#1lou	815,{
-	mes "[Girl]";
-	mes "Would you";
-	mes "like to go back";
-	mes "to Alberta?";
+lou_fild01,190,100,7	script	姑娘#1lou	4_F_CHNDRESS1,{
+	mes "[姑娘]";
+	mes "像要返回艾爾貝塔嗎?";
 	next;
-	if (select("Go back to Alberta.:Cancel.") == 1) {
-		mes "[Girl]";
-		mes "I hope to";
-		mes "see you again!";
-		mes "Bye bye!";
+	if (select("返回艾爾貝塔吧.:取消.") == 1) {
+		mes "[姑娘]";
+		mes "希望下次再見喔!";
+		mes "( ^_^ )/~~拜拜!";
 		close2;
 		if (checkre(0))
 			warp "alberta",236,40;
@@ -115,207 +102,194 @@ lou_fild01,190,100,7	script	Girl#1lou	815,{
 			warp "alberta",235,45;
 		end;
 	}
-	mes "[Girl]";
-	mes "If you like this";
-	mes "area, why don't you";
-	mes "stay and enjoy the";
-	mes "the food and the sights!";
+	mes "[姑娘]";
+	mes "喜歡這個地方的話, 多多待一會吧, 試試看我們的吃食, 看看這兒美麗的風景!";
 	next;
-	if (Sex == SEX_MALE) {
-		mes "[Girl]";
-		mes "And by sights...";
-		mes "I mean girls!";
-		mes "Tee hee~";
+	if (Sex) {
+		mes "[姑娘]";
+		mes "哈哈, 說起風景...";
+		mes "我說的是那些姑涼們喇!";
+		mes "啼嘻嘻~";
 	}
 	else {
-		mes "[Girl]";
-		mes "And the boys here";
-		mes "aren't bad looking~";
+		mes "[姑娘]";
+		mes "這里的帥鍋不少喔~";
 	}
 	close;
 }
 
 // Generic Luoyang NPCs
 //============================================================
-louyang,297,167,2	script	Muscular Woman#lou	815,{
-	if (Sex == SEX_FEMALE) {
-		mes "[Zhi Ching Li]";
-		mes "All the members of the Maiden Palace, including myself and our master, are all female.";
+louyang,297,167,2	script	肌肉?達的女人#lou	4_F_CHNDRESS1,{
+	if (!Sex) {
+		mes "[李芷清]";
+		mes "俺們女王宮的人都是女的. 俺也是女的.";
 		next;
-		mes "[Zhi Ching Li]";
-		mes "Recently we've had a hard time recruiting new members, so I came here to check if there's any woman who wishes to join us.";
+		mes "[李芷清]";
+		mes "最近招不到新人咯, 所以俺回來看看有沒有女淫們願意加入俺們.";
 		emotion ET_THINK;
 		close;
 	}
-	mes "[Zhi Ching Li]";
+	mes "[李芷清]";
 	mes "...";
 	next;
-	mes "[Zhi Ching Li]";
+	mes "[李芷清]";
 	mes "...";
 	mes "......";
 	next;
-	mes "[Zhi Ching Li]";
-	mes "Please leave me";
-	mes "alone, I'm busy.";
+	mes "[李芷清]";
+	mes "我忙著呢, 讓我一個人待一會兒吧.";
 	close;
 }
 
-louyang,274,136,4	script	Powerful-looking guy#lou	819,{
-	mes "[Akiira]";
-	mes "I am practicing my 'Claw of Dragon.' I not only need to use the power of my fists, I must also condition myself spiritually.";
+louyang,274,136,4	script	看上去充滿力量的男人#lou	4_M_CHN8GUEK,{
+	mes "[安克亞]";
+	mes "我在練習 '鷹爪功.' 不但要鍛煉拳部力量, 還要學著去調和心態.";
 	next;
-	mes "[Akiira]";
-	mes "Every martial art requires";
-	mes "spiritual training since the";
-	mes "mind controls the body.";
-	mes "If you've trained yourself spiritually, you can easily";
-	mes "use any part of the body!";
+	mes "[安克亞]";
+	mes "每一種武功都會要求去鍛煉精神意志.";
+	mes "因為身體由意識操控的.";
+	mes "如果精神足夠強大, 身體的哪一個關節不能熟練掌控呢!";
 	next;
-	mes "[Akiira]";
-	mes "If you are considering";
-	mes "studying the martial arts, you should first attain knowledge before jumping into the";
-	mes "physical training.";
+	mes "[安克亞]";
+	mes "如果你想學習武術的話,";
+	mes "在盲目的投身於機體訓練之前要先掌握一些相關的知識.";
 	next;
-	mes "[Akiira]";
-	mes "Learn about the martial arts";
-	mes "and meditate on life's truths. First, you must find peace of mind before you can hope to master the mind and body.";
+	mes "[安克亞]";
+	mes "習武, 而後格物致知.";
+	mes "在掌控身心之前, 要先達到不為外物所動的境界.";
 	close;
 }
 
-louyang,276,136,4	script	Fist master#lou	819,{
-	mes "[Zhiang Xiau Ji]";
-	mes "Finally...";
-	mes "I have mastered";
-	mes "the 'Claw of Dragon!'";
+louyang,276,136,4	script	拳師#lou	4_M_CHN8GUEK,{
+	mes "[江肖戟]";
+	mes "我終於...";
+	mes "練成了 '鷹爪功!'";
 	next;
-	mes "[Zhiang Xiau Ji]";
-	mes "Although there are eight basic steps, I had to learn the history of this art, and meditate, focusing on my spiritual improvement,";
-	mes "for three years.";
+	mes "[江肖戟]";
+	mes "這功法練成之前有一共八層, 之前我要花上三年的時間來學習這種藝術的歷史, 並且通過冥想來提高我的精神力.";
 	next;
-	mes "[Zhiang Xiau Ji]";
-	mes "After that, my master finally started to give me the physical training so I could use the eight steps of the Claw of Dragon. I've devoted myself to this art for thirty years.";
+	mes "[江肖戟]";
+	mes "然後, 我的導師才會給我鷹爪弓的秘籍. 說起來, 我已經浸淫此道三十余載了.";
 	next;
-	mes "[Zhiang Xiau Ji]";
-	mes "I'm very proud that I've";
-	mes "mastered this art ten years earlier than I expected. Now, I need to study this form and improve it by correcting its weak points and enhancing its strengths.";
+	mes "[江肖戟]";
+	mes "很驕傲...居然比預想的大圓滿提早了十年.";
+	mes "現在, 就是我完善此道的時刻了...";
 	next;
-	mes "[Zhiang Xiau Ji]";
-	mes "I guess that would take me about ten years. But I'm not disheartened by that at all.";
+	mes "[江肖戟]";
+	mes "我想, 又會有一個十年會過去吧, 但是, 我還是充滿希望呢...";
 	next;
-	mes "[Zhiang Xiau Ji]";
-	mes "When you're learning a martial art, you can't rush yourself and learn everything in a short period of time. It's impossible! Plus, that isn't the essence of art...";
+	mes "[江肖戟]";
+	mes "當你在學習武術的時候,不要想著很快的可以就掌握所有東西... 這是不可能的! 再說了, 這?做也違反了你追求藝術的初衷以及藝術的本質...";
 	close;
 }
 
-louyang,276,133,0	script	Trainee#1lou::LouTrainee	819,{
-	mes "[Trainee]";
-	mes "Yeeeyap~!";
-	mes "Taaaaaah~~!!";
-	mes "Hooo~.";
+louyang,276,133,0	script	訓練者#1lou::LouTrainee	4_M_CHN8GUEK,{
+	mes "[訓練者]";
+	mes "呀呀呀呀~!";
+	mes "啊啊啊啊啊~~!!";
+	mes "霍霍霍~.";
 	close;
 }
 
-louyang,276,131,0	script	Trainee#2lou	819,{
-	mes "[Trainee]";
-	mes "Tah Tah Tah!";
-	mes "Taaaaaah~~!!";
-	mes "Schwooooooo~";
+louyang,276,131,0	script	訓練者#2lou	4_M_CHN8GUEK,{
+	mes "[訓練者]";
+	mes "呔 呔 呔!";
+	mes "阿大大~~!!";
+	mes "噓呼呼呼呼~";
 	close;
 }
 
-louyang,276,129,0	script	Trainee#3lou	819,{
-	mes "[Trainee]";
-	mes "Si!";
-	mes "Ayah!!";
+louyang,276,129,0	script	訓練者#3lou	4_M_CHN8GUEK,{
+	mes "[訓練者]";
+	mes "兮哈!";
+	mes "啊呀!!";
 	close;
 }
 
-louyang,274,133,0	script	Trainee#4lou	819,{
-	mes "[Trainee]";
-	mes "Dergh!";
-	mes "Dergh!";
-	mes "Schwa--!";
+louyang,274,133,0	script	訓練者#4lou	4_M_CHN8GUEK,{
+	mes "[訓練者]";
+	mes "呔啊!";
+	mes "呔啊!";
+	mes "咕哇--!";
 	close;
 }
 
-louyang,274,131,0	script	Trainee#5lou	819,{
-	mes "[Trainee]";
-	mes "Yah Yah Yah!";
-	mes "Taaaaaah~~!!";
-	mes "Wataaaaaaaah!";
+louyang,274,131,0	script	訓練者#5lou	4_M_CHN8GUEK,{
+	mes "[訓練者]";
+	mes "呀 呀 呀!";
+	mes "阿大大大大~~!!";
+	mes "哇嗒嗒嗒!";
 	close;
 }
 
-louyang,274,129,0	script	Trainee#6lou	819,{
-	mes "[Trainee]";
-	mes "Yeeeyap~!";
-	mes "Taaaaaah~~!!";
-	mes "Hooo~";
+louyang,274,129,0	script	訓練者#6lou	4_M_CHN8GUEK,{
+	mes "[訓練者]";
+	mes "呀呀呀~!";
+	mes "呔啊啊啊~~!!";
+	mes "呼呼~";
 	close;
 }
 
-louyang,278,133,0	duplicate(LouTrainee)	Trainee#7lou	819
-louyang,278,131,0	duplicate(LouTrainee)	Trainee#8lou	819
-louyang,278,129,0	duplicate(LouTrainee)	Trainee#9lou	819
-louyang,272,133,0	duplicate(LouTrainee)	Trainee#10lou	819
-louyang,272,131,0	duplicate(LouTrainee)	Trainee#11lou	819
-louyang,272,129,0	duplicate(LouTrainee)	Trainee#12lou	819
+louyang,278,133,0	duplicate(LouTrainee)	訓練者#7lou	4_M_CHN8GUEK
+louyang,278,131,0	duplicate(LouTrainee)	訓練者#8lou	4_M_CHN8GUEK
+louyang,278,129,0	duplicate(LouTrainee)	訓練者#9lou	4_M_CHN8GUEK
+louyang,272,133,0	duplicate(LouTrainee)	訓練者#10lou	4_M_CHN8GUEK
+louyang,272,131,0	duplicate(LouTrainee)	訓練者#11lou	4_M_CHN8GUEK
+louyang,272,129,0	duplicate(LouTrainee)	訓練者#12lou	4_M_CHN8GUEK
 
 // Luoyang Viewing Tower
 //============================================================
-lou_in01,25,23,5	script	Friendly Looking Lady#lo	817,{
-	mes "[Hong Miao]";
-	mes "Welcome.";
+lou_in01,25,23,5	script	很和氣的女士#lo	4_F_CHNDRESS3,{
+	mes "[洪緲]";
+	mes "歡迎.";
 	next;
-	mes "[Hong Miao]";
-	mes "This is an elevator which leads";
-	mes "to the Observation Tower. We are providing you a safe and fast transfer service for an affordable fee. Would you like to use this service?";
+	mes "[洪緲]";
+	mes "這是通往觀光塔的電梯.";
+	mes "只要支付少量的費用, 您就可以使用我們安全快速的傳送服務了. 想要試一試嗎?";
 	next;
-	switch(select("Information.:Yes.:Maybe next time.")) {
+	switch(select("求細節.:好.:下次吧.")) {
 	case 1:
-		mes "[Hong Miao]";
-		mes "After many suggestions and proposals were sent to the Luoyang tourism office, the Observation Tower was built so tourists can enjoy the sights.";
+		mes "[洪緲]";
+		mes "在向洛陽旅遊開?部提出了多次申請之後, 這座觀光塔終於建成了, 這樣遊客就可以享受洛陽的美景了.";
 		next;
-		mes "[Hong Miao]";
-		mes "Due to the geographical";
-		mes "features of Luoyang, it's difficult to enjoy the breath taking view that our land has to offer.";
+		mes "[洪緲]";
+		mes "因為洛陽的地理特征,";
+		mes "所以要盡情享受我們洛陽的美景的話, 對遊客來說還是蠻吃力的.";
 		next;
-		mes "[Hong Miao]";
-		mes "You can come up to the tower by taking the elevator right here. We are providing this quick and safe transfer service for 500 zeny per person.";
+		mes "[洪緲]";
+		mes "從這里的電梯上去您就可以到達觀光塔了. 安全又快速, 一個人只要 500 Zeny.";
 		close;
 	case 2:
 		if (Zeny < 500) {
-			mes "[Hong Miao]";
-			mes "I'm sorry, but you do not have enough zeny. I hope you'll come back later to enjoy the Observation Tower. Have a good day.";
+			mes "[洪緲]";
+			mes "抱歉啊, 但是您身上的 Zeny 不夠呢. 請下次再來吧. 希望您在這邊過的愉快喔.";
 			close;
 		}
-		mes "[Hong Miao]";
-		mes "Thank you for your patronage.";
-		mes "We are trying to provide you with the best of service. Please";
-		mes "come again.";
+		mes "[洪緲]";
+		mes "謝謝惠顧.";
+		mes "我們會努力做到最好的. 歡迎下次再來.";
 		next;
-		set Zeny, Zeny-500;
+		set Zeny, Zeny - 500;
 		warp "lou_in01",17,19;
 		end;
 	case 3:
-		mes "[Hong Miao]";
-		mes "Please come";
-		mes "back later.";
-		mes "Have a good day.";
+		mes "[洪緲]";
+		mes "請下次再來吧.";
+		mes "祝您在這邊過的愉快.";
 		close;
 	}
 }
 
-louyang,84,254,0	script	Exit#lou	111,{
-	mes "^3355FFThere is some sort";
-	mes "of descent apparatus.";
-	mes "Would you like to use it?^000000";
+louyang,84,254,0	script	出口#lou	HIDDEN_NPC,{
+	mes "^3355FF這里有降落梯.";
+	mes "要不要使用呢?^000000";
 	next;
-	if (select("Yes.:No.") == 1) {
+	if (select("使用.:不了.") == 1) {
 		if (rand(1,100) == 34) {
 			percentheal -99,0;
 			warp "louyang",86,269;
-			mapannounce "louyang",""+strnpcinfo(0)+" : Oh God, I'm faaaaaaaaaaaalling~~!!!!",bc_map;
+			mapannounce "louyang",""+strnpcinfo(0)+" : 天哪,我掉掉掉掉掉下來啦~~!!!!",bc_map;
 		}
 		else {
 			warp "lou_in01",10,18;

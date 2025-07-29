@@ -1,4 +1,4 @@
-//===== rAthena Script ======================================= 
+﻿//===== rAthena Script ======================================= 
 //= Einbroch Airport Staff
 //===== By: ================================================== 
 //= L0ne_W0lf, Muad_Dib
@@ -12,23 +12,19 @@
 //= 1.0 First version.
 //============================================================ 
 
-airport,143,43,5	script	Airport Staff#airport1a::airport1	90,{
-	mes "[Airport Staff]";
-	mes "Welcome to the";
-	mes "Einbroch Airport,";
-	mes "where we offer nonstop";
-	mes "flights to the cities of";
-	mes "Juno, Lighthalzen and Hugel.";
+airport,143,43,5	script	機場 職員#airport1a::airport1	90,{
+	mes "[機場 職員]";
+	mes "歡迎來到艾音布羅克機場";
+	mes "我們提供不間斷的往返於朱諾, 里希塔樂鎮和毀葛的航班.";
 	next;
-	if (select("Board the Airship:Cancel") == 1) {
-		mes "[Airport Staff]";
-		mes "The Airship boarding fee";
-		mes "is 1,200 zeny, but if you've";
-		mes "got a Free Ticket for Airship,";
-		mes "the fee will be waived. Will";
-		mes "you board the Airship?";
+	if (select("我想搭乘飛空艇:取消") == 1) {
+		mes "[機場 職員]";
+		mes "搭乘飛空艇需要 1,200 金幣.";
+		mes "但是如果您有飛空艇免費搭乘?的話,";
+		mes "就可以免費搭乘飛空艇.";
+		mes "您是否還想要搭乘飛空艇呢?";
 		next;
-		if (select("Yes:No") == 1) {
+		if (select("是的:不要") == 1) {
 			if (countitem(7311) > 0) {
 				delitem 7311,1; //Free_Flying_Ship_Ticket
 				warp "airport",148,51;
@@ -39,72 +35,60 @@ airport,143,43,5	script	Airport Staff#airport1a::airport1	90,{
 				warp "airport",148,51;
 				end;
 			}
-			mes "[Airport Staff]";
-			mes "I'm sorry, but you don't";
-			mes "have a Free Ticket for";
-			mes "Airship and you don't have";
-			mes "enough zeny for boarding";
-			mes "the Airship. Remember, the";
-			mes "boarding fee is 1,200 zeny.";
+			mes "[機場 職員]";
+			mes "很抱歉, 您身上並沒有 1,200 金幣";
+			mes "可用於支付飛空艇的搭乘費用!";
 			close;
 		}
 	}
-	mes "[Airport Staff]";
-	mes "Thank you and";
-	mes "have a nice day.";
+	mes "[機場 職員]";
+	mes "感謝您對我們的支持, 歡迎再來.";
+	mes "祝您有個美好的一天~";
 	close;
 }
 
-airport,158,43,5	duplicate(airport1)	Airport Staff#airport1b	90
-airport,126,43,5	duplicate(airport1)	Airport Staff#airport1c	90
+airport,158,43,5	duplicate(airport1)	機場 職員#airport1b	90
+airport,126,43,5	duplicate(airport1)	機場 職員#airport1c	90
 
-airport,143,49,3	script	Arrival Staff#airport2a::airport2	90,{
-	mes "[Arrival Staff]";
-	mes "Welcome to Einbroch Airport.";
-	mes "If you are arriving from your";
-	mes "flight, let me guide you to the";
-	mes "main terminal. Otherwise, please board the Airship to depart to";
-	mes "Juno, Lighthalzen and Hugel.";
+airport,143,49,3	script	機場 職員#airport2a::airport2	90,{
+	mes "[機場 職員]";
+	mes "歡迎來到艾音布羅克機場.";
+	mes "如果這里是您旅行的目的地, 那?就由我來幫您辦理離站手續.";
+	mes "如果不是, 那?請繼續搭乘飛空艇, 去您想去的地方.";
 	next;
-	if (select("Exit to main terminal.:Cancel.") == 1) {
-		mes "[Arrival Staff]";
-		mes "Once you're in the main terminal, you will need to pay the fee again";
-		mes "to board an Airship. You should";
-		mes "only exit if the city of Einbroch";
-		mes "is your intended destination.";
-		mes "Proceed to the main terminal?";
+	if (select("我要離開機場內部:取消") == 1) {
+		mes "[機場 職員]";
+		mes "當您離站以後, 若還想再次登機, 就要重新付錢了.";
+		mes "只有當您想去^ff0000艾音布羅克^000000的時候,";
+		mes "才合適在這里離站.";
+		mes "請問您堅持要在這里離站嗎?";
 		next;
-		if (select("Yes:No") == 1) {
+		if (select("是的:不要") == 1) {
 			warp "airport",142,40;
 			end;
 		}
 	}
-	mes "[Arrival Staff]";
-	mes "Alright, thank you";
-	mes "for your patronage";
-	mes "and I hope you have";
-	mes "a pleasant flight~";
+	mes "[機場 職員]";
+	mes "好的, 感謝您選擇了我們的服務.";
+	mes "祝您旅途愉快~";
 	close;
 }
 
-airport,126,51,3	duplicate(airport2)	Arrival Staff#airport2b	90
-airport,158,50,3	duplicate(airport2)	Arrival Staff#airport2c	90
+airport,126,51,3	duplicate(airport2)	機場 職員#airport2b	90
+airport,158,50,3	duplicate(airport2)	機場 職員#airport2c	90
 
-einbroch,94,267,3	script	Airship Staff#ein01	91,{
-	mes "[Airship Staff]";
-	mes "Welcome to the";
-	mes "Einbroch Airport.";
-	mes "Please use this door to";
-	mes "board the Airship which stops";
-	mes "over Juno, Lighthalzen and";
-	mes "Hugel in the Schwarzwald Republic.";
+einbroch,94,267,3	script	飛空艇 職員#ein01	91,{
+	mes "[飛空艇 職員]";
+	mes "歡迎來到艾音布羅克機場.";
+	mes "進入旁邊的門就可以搭乘飛空艇.";
+	mes "乘坐本航線您可以前往:";
+	mes "秀?茲?德共和國境內的艾音布羅克、";
+	mes "里希塔樂鎮和毀葛.";
 	next;
-	mes "[Airship Staff]";
-	mes "Otherwise, if Einbroch is";
-	mes "your intended destination,";
-	mes "please head down the stairs";
-	mes "and ask the Arrival Staff to lead";
-	mes "you to the main terminal. Thank";
-	mes "you, and enjoy your travels.";
+	mes "[飛空艇 職員]";
+	mes "如果艾音布羅克是您旅行的目的地的話,";
+	mes "請從這里下樓梯, 然後進入航站樓,";
+	mes "里面的職員將會幫助您辦理離站手續.";
+	mes "祝您旅途愉快.";
 	close;
 }

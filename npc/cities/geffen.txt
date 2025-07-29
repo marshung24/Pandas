@@ -1,4 +1,4 @@
-//===== rAthena Script =======================================
+﻿//===== rAthena Script =======================================
 //= Geffen Town
 //===== By: ==================================================
 //= Everybody mentioned in the comments
@@ -25,252 +25,252 @@
 //= 2.0 Bug fixes (bugreport:7928) [DeadlySilence]
 //============================================================
 
-geffen,59,143,0	script	Meera	91,{
-	mes "[Meera]";
-	mes "Welcome to Geffen,";
-	mes "the City of Magic!";
+geffen,59,143,0	script	米拉	4_F_02,{
+	mes "[米拉]";
+	mes "歡迎來到吉芬,";
+	mes "魔法之城!";
 	next;
-	mes "[Meera]";
-	mes "I don't know much about magic, but do you know what tastes magical? ^CC6600Honey^000000!";
+	mes "[米拉]";
+	mes "我並不怎?了解魔法, 但你是否嘗試過魔法的威力呢? ^CC6600蜂蜜^000000!";
 	next;
-	mes "[Meera]";
-	mes "It's soooo sweet and delicious. I'm not sure if it's an aphrodisiac, but I know for a fact that it will relieve you of fatigue and help you recover from wounds!";
+	mes "[米拉]";
+	mes "這太美味了. 我不太清楚這是否是春藥, 但我知道這東西能夠減輕你的疲勞, 並且能夠治愈你身上的創傷!";
 	next;
-	mes "[Meera]";
-	mes "Hornets living in the grasslands spend their lives gathering nectar at the Queen Bee's command. Honey is made from the nectar they gather.";
+	mes "[米拉]";
+	mes "黃蜂聚集在草原, 並遵從黃蜂女王的命令采集花蜜.蜂蜜便是由他們所采集的花蜜制制作出來的.";
 	next;
-	mes "[Meera]";
-	mes "But that's not all. There's a special kind of honey that's made for only Queen Bees to eat:";
-	mes "^CC6600Royal Jelly^000000!";
+	mes "[米拉]";
+	mes "但那不是全部.有一種特殊的蜂蜜只能為黃蜂女王而制：";
+	mes "^CC6600蜂皇漿^000000!";
 	next;
-	mes "[Meera]";
-	mes "Nothing can compare to the luscious flavor of Royal Jelly. And I think it's even better for you than ordinary Honey!";
+	mes "[米拉]";
+	mes "沒什?能與蜂皇漿相媲美, 並且我覺得他比普通蜂蜜對你更具效果!";
 	close;
 }
 
-geffen,156,190,0	script	Orwalk	82,{
-	mes "[Orwalk]";
-	mes "...Interesting.";
-	mes "Most intriguing.";
-	mes "Oh! Let me tell you";
-	mes "this marvelous story~";
+geffen,156,190,0	script	歐沃克	4_KID01,{
+	mes "[歐沃克]";
+	mes "有興趣...";
+	mes "很有興趣!";
+	mes "哦!讓我告訴你!";
+	mes "這不可思議的故事~";
 	next;
-	mes "[Orwalk]";
-	mes "While I was researching magic, I discovered this mysterious scroll. It describes this tree named Yggdrasil.";
+	mes "[歐沃克]";
+	mes "當我研究魔法的時候, 我?現了這個魔法卷軸.上面描述這個顆魔法之樹“ 伊格德拉西爾-天地樹”（北歐神話中的宇宙樹）.";
 	next;
-	mes "[Orwalk]";
-	mes "The leaves, seeds and fruit of Yggdrasil link every living thing in this world. According to this scroll, Yggdrasil is also involved in the creation of the world.";
+	mes "[歐沃克]";
+	mes "天地樹果實及種子連接著世界上所有的生物.按卷軸上的記載, 天地樹與創世紀有著密不可分的關系.";
 	next;
-	mes "[Orwalk]";
-	mes "Speaking of which, I've also heard of a rumor about a miraculous tree in some land near Comodo. They must be connected, I'm sure of it!";
+	mes "[歐沃克]";
+	mes "我也聽到一些傳聞說在克魔島附近.我們必須要找到他們, 我非常確定!";
 	close;
 }
 
-geffen_in,164,109,0	script	Wizard Stanza	64,{
-	mes "[Stanza]";
-	mes "I sense the presence of a mighty spirit. Can it be you...?";
+geffen_in,164,109,0	script	Wizard 斯坦紮	1_M_WIZARD,{
+	mes "[斯坦紮]";
+	mes "我感覺到周圍充滿了強大的靈魂.你能感覺到嗎?";
 	next;
-	mes "[Stanza]";
+	mes "[斯坦紮]";
 	if (BaseJob == Job_Mage)
-		mes "It seems that you are trained in the mystic arts. Magic... Its power is governed by the law of cause and effect.";
+		mes "看來你已經學會了不可思議之術.魔法.... 那是統治";
 	else if (BaseJob == Job_Acolyte) {
-		mes "Ah...";
-		mes "I see that you wield holy power in one way or another. I suppose Holy power may be considered one form of mystical energy.";
+		mes "哦...";
+		mes "我看你在設法裝備神聖之力.我認為神聖之力可能考慮過一種來自不可思議的力量.";
 	}
 	else if (Class == Job_Novice)
-		mes "Although you may not be able to use magic or any other kind of powerful skills for now, this knowledge may be helpful in the future, young Novice...";
-	else
-		mes "Although you are not formally trained in the use of magic, you use skills which draw upon otherworldly energies, whether you know it or not...";
+		mes "雖然你現在可能無法使用魔法或其他強力的技能.這個知識可能對你的將來有所幫助, 初新者...";
+	else 
+		mes "雖然你不是正式的魔法使,你可以使用來自虛空之力的技能, 你能明白嗎?";
 	next;
-	mes "[Stanza]";
-	mes "If you use mystic energy for the purpose of harming others, or to defy the rules set by Mother Nature, that power will naturally be turned against you. Remember, you reap what you sow.";
+	mes "[斯坦紮]";
+	mes "如果你意圖使用不可思議之力去傷害他人, 或藐視自然之母的規則, 那?這種力量將會自然的違背你的意圖, 你將自食其果!";
 	next;
-	mes "[Stanza]";
-	mes "But there is an item that can protect the caster from ill consequence, allowing the safe use of certain magics. These are the shining, mystical stones known as Gemstones.";
+	mes "[斯坦紮]";
+	mes "但有件東西能夠保護施法者, 遵從安全使用有把握的魔法技能.他們都將會非常傑出, 奇跡之石被稱為寶石.";
 	next;
-	mes "[Stanza]";
-	mes "Gemstone...";
-	mes "If you wish to use your powers to the fullest, remember this item.";
+	mes "[斯坦紮]";
+	mes "寶石...";
+	mes "如果你希望百分百的使用你的能力, 記住這件東西.";
 	close;
 }
 
-geffen,147,26,0	script	Ralphie	97,{
-	mes "[Ralphie]";
-	mes "Somewhere in this world, there is a rare Staff which can transform psychic energy into physical force, endowing its owner with ^990000destructive power^000000...";
+geffen,147,26,0	script	拉爾菲	4W_M_01,{
+	mes "[拉爾菲]";
+	mes "在這個世界的某處, 有一把罕見的魔杖能將精神之力轉換為物質之力, 這把杖來自 ^990000毀滅之力^000000...";
 	next;
-	mes "[Ralphie]";
-	mes "With that, anyone could be as strong as Hercules... Even a weakling like me! Hahahahahah,";
-	mes "I must have it!";
+	mes "[拉爾菲]";
+	mes "擁有了它, 你將越?強大... 即便像我一樣的弱者, 哈哈哈哈哈,";
+	mes "我必須獲得它!";
 	next;
 	emotion ET_SURPRISE;
-	mes "[Ralphie]";
-	mes "...Good Heavens!";
-	mes "Since when were";
-	mes "you listening?";
+	mes "[拉爾菲]";
+	mes "...好家夥!";
+	mes "自從來了之後";
+	mes "你在聽我說話嗎?";
 	next;
-	mes "[Ralphie]";
-	mes "Did you happen";
-	mes "to hear any of that?";
-	mes "Muhwaha... ha. Ha.";
+	mes "[拉爾菲]";
+	mes "你是否?生了?";
+	mes "聽到任何關於這事的消息?";
+	mes "啊哈哈哈哈哈哈 ";
 	next;
-	mes "[Ralphie]";
-	mes "Well...";
-	mes "I didn't say anything. But if";
-	mes "I did, forget all about it,";
-	mes "whatever it was~";
+	mes "[拉爾菲]";
+	mes "好吧...";
+	mes "我並沒有說什?.但是, 如果..";
+	mes "我做到了!忘記他吧!";
+	mes "無論是~";
 	next;
-	mes "[Ralphie]";
-	mes "...Boy, this is awkward.";
+	mes "[拉爾菲]";
+	mes "...男孩, 這是很尷尬的一件事.";
 	close;
 }
 
-geffen,111,48,0	script	Stacey	101,{
+geffen,111,48,0	script	斯坦西	4W_F_01,{
 	if (getequipid(EQI_HEAD_TOP) == 2299) {
-		mes "[Stacey]";
-		mes "Oh...!";
-		mes "Is that an Orc Helm you're wearing?! That's so cool! Wow...";
+		mes "[斯坦西]";
+		mes "哦...!";
+		mes "你帶著獸人頭盔嗎?喔~真酷啊~~";
 		next;
-		mes "[Stacey]";
+		mes "[斯坦西]";
 		if (Sex == SEX_MALE) {
-			mes "You look so...";
-			mes "Rugged and manly~";
+			mes "你看起來真...";
+			mes "堅強而又男子氣~";
 		}
 		else {
-			mes "Oooh~!";
-			mes "I'm so jealous!";
+			mes "哦~!";
+			mes "我很嫉妒!";
 		}
 		close;
 	}
 	else if (getequipid(EQI_HEAD_TOP) == 5094) {
-		mes "[Stacey]";
-		mes "Oh...";
-		mes "Wow...";
+		mes "[斯坦西]";
+		mes "哦...";
+		mes "喔...";
 		next;
-		mes "[Stacey]";
-		mes "That's...";
-		mes "That's a Helmet";
-		mes "of Orc Hero!";
+		mes "[斯坦西]";
+		mes "那個...";
+		mes "那是個頭盔";
+		mes "獸人英雄的!";
 		next;
-		mes "[Stacey]";
+		mes "[斯坦西]";
 		if (Sex == SEX_MALE) {
-			mes "It's...";
-			mes "It's like you're surrounded by this incredibly masculine aura! Oooh~! You must be irresistible to all the girls!";
+			mes "它是...";
+			mes "這就像你所包圍這難以置信的陽剛氣息! 哦~! 對於女孩來說, 這是無法被抗拒的!";
 			next;
 			emotion ET_THROB;
-			mes "[Stacey]";
-			mes "And I'm no exception.";
+			mes "[斯坦西]";
+			mes "我也不例外.";
 		}
 		else {
-			mes "Goodness, you must be so strong!";
-			mes "But I thought only members of the Orc Tribe could wear those?";
+			mes "天那, 你一定很強壯!";
+			mes "但我認為只有獸人部落一員才能穿那些?";
 		}
 		close;
 	}
 	else {
-		mes "[Stacey]";
-		mes "Hello~!";
-		mes "Oh, aren't you";
-		mes "an adventurer?";
+		mes "[斯坦西]";
+		mes "你好~!";
+		mes "哦, 是你嗎";
+		mes "冒險家?";
 		next;
-		mes "[Stacey]";
-		mes "Have you ever seen any Orcs from the Demi-Human tribe? If you go down southward from here, I think you can find Orcs in the deep forest.";
+		mes "[斯坦西]";
+		mes "你見過任何獸人來自半人部落? 如果你去了, 從這里出?!我覺得你能在森林的深處?現獸人的!";
 		next;
-		mes "[Stacey]";
-		mes "I hear that Orcs have their own culture and language, supposedly just like us humans. Does that mean Orcs go on dates...?";
+		mes "[斯坦西]";
+		mes "我聽說獸人們有自己的語言及習俗. 據說就像我們人類一樣.. 這是否意味這獸人和人類一樣...?";
 		next;
-		mes "[Stacey]";
-		mes "You know, where they tenderly whisper sweet nothings and then... Oh! I really want to know!";
+		mes "[斯坦西]";
+		mes "你知道, 他們在那竊竊私語的說些什?, 哦, 我真的很想知道!";
 		close;
 	}
 }
-
-geffen_in,34,170,0	script	Theodore	47,{
-	mes "[Theodore]";
-	mes "Hello!";
-	mes "Isn't it a";
-	mes "wonderful";
-	mes "day today?";
+	
+geffen_in,34,170,0	script	西奧多	1_M_01,{
+	mes "[西奧多]";
+	mes "你好!";
+	mes "難道不是一種";
+	mes "太好了";
+	mes "今天?";
 	next;
-	mes "[Theodore]";
-	mes "Well, I wouldn't know. I've been studying too hard to become a Mage. I've been staying up all night, agonizing over anything that's magical.";
+	mes "[西奧多]";
+	mes "好, 我不知道.我一直在努力的學習成為一個魔導師.我已經搞了一夜, 這種痛苦的感覺真神奇啊.";
 	next;
-	mes "[Theodore]";
-	mes "*Sigh...*";
-	mes "I especially worry about all the drawbacks to using magic.";
+	mes "[西奧多]";
+	mes "*嘆氣...*";
+	mes "我在使用魔法時特別擔心他們的缺陷.";
 	next;
-	mes "[Theodore]";
-	mes "Oh darn! It was really annoying when a long-ranged enemy found me the last time I went exploring. That crummy monster disrupted the casting of all my spells! I didn't hit it at all!";
+	mes "[西奧多]";
+	mes "哦!真是煩人, 我最後一次去探索的時候被敵人?現了.這怪物破壞了我所有的魔法!我連碰都沒碰到他!";
 	next;
-	mes "[Theodore]";
-	mes "After that, I realized I needed some sort of weapon to counter long-ranged attacks from enemies. Something that can attack from a distance...";
+	mes "[西奧多]";
+	mes "在此之後, 我意識到, 我需要某種形式的長距離武器以對付遠距離的敵人.這可以遠攻擊距離...";
 	next;
-	mes "[Theodore]";
-	mes "Some sort of...";
-	mes "Sharp, piercing";
-	mes "projectile launcher, preferably made out of wood.";
+	mes "[西奧多]";
+	mes "某種...";
+	mes "鋒利而又刺耳的";
+	mes "?射器, 最好用木材去制作它.";
 	next;
-	mes "[Theodore]";
-	mes "But where could";
-	mes "I find something";
-	mes "like that?!";
+	mes "[西奧多]";
+	mes "但是那里可以呢?";
+	mes "我找到了某些東西";
+	mes "像什??!";
 	close;
 }
 
-geffen,146,148,4	script	Suspicious Guy	99,6,6,{
+geffen,146,148,4	script	可疑的男人	4W_M_03,6,6,{
 	end;
 
-OnTouch_:
+OnTouch:
 	mes "[?]";
 	mes "^333333*Psssst!*";
-	mes "H-Hey you!";
-	mes "You wanna get your hands on some great stuff? Come on over!^000000";
+	mes "嘿, 你!";
+	mes "你想得到一些偉大的東西嗎? 來吧!^000000";
 	next;
-	mes "[Suspicious Guy]";
+	mes "[可疑的男人]";
 	if (Sex == SEX_MALE)
-		mes "Hey there tough guy. You look smart enough to recognize a bargain when it's right in front of your eyes.";
+		mes "嘿, 硬漢.";
 	else
-		mes "Well, well, well. Aren't you a pretty girl. Today just happens to be your lucky day!";
+		mes "好, 好, 好. 你不是漂亮估量.今天就是你的幸運日了!";
 	next;
-	mes "[Suspicious Guy]";
-	mes "So just tell me what you want, and I'll cut you a deal from amongst my valuable, yet affordable, wares.";
+	mes "[可疑的男人]";
+	mes "告訴我你想要什?吧, 我會切斷你與我國之間的高額產品交易.";
 	next;
-	switch(select("Gimme some potion so I can recover HP.:Um, you got a Knife?:Don't you have a good Manteau?:Don't you have something besides this?")) {
+	switch(select("給我些藥水, 那?我可以為你治療些HP.:恩, 你有小刀嗎?:你有好披風嗎?:你在這旁邊還有什?東西嗎?")) {
 	case 1:
-		mes "[Suspicious Guy]";
-		mes "Ah, you into Potions, eh?";
-		mes "Yeah, I got the stuff!";
+		mes "[可疑的男人]";
+		mes "?磕閼業揭┘亮?";
+		mes "也!我找到我要的東西啦!";
 		next;
-		mes "[Suspicious Guy]";
-		mes "Here it is! High quality Red Potion! It starts working right away once you take it. Once it hits your lips, you can't stop. This stuff is that good.";
+		mes "[可疑的男人]";
+		mes "這就是!高品質的紅藥水!! 一旦你喝了它, 它便開始起效, 當它碰到你的嘴唇那一刻, 你將無法停止. 這東西真是妙不可言.";
 		next;
-		mes "[Suspicious Guy]";
-		mes "C'mon dude. This is the latest Red Potion. I got it from a close friend of a friend, you know, a real dependable source, and it's real cheap too. You can't pass this up!";
+		mes "[可疑的男人]";
+		mes "來吧, 花花公子.這是最後一瓶紅藥了.我從我朋友的朋友那搞到的.你知道, 這是個絕對便宜的好東西, 你不要錯過.";
 		next;
-		select("Uh, can I buy White Potions instead?");
-		mes "[Suspicious Guy]";
-		mes "White Potions? Oh, those don't exist. But, er, if someone's selling that kind of stuff, bring it to me so I can, um, test the difference. But yeah, I got the real stuff.";
+		select("恩, 我能買一瓶白藥代替它嗎?");
+		mes "[可疑的男人]";
+		mes "白色藥劑?噢, 那些根本不存在.但是, 呃, 如果有人出售這種東西, 把它給我, 這樣我就可以測試他們的區別.但是, 是的, 我得到了真正的東西.";
 		next;
-		mes "[Suspicious Guy]";
-		mes "You can heal all your wounds by drinking Red Potions! And I'll sell you one for just ^FF3333500 zeny^000000!";
+		mes "[可疑的男人]";
+		mes "你可以通過喝紅藥來恢覆你的HP.我會賣你, 我只收 ^FF3333500 zeny^000000!";
 		next;
-		mes "[Suspicious Guy]";
-		mes "Now, how cheap is that?! Since they're in such high demand, I can only sell you 100 of";
-		mes "them at a time.";
+		mes "[可疑的男人]";
+		mes "現在! 有多便宜. 由於他們的需求量很大, 我可以賣你100個.";
+		mes "他們在同一時間.";
 		next;
 		while(1) {
 			input .@input;
 			if (.@input == 0) {
-				mes "[Suspicious Guy]";
+				mes "[可疑的男人]";
 				if (Sex == SEX_MALE)
-					mes "Ah duuuuuude~ You're breakin' my heart! I mean, at these prices, I'm practically performing charity!";
+					mes "恩, 小子.你真傷透了我的心.我的意思是, 這種價格, 我基本是在做慈善義賣了!";
 				else
-					mes "W-waaaait! You didn't let me tell you the part about how Red Potions help you lose and gain weight in all the right places! Waaaaait!";
+					mes "等等!你並沒有讓我告訴你紅藥會幫助你增加你的負重, 等等!";
 				close;
 			}
 			else if (.@input > 100) {
-				mes "[Suspicious Guy]";
-				mes "Whoa...";
-				mes "I can't let you buy that many. I mean, it's not like, you know, there's a trace impurity in these Potions or anything like that...";
+				mes "[可疑的男人]";
+				mes "哇啊";
+				mes "我能讓你買很多.我的意思是, 這東西不像你知道的那樣, 有些奇妙的東西在其中呢!";
 				next;
 			}
 			else
@@ -278,69 +278,69 @@ OnTouch_:
 		}
 		set .@Red_potion_hap,.@input * 500;
 		if (Zeny < .@Red_potion_hap) {
-			mes "[Suspicious Guy]";
-			mes "Oh maaan~";
-			mes "Are you";
-			mes "short on dough?";
-			mes "That's no good.";
+			mes "[可疑的男人]";
+			mes "哦, 兄弟~";
+			mes "是你嗎";
+			mes "新兵?";
+			mes "那樣不好.";
 			next;
-			mes "[Suspicious Guy]";
-			mes "^333333Now I gotta find some other sucker to dump this junk on!^000000 *Ahem* I mean, come again!";
+			mes "[可疑的男人]";
+			mes "^333333我必須找些替代這些垃圾的東西.^000000 *啊哼* 我的意思是, 再來一次!";
 			close;
 		}
-		set Zeny, Zeny-.@Red_potion_hap;
+		set Zeny, Zeny - .@Red_potion_hap;
 		getitem 501,.@input; //Red_Potion
 		break;
 	case 2:
-		mes "[Suspicious Guy]";
+		mes "[可疑的男人]";
 		if (Sex == SEX_MALE) {
-			mes "What would a strong guy like you want a knife for? Those will just break under the force of your incredibly powerful swings!";
+			mes "像你這樣強壯的男孩要這把小刀幹什??";
 			next;
-			mes "[Suspicious Guy]";
-			mes "Now...";
-			mes "What you really";
-			mes "need is a ^FF3333manly Dagger^000000.";
+			mes "[可疑的男人]";
+			mes "現在...";
+			mes "真的是你嗎";
+			mes "需要一把 ^FF3333男人的匕首^000000.";
 		}
 		else {
-			mes "A nice lady like you? Come on now, kitchen knives are for old naggy wives and the hired help.";
+			mes "漂亮的女人喜歡你?現在就來, 廚師小刀只為那些弱者準備.";
 			next;
-			mes "[Suspicious Guy]";
-			mes "Now...";
-			mes "What you really";
-			mes "need is a fine, exquisite";
-			mes "^FF3333French Dagger^000000 to match your beauty and elegance.";
+			mes "[可疑的男人]";
+			mes "現在...";
+			mes "真的是你嗎";
+			mes "?";
+			mes "^FF3333法式小刀^000000 會符合你的品位";
 		}
 		next;
-		mes "[Suspicious Guy]";
-		mes "I call it...";
-		mes "The ^FF3333Main Gauche^000000! I invented it myself. And I'm only selling it for 9,400 zeny!";
+		mes "[可疑的男人]";
+		mes "我叫它...";
+		mes "我自己?明了它.我之賣9400 Zeny!";
 		next;
-		select("Aren't you going to give me a sheath too?");
-		mes "[Suspicious Guy]";
-		mes "A sheath?";
-		mes "Whoa, that's almost asking too much! Alright, alright...";
+		select("你現在就給我嗎?");
+		mes "[可疑的男人]";
+		mes "刀鞘?";
+		mes "哇, 你問得太多了, 好吧, 好吧.";
 		next;
-		mes "[Suspicious Guy]";
-		mes "Since I like you so much, I'm giving you a free sheath with your purchase! Now how's that";
-		mes "for a bargain?";
+		mes "[可疑的男人]";
+		mes "自從我喜歡上你, 我會給你優惠!";
+		mes "為了討價還價?";
 		next;
-		mes "[Suspicious Guy]";
-		mes "There's no way you can pass this up! Now, how many do you want?";
+		mes "[可疑的男人]";
+		mes "有沒有辦法可以通過這個行動!現在, 有多少是你想要的?";
 		next;
 		while(1) {
 			input .@input;
 			if (.@input == 0) {
-				mes "[Suspicious Guy]";
-				mes "Man, how many chances of a lifetime have you passed up? Man, I hope you win the lottery...";
-				mes "You'd probably";
-				mes "pass that up too.";
+				mes "[可疑的男人]";
+				mes "朋友, 有多少機會在你一生中錯過, 我希望你能贏次彩票呢!";
+				mes "你也許會";
+				mes "通過.";
 				close;
 
 			}
 			else if (.@input > 100) {
-				mes "[Suspicious Guy]";
-				mes "Whoa!";
-				mes "I can't sell that many Daggers! That'll attract the Prontera Chiv--I mean, um, I was gonna donate some Daggers to... Hungry children?";
+				mes "[可疑的男人]";
+				mes "WOW!";
+				mes "我不能賣你太多的匕首!";
 				next;
 			}
 			else
@@ -348,51 +348,51 @@ OnTouch_:
 		}
 		set .@Main_gauche_hap,.@input * 9400;
 		if (Zeny < .@Main_gauche_hap) {
-			mes "[Suspicious Guy]";
-			mes "Short on zeny?";
-			mes "When the greatest deal in your life is right before your eyes?! Tragic, truly tragic...";
+			mes "[可疑的男人]";	
+			mes "沒有足夠的錢嗎?";
+			mes "在你眼前就是最適合你的交易, 還不抓緊時間?";
 			close;
 		}
-		set Zeny, Zeny-.@Main_gauche_hap;
+		set Zeny,Zeny-.@Main_gauche_hap;
 		getitem 1207,.@input; //Main_Gauche
 		break;
 	case 3:
-		mes "[Suspicious Guy]";
+		mes "[可疑的男人]";
 		if (Sex == SEX_MALE)
-			mes "A Manteau? That's old news! You know what's the latest in protective armors?";
+			mes "披風?那是老新聞了, 你知道什?是最後一種裝備嗎?";
 		else
-			mes "Now why would such a beautiful woman wear something out of style? You know what would make you look even better?";
+			mes "為何像你這樣的美女穿這種沒有時尚風格的服飾呢?你知道怎?該讓自己變的更漂亮?";
 		next;
-		mes "[Suspicious Guy]";
-		mes "That's right!";
-		mes "A Hood! Wearing one of those is the quickest way to win respect these days!";
+		mes "[可疑的男人]";
+		mes "那很對!";
+		mes "啊哈!穿這些衣服能夠盡快的贏得他人的尊重!";
 		next;
-		mes "[Suspicious Guy]";
-		mes "If you've got a Hood on, monsters will fear you and run away in terror! And check out this sturdy fabric. I can pull it all I want and it won't tear!";
+		mes "[可疑的男人]";
+		mes "如果你有那件物品, 你將不在害怕怪物!";
 		next;
-		select("This hood has no drawstrings...? ");
-		mes "[Suspicious Guy]";
-		mes "Haha! What are you saying? You don't need drawstrings! The space age Rayon and Nylon and Krypton fibers keep the Hood secure on your head!";
+		select("這個並沒有被打開嗎...? ");
+		mes "[可疑的男人]";
+		mes "哈哈, 你說什??你不必打開他!";
 		next;
-		mes "[Suspicious Guy]";
-		mes "Man...";
-		mes "So much technology was invested into this Hood. Can you believe I'm only selling it for 930 zeny?";
+		mes "[可疑的男人]";
+		mes "先生...";
+		mes "我在這件裝備上投入那?大的時間和精力, 你相信我只賣920 zeny嗎?";
 		next;
-		mes "[Suspicious Guy]";
-		mes "Clearly, this is the deal of the century. So how many do you want?";
+		mes "[可疑的男人]";
+		mes "顯然, 這比交易是不容你錯過的哦?";
 		next;
 		while(1) {
 			input .@input;
 			if (.@input == 0) {
-				mes "[Suspicious Guy]";
-				mes "Awww...";
-				mes "It wasn't because of the whole drawstrings thing, was it?";
+				mes "[可疑的男人]";
+				mes "奧...";
+				mes "這是否與這件裝備有什?關系呢?";
 				close;
 			}
 			else if (.@input > 100) {
-				mes "[Suspicious Guy]";
-				mes "Whoa~!";
-				mes "I can't sell you that many! What are you trying to do, take advantage of me?";
+				mes "[可疑的男人]";
+				mes "哇哦~!";
+				mes "我不能賣你那?多!如果你想試著那樣的話把那箱子給我拿來好嗎?";
 				next;
 			}
 			else
@@ -400,285 +400,285 @@ OnTouch_:
 		}
 		set .@Hood__hap,.@input * 930;
 		if (Zeny < .@Hood__hap) {
-			mes "[Suspicious Guy]";
-			mes "Oh nuts...";
-			mes "Short on zeny, eh?";
+			mes "[可疑的男人]";
+			mes "哦, 傻瓜!";
+			mes "沒什?錢嗎?";
 			close;
 		}
-		set Zeny, Zeny-.@Hood__hap;
+		set Zeny,Zeny-.@Hood__hap;
 		getitem 2501,.@input; //Hood
 		break;
 	case 4:
-		mes "[Suspicious Guy]";
-		mes "Man...";
-		mes "You sure like to ask for the impossible. Well, let me tell you right now. No other Merchant in the world sells the goods only I can offer.";
+		mes "[可疑的男人]";
+		mes "先生...";
+		mes "你一定要問我這是否可能, 嗯, 讓我立即告訴你.除了我提供的貨物之外, 其他沒有任何地方銷售這個產品呢!";
 		next;
-		mes "[Suspicious Guy]";
-		mes "You just gotta believe me!";
+		mes "[可疑的男人]";
+		mes "你應該相信我!";
 		close;
 	}
-	mes "[Suspicious Guy]";
-	mes "No need to look anywhere else at all when I clearly have the best items around!";
+	mes "[可疑的男人]";
+	mes "當我有很好的項目的時候, 你就不需要再找別人了!";
 	next;
-	mes "[Suspicious Guy]";
-	mes "Please come back sometime, and buy more of my stuff. I love a customer who knows what they want! Hehe~";
+	mes "[可疑的男人]";
+	mes "請時不時的回來看看, 並且多買些我的東西.我很清楚我親愛的客戶們需要些什?, 呵呵~";
 	close;
 }
 
-geffen_in,22,125,1	script	Crumpler	52,{
-	mes "[Crumpler]";
-	mes "Ooooh~!";
-	mes "You sure are dressed pretty,";
-	mes "ya fancy schmancy Mage!";
+geffen_in,22,125,1	script	克魯帕	1_M_HOF,{
+	mes "[克魯帕]";
+	mes "哦~~~!";
+	mes "你的裙子真好看呀~";
+	mes "法師!";
 	next;
 	if (Class == Job_Mage) {
-		mes "^3355FFSomeday, you swear to yourself, you will have your bloody revenge on this belligerent drunk for besmirching the proud Mage profession. Someday...^000000";
+		mes "^3355FF總有一天, 你?誓!你將用你的鮮血來報覆這個好戰的法師!總會有一天的.....^000000";
 		close;
 	}
 	else if (Class == Job_Wizard) {
-		select("Actually, I'm a Wizard.");
-		mes "[Crumpler]";
-		mes "I'm so scared!";
-		mes "A Wizard?! Bwahaha!";
+		select("其實, 我是一名法師.");
+		mes "[克魯帕]";
+		mes "我好怕怕啊~";
+		mes "法師?呃..";
 		next;
-		mes "[Crumpler]";
-		mes "Everyone knows Wizards are all intelligence and no strength! Come on, smart man! Show me how tough you are!";
+		mes "[克魯帕]";
+		mes "大家都知道他們的情報, 來吧, 聰明的人.告訴我如何刁難你吧!哈哈";
 		next;
-		switch(select("Meteor Storm!:Lord of Vermilion!:Show Mercy.")) {
+		switch(select("流星雨! ：魔戒! ：容情.")) {
 		case 1:
-			mes "[Crumpler]";
-			mes "Huh?";
-			mes "What'd you just say?";
+			mes "[克魯帕]";
+			mes "恩?";
+			mes "你剛才說什??";
 			next;
-			mes "[Crumpler]";
+			mes "[克魯帕]";
 			mes "...";
 			next;
-			mes "[Crumpler]";
+			mes "[克魯帕]";
 			mes "...";
 			mes "......";
 			next;
-			mes "[Crumpler]";
+			mes "[克魯帕]";
 			mes "Ooooooooh";
-			mes "crraaaap!";
+			mes "?";
 			emotion ET_SURPRISE;
 			next;
-			mes "[Crumpler]";
-			mes "Help meeeee!";
+			mes "[克魯帕]";
+			mes "救救我.";
 			specialeffect EF_METEORSTORM;
 			close;
 		case 2:
-			mes "[Crumpler]";
-			mes "Hahahahaah!";
-			mes "Silly Wizard! Only a monster like Baphomet can handle a big spell like th--";
+			mes "[克魯帕]";
+			mes "哈哈哈哈哈!";
+			mes "愚蠢的法師!只有那只怪物才能解決這個問題!";
 			next;
-			mes "[Crumpler]";
-			mes "Oh sweet lord...";
-			mes "You're serious...";
+			mes "[克魯帕]";
+			mes "哦, 親愛的領主...";
+			mes "你是認真的嗎...";
 			next;
 			specialeffect EF_LORD;
-			mes "[Crumpler]";
-			mes "ARRRRRGH~!";
-			mes "IT BUUUURNS!";
+			mes "[克魯帕]";
+			mes "啊~!";
+			mes "啊哈!";
 			close;
 		case 3:
 			mes "["+strcharinfo(0)+"]";
-			mes "No...";
-			mes "I can only use";
-			mes "my powers for good.";
+			mes "不...";
+			mes "我只能使用";
+			mes "我的力量是正義的.";
 			next;
-			mes "[Crumpler]";
-			mes "Haw haw!";
-			mes "Good...";
-			mes "For nothing!";
+			mes "[克魯帕]";
+			mes "哈哈!";
+			mes "好...";
+			mes "沒什?事!";
 			close;
 		}
 	}
 	else if (Class == Job_Sage) {
-		select("Actually, sir, I'm a Sage.");
-		mes "[Crumpler]";
-		mes "A...";
-		mes "Sage?";
+		select("其實, 先生, 我是一名賢者.");
+		mes "[克魯帕]";
+		mes "啊...";
+		mes "傳說?";
 		emotion ET_QUESTION;
 		next;
-		mes "[Crumpler]";
-		mes "I don't know what that is. But I guess it can't be half as bad as a Mage.";
+		mes "[克魯帕]";
+		mes "我不知道那是什?.但我想不應該是個半壞的法師.";
 		next;
-		mes "[Crumpler]";
-		mes "Soooo...";
-		mes "Wanna drink with me?";
+		mes "[克魯帕]";
+		mes "哦...";
+		mes "想和我喝一杯嗎?";
 		close;
 	}
 	else {
-		mes "[Crumpler]";
-		mes "Wait a sec...";
-		mes "You're not a Mage!";
-		mes "J-just how drunk am I?!";
+		mes "[克魯帕]";
+		mes "稍等...";
+		mes "你不是法師!";
+		mes "我還沒醉!";
 		next;
-		mes "[Crumpler]";
-		mes "Man, I hate Mages with a passion! Always studying and chanting and making taxes high and stuff...";
+		mes "[克魯帕]";
+		mes "我痛恨激情的魔法, 永遠學習, 永遠嚀唱然後搞些沒用的垃圾.";
 		next;
-		mes "[Crumpler]";
-		mes "Taking our jobs, censoring the media, ruining our education system, causing air pollution, starting wars, making rap music...";
+		mes "[克魯帕]";
+		mes "這就是我們的工作, 審查媒體, 毀掉我們的教育體系, 造成空氣污染, 啟動戰爭, 普及說唱音樂...";
 		close;
 	}
 }
 
-geffen_in,59,61,1	script	Skyler	61,{
-	mes "[Skyler]";
-	mes "Hello hello.";
-	mes "You're not looking";
-	mes "for Eric, are you?";
+geffen_in,59,61,1	script	斯蓋樂	1_M_PUBMASTER,{
+	mes "[斯蓋樂]";
+	mes "你好 你好.";
+	mes "你不在看嗎?";
+	mes "為了艾瑞克!";
 	next;
-	if (select("Eric? Who's that?:Yes. Yes, I am.") == 1) {
-		mes "[Skyler]";
-		mes "Oh, I see. He's just some guy in the room to the left of me. He's always working on some sort of project.";
+	if (select("艾瑞克? 誰在那里?:是的. 是的, 我是.") == 1) {
+		mes "[斯蓋樂]";
+		mes "噢, 我明白了.他只是有些人在我的房間左邊.他總是工作的某種項目.";
 		next;
-		mes "[Skyler]";
-		mes "Something to do with these magic sort of Ear Muffs. I guess he's been looking for investors to help him finish building whatever he's making.";
+		mes "[斯蓋樂]";
+		mes "這些使耳朵聽錯的魔法.我猜他一直在尋找投資者, 以幫助他完成建設無論他的決策.";
 		close;
 	}
-	mes "[Skyler]";
-	mes "Oh, alright. You can find Eric in the room to the left of me. He'll probably be happy to know someone is interested in what he's trying to build.";
+	mes "[斯蓋樂]";
+	mes "哦, 好吧, 在我左邊的那見屋子里, 你能找到艾瑞克.他會非常高興知道有人對他想造的建築感興趣.";
 	next;
-	mes "[Skyler]";
-	mes "From what I remember, he seemed really discouraged, thinking he'd never be able to finish his little project.";
+	mes "[斯蓋樂]";
+	mes "從我有記憶的那刻起, 他似乎就已經灰心了.他認為再也無法完成他那夢想中的項目了.";
 	next;
-	mes "[Skyler]";
-	mes "I'm glad to hear you've come this way to help out that young fellow.";
+	mes "[斯蓋樂]";
+	mes "我很高興聽到你是這樣過來的, 年輕的小夥子.";
 	close;
 }
 
-geffen_in,27,134,5	script	Waitress#elen	91,{
-	mes "[Elenore]";
-	mes "This place...";
-	mes "Certainly has";
-	mes "atmosphere.";
+geffen_in,27,134,5	script	小姐#elen	4_F_02,{
+	mes "[艾侖奧瑞]";
+	mes "這個地方....";
+	mes "的確有";
+	mes "氣氛.";
 	next;
-	mes "[Elenore]";
-	mes "We've got some kind of Fortune Teller that's always hanging around in the corner, and a loud, belligerent drunk who's always picking on Mages.";
+	mes "[艾侖奧瑞]";
+	mes "我不想和你多說關於魔法師的事.";
 	next;
-	mes "[Elenore]";
-	mes "So...";
-	mes "What can";
-	mes "I do for you?";
+	mes "[艾侖奧瑞]";
+	mes "恩...";
+	mes "我能夠";
+	mes "為您做些什?嗎?";
 	next;
-	if (select("May I have a drink?:Is there any interesting gossip?") == 1) {
-		mes "[Elenore]";
-		mes "Well...";
-		mes "If you're looking for alcohol, King Tristram III outlawed it a while ago. Now I hear they only serve it in certain places.";
+	if (select("我能喝點什?嗎?:你對我的東西感興趣嗎?") == 1) {
+		mes "[艾侖奧瑞]";
+		mes "好...";
+		mes "如果你是在找酒的話, 告訴你酒已經被特里斯坦王取締了.";
 		next;
-		mes "[Elenore]";
-		mes "Still, people manage to get drunk off the imitation drinks that we serve here. I guess it's all psychological.";
+		mes "[艾侖奧瑞]";
+		mes "盡管如此, 人們設法喝一些酒的仿制品, 我們在這里提供這種服務.";
 		next;
-		mes "[Elenore]";
-		mes "I reeeeally want to be able to visit that place where they serve real drinks. I hear it's just like paradise!";
+		mes "[艾侖奧瑞]";
+		mes "我真的很想知道哪能找到提供真酒的地方.我聽說那里簡直像個天堂!";
 		close;
 	}
 	switch(rand(1,4)) {
 	case 1:
-		mes "[Elenore]";
-		mes "Gossip...?";
-		mes "Well, I've heard that they're opening a new Airship Service";
-		mes "in Juno!";
+		mes "[艾侖奧瑞]";
+		mes "聊天...?";
+		mes "我聽說他們開啟了個新的航線.";
+		mes "在那做城市!";
 		next;
-		mes "[Elenore]";
-		mes "Or at least, they're planning to. The airship isn't really ready to take off just yet. In the meantime, there's some weird customer representative over there who's offering a teleport service.";
+		mes "[艾侖奧瑞]";
+		mes "他們打算將這艘飛船弄飛起來, 與此同時, 還有許多周邊廠商在為他們提供幫助.";
 		next;
-		mes "[Elenore]";
-		mes "It seems like Kafra Corporation may finally have a competitor! Then again, I don't think many girls are as attractive as the Kafra Employees...";
+		mes "[艾侖奧瑞]";
+		mes "卡普拉公司終於有競爭對手啦!哈哈哈";
 		break;
 	case 2:
-		mes "[Elenore]";
-		mes "Have you heard?";
-		mes "There are some new fashions floating around the Rune-Midgarts Kingdom!";
+		mes "[艾侖奧瑞]";
+		mes "你聽說過嗎?";
+		mes "這個王國里飄蕩著時尚的氣息.";
 		next;
-		mes "[Elenore]";
-		mes "People have been coming in, wearing some cute new hats. There was this cute Teddy Bear Hat I've never seen before, and a girl came in wearing these black Kitty Ears...";
+		mes "[艾侖奧瑞]";
+		mes "這個可愛的泰迪熊帽子我怎?從來沒見捏?";
 		next;
-		mes "[Elenore]";
-		mes "Of course, not every popular style suits my taste. I mean, I saw someone walking around with a Mushroom on their head. And I hear someone has been making hats made out of Fish?";
+		mes "[艾侖奧瑞]";
+		mes "當然, 並非每一個流行的風格適合我的口味.我的意思是, 我看到有走動了蘑菇頭, 並且我聽到有人一直在做釣魚帽?";
 		next;
-		mes "[Elenore]";
-		mes "I guess those";
-		mes "kinds of hats are too";
-		mes "artistic for my taste.";
+		mes "[艾侖奧瑞]";
+		mes "我猜";
+		mes "那些帽子";
+		mes "的款式合我的胃口.";
 		break;
 	case 3:
-		mes "[Elenore]";
-		mes "Gossip, eh?";
+		mes "[艾侖奧瑞]";
+		mes "聊天, 恩?";
 		next;
-		mes "[Elenore]";
-		mes "Well...";
-		mes "I hear there's this person somewhere in Rune-Midgarts...";
+		mes "[艾侖奧瑞]";
+		mes "好...";
+		mes "我聽說這人在某處....";
 		next;
-		mes "[Elenore]";
+		mes "[艾侖奧瑞]";
 		if (Sex == SEX_MALE)
-			mes "Tell me, have you ever heard of "+strcharinfo(0)+"? He's supposed to be the suavest hero around!";
+			mes "告訴我, 你是否聽說過 "+strcharinfo(0)+"? 他應該就是那位英雄!";
 		else
-			mes "Have you ever heard of "+strcharinfo(0)+"? People say she's one of the prettiest girls in all of Rune-Midgarts!";
+			mes "告訴我, 你是否聽說過 "+strcharinfo(0)+"? 有人說她是這里最漂亮的MM!";
 		break;
 	case 4:
 		switch(rand(1,2)) {
 		case 1:
-			mes "[Elenore]";
-			mes "Gossip, eh?";
-			mes "W-wait...";
+			mes "[艾侖奧瑞]";
+			mes "聊天, 恩?";
+			mes "等等...";
 			next;
-			mes "[Elenore]";
-			mes "Ugh...";
-			mes "Ooooh...";
-			mes "My he-head...";
-			mes "It huuurts...";
+			mes "[艾侖奧瑞]";
+			mes "呃...";
+			mes "哦...";
+			mes "我的頭...";
+			mes "破了...";
 			next;
-			mes "[William's Spirit]";
-			mes "^990000You get the hell away from my daughter, low-life, before I sell your organs for zeny!";
-			mes "You hear me?!^000000";
+			mes "[威廉的靈魂]";
+			mes "^990000離我的女兒遠點, 短命的!";
+			mes "聽到我說話了嗎?!^000000";
 			next;
-			mes "[Elenore]";
-			mes "*Cough*";
-			mes "Oh...!";
-			mes "Sorry about that!";
-			mes "I must be coming";
-			mes "down with the flu!";
-			mes "...Or something.";
+			mes "[艾侖奧瑞]";
+			mes "*咳嗽*";
+			mes "哦...!";
+			mes "真對不起!";
+			mes "我一定是";
+			mes "感冒了!";
+			mes "或者其他!";
 			next;
 			mes "^3355FFWeird...";
-			mes "Her voice was";
-			mes "really deep for";
-			mes "a minute there...";
+			mes "她的聲音";
+			mes "來自深處";
+			mes "...";
 			break;
 		case 2:
-			mes "[William's Spirit]";
-			mes "^990000Hey you sex crazed bastard!! Stop looking at my daughter like that before I rip out your eyes, and eat them with pasta!^000000";
+			mes "[威廉的靈魂]";
+			mes "^990000你這個雜種?≡諼?誄瞿閶劬χ��? 停止在看我的女兒!^000000";
 			next;
 			mes "["+strcharinfo(0)+"]";
 			if (Sex == SEX_MALE) {
-				mes "Huh...?";
-				mes "C-come again?";
+				mes "恩...?";
+				mes "再來一次?";
 				next;
-				mes "[Elenore]";
-				mes "Huh...?";
-				mes "Oh, Dad must have possessed me again. It happens to me and my sister all the time.";
+				mes "[艾侖奧瑞]";
+				mes "恩...?";
+				mes "哦, 爸爸又要OOXX我了, 這種事時常?生在我和我妹妹身上!";
 				next;
 				mes "["+strcharinfo(0)+"]";
-				mes "No kidding?";
-				mes "Huh. Total bummer.";
+				mes "沒開玩笑吧?";
+				mes "誒.";
 				next;
-				mes "[Elenore]";
+				mes "[艾侖奧瑞]";
 				mes "Yeah...";
-				mes "Tell me about it.";
+				mes "告訴我些關於它的事情.";
 				break;
 			}
 			else {
-				mes "W-waaaaait~";
-				mes "But, But I'm a girl!";
+				mes "等等~";
+				mes "但, 但我是個女孩子.";
 				next;
-				mes "[William's Spirit]";
-				mes "^990000What part of ^FF0000I will whup you where you stand^000000 ^990000do you not understand?! Now, quit it you pervert!^000000";
+				mes "[威廉的靈魂]";
+				mes "^990000你難道不明白 ^FF0000I 你站在這里^000000 ^990000的原因嗎?!^000000";
 				next;
-				mes "^3355FFWaaah~!";
-				mes "How did she";
-				mes "get all scary?!^000000";
+				mes "^3355FF哇~!";
+				mes "她怎?了?";
+				mes "嚇唬所有人?!^000000";
 				break;
 			}
 		}
@@ -687,718 +687,716 @@ geffen_in,27,134,5	script	Waitress#elen	91,{
 	close;
 }
 
-geffen_in,70,67,3	script	Waitress#elise	90,{
-	mes "[Elisa]";
-	mes "Hello there~";
-	mes "Can I help you";
-	mes "with anything?";
+geffen_in,70,67,3	script	小姐#elise	4_F_01,{
+	mes "[伊麗紗]";
+	mes "你好~";
+	mes "我能幫你什?嗎?";
+	mes "有什?事嗎?";
 	next;
-	if (select("May I ask for a drink?:Is there any interesting gossip lately?") == 1) {
-		mes "[Elisa]";
-		mes "A...";
-		mes "Drink?";
+	if (select("能給我來杯喝的嗎?:你對什?感興趣嗎?") == 1) {
+		mes "[伊麗紗]";
+		mes "啊...";
+		mes "喝點什??";
 		next;
-		mes "[Elisa]";
-		mes "You know that we don't serve alcohol here anymore. We just have all these fake, flavorless drinks that have no effect. Yeah, they're pretty boring...";
+		mes "[伊麗紗]";
+		mes "這里的工作真枯燥!";
 		next;
-		mes "[Elisa]";
-		mes "We pretty much only serve water around here. That, and really bad alcoholic imitation drinks.";
+		mes "[伊麗紗]";
+		mes "這里跟本就沒什?水!";
 		next;
-		mes "[Elisa]";
-		mes "It's horrible that King Tristram III outlawed alcohol in the kingdom! It's probably the only bad decision he's made throughout his entire reign!";
+		mes "[伊麗紗]";
+		mes "國王是可怕的, 他統治著這里.";
 		close;
 	}
 	switch(rand(1,4)) {
 	case 1:
-		mes "[Elisa]";
-		mes "You know";
-		mes "what's so weird?";
+		mes "[伊麗紗]";
+		mes "你知道";
+		mes "有什?奇怪的?";
 		next;
-		mes "[Elisa]";
-		mes "I went down to the Prontera Sanctuary, and I could have sworn";
-		mes "that a Priest got married to a Priestess!";
+		mes "[伊麗紗]";
+		mes "我下樓到普隆德拉聖殿, 我可以宣誓就職.";
+		mes "一個牧師結婚的女祭司.";
 		next;
-		mes "[Elisa]";
-		mes "I really had no idea whether or not Priests could marry, but since King Tristram III was there himself,";
-		mes "I suppose that it's okay!";
+		mes "[伊麗紗]";
+		mes "我真的不知道是否牧師可以結婚, 但是國王認為可以, ";
+		mes "我猜想, 它沒關系!";
 		break;
 	case 2:
-		mes "[Elisa]";
-		mes "I don't like to stereotype people, but haven't you noticed that Swordsmen and Knights";
-		mes "tend to be, you know...";
+		mes "[伊麗紗]";
+		mes "我不喜歡刻板的人, 但你有沒有注意到劍士和騎士";
+		mes "往往是典型...";
 		next;
-		mes "[Elisa]";
-		mes "...INT challenged?";
-		mes "All they seem to know";
-		mes "is smashing things!";
+		mes "[伊麗紗]";
+		mes "...INT 挑戰?";
+		mes "所有他們見到的";
+		mes "都是些被毀掉的東西!";
 		break;
 	case 3:
-		mes "[Elisa]";
-		mes "Rumors...?";
-		mes "Hmmmm, well...";
+		mes "[伊麗紗]";
+		mes "謠言?";
+		mes "Hmmmm, 好...";
 		next;
-		mes "[Elisa]";
-		mes "You know the name";
-		mes "of our kingdom, right?";
-		mes "The Rune-Midgarts Kingdom?";
+		mes "[伊麗紗]";
+		mes "你知道我們王國";
+		mes "的名字是嗎?";
+		mes "什?什?王國?";
 		next;
-		mes "[Elisa]";
-		mes "I hear that it was originally called the Rune-Midgarts Kingdom, after our continent. However, for some reason, the name was changed to 'Rune-Midgarts.'";
+		mes "[伊麗紗]";
+		mes "這個國家的名字好像更改過呢!'";
 		next;
-		mes "[Elisa]";
-		mes "It was obviously a wise decision, since too many people kept confusing the our continent with our kingdom. Weird, huh?";
+		mes "[伊麗紗]";
+		mes "顯然這是一個明智的決定, 因為太多的人不斷混淆我們大陸與我們的王國.奇怪,";
 		break;
 	case 4:
 		switch(rand(1,2)) {
 		case 1:
-			mes "[Elisa]";
-			mes "Rumors...?";
-			mes "Hmmmm, well...";
+			mes "[伊麗紗]";
+			mes "謠言...?";
+			mes "Hmmmm, 好...";
 			next;
-			mes "[Elisa]";
-			mes "That's funny...";
-			mes "I, I can't think of anything. E-everything feels so fuzzy...";
+			mes "[伊麗紗]";
+			mes "真有趣...";
+			mes "我能不能想太多, 每件事都看上去很模糊...";
 			next;
 			mes "...";
 			next;
 			mes "...";
 			mes "......";
 			next;
-			mes "[William's Spirit]";
-			mes "^990000Stay away from my daughter, or I'll beat your brains out, punk! Elisa's gonna marry a doctor! Or a lawyer!^000000";
+			mes "[威廉的靈魂]";
+			mes "^990000離我的女兒遠點, 在我吃了你之前!^000000";
 			next;
 			mes "["+strcharinfo(0)+"]";
 			if (Sex == SEX_MALE) {
-				mes "Y-y-y-yes, sir!";
+				mes "遵命!";
 				next;
 				mes "^3355FFThat was scary...!";
-				mes "It looks like a father's love endures forever, even in the afterlife.^000000";
+				mes "它看起來像一個父親的愛永遠持續下去, 甚至在來世.^000000";
 			}
 			else {
-				mes "But...";
-				mes "I'm a girl!";
+				mes "但...";
+				mes "我是個女孩!";
 				next;
-				mes "[William's Spirit]";
-				mes "^990000WHAT...?!";
-				mes "That's even worse!!^000000";
+				mes "[威廉的靈魂]";
+				mes "^990000什?...?!";
+				mes "這更糟糕!^000000";
 				next;
-				mes "^3355FFThat was scary...!";
-				mes "It looks like a father's love endures forever, even in the afterlife.^000000";
+				mes "^3355FF真可怕...!";
+				mes "它看起來像一個父親的愛永遠持續下去, 即使在來世.^000000";
 			}
 			break;
 		case 2:
-			mes "[William's Spirit]";
-			mes "^990000How dare you try to pick up on my precious daughter! Do you wish to taste an angry father's fury?!^000000";
+			mes "[威廉的靈魂]";
+			mes "^990000你怎敢嘗試拿起我的寶貝女兒!你想品嘗憤怒的父親的憤怒!^000000";
 			next;
-			mes "[Elisa]";
-			mes "W-whoa...!";
-			mes "I'm so sorry!";
+			mes "[伊麗紗]";
+			mes "哇...!";
+			mes "真對不起!";
 			next;
-			mes "[Elisa]";
-			mes "It's just...";
-			mes "The spirit of my father,";
-			mes "God rest his soul, is";
-			mes "a little overprotective!";
+			mes "[伊麗紗]";
+			mes "只是";
+			mes "我父親的靈魂,";
+			mes "上帝寬恕他的靈魂, ";
+			mes "真是很過分.";
 			next;
-			mes "^3355FFYou step away.";
-			mes "Very. Carefully.^000000";
+			mes "^3355FF你只有一步之遙.";
+			mes "萬分小心.^000000";
 			break;
 		}
 	}
 	close;
 }
 
-geffen_in,79,76,2	script	Merchant Daven	120,{
-	mes "[Merchant Daven]";
-	mes "I remember Geffen";
-	mes "back when it was boring. ";
+geffen_in,79,76,2	script	商人大衛	2_M_PHARMACIST,{
+	mes "[商人大衛]";
+	mes "我記得在回到";
+	mes "吉芬後有段時間真的很無聊.";
 	next;
-	mes "[Merchant Daven]";
-	mes "But now there are Mages and Wizards, and a flourishing";
-	mes "economy in this town!";
+	mes "[商人大衛]";
+	mes "但是, 現在有魔法師和巫師, 並蓬勃?展";
+	mes "經濟是這里特色!";
 	next;
-	switch(select("Mages...?:Economy?:Who are you?")) {
+	switch(select("法師?:經濟?:你是誰?")) {
 	case 1:
 		if (BaseJob == Job_Mage) {
-			mes "[Merchant Daven]";
-			mes "Mages are wielders of magic. But you would know more about that topic now, wouldn't you?";
+			mes "[商人大衛]";
+			mes "你了解那個儀式嗎?";
 		}
 		else {
-			mes "[Merchant Daven]";
-			mes "Mages and Wizards are always carrying books and studying magic. That's just the way they are.";
+			mes "[商人大衛]";
+			mes "魔法師和巫師總是攜帶書籍和學習魔術.這就是他們的方式.";
 			next;
-			mes "[Merchant Daven]";
-			mes "There's a Magic School in the NorthWest part of the city for Novices interested in becoming Mages. There, they can learn the basics of magic.";
+			mes "[商人大衛]";
+			mes "有一個魔術學校在西北部分城市的新手有興趣成為魔法師.在那里, 他們可以學到基本的魔術.";
 			next;
-			mes "[Merchant Daven]";
-			mes "After becoming well experienced in the use of magic, Mages can become qualified to become Wizards.";
+			mes "[商人大衛]";
+			mes "魔法師將可以進入精英軍團哦!";
 			next;
-			mes "[Merchant Daven]";
-			mes "Wizards have access to more powerful and destructive magic spells than Mages. Mages can apply to become Wizards at the top of Geffen Tower.";
+			mes "[商人大衛]";
+			mes "進入那個軍團, 才有機會學會更加強大的魔法!";
 		}
 		break;
 	case 2:
 		if (Class == Job_Blacksmith) {
-			mes "[Merchant Daven]";
-			mes "The economy...?";
-			mes "Why, that's all thanks to Blacksmiths! But you should know that already, shouldn't you?";
+			mes "[商人大衛]";
+			mes "經濟?";
+			mes "為什?, 這一切得益於鐵匠!但是, 你應該知道, 已經不應該嗎?";
 		}
 		else {
-			mes "[Merchant Daven]";
-			mes "Well, I guess you can thank the Blacksmiths for the economy here in Geffen. Sure, they always dirty, sweaty, smelly and talk kind of rudely...";
+			mes "[商人大衛]";
+			mes "我們可以感謝鐵匠, 但是他們總是很臟!";
 			next;
-			mes "[Merchant Daven]";
-			mes "But they're hard working people. Also, the ores they refine and the weapons they create are high in demand.";
+			mes "[商人大衛]";
+			mes "但非常勤奮!";
 			next;
-			mes "[Merchant Daven]";
-			mes "Adventurers pay Blacksmiths lots of their hard earned zeny for the high quality weapons that only they can create.";
+			mes "[商人大衛]";
+			mes "冒險者將一直在鐵匠身上花費許多錢, 當然他們是為了他們能擁有更精良的裝備.";
 		}
 		break;
 	case 3:
-		mes "[Merchant Daven]";
-		mes "Me? I'm the world's most prettiest street merchant. Heh heh~";
+		mes "[商人大衛]";
+		mes "我?嗯, 我是世界上最牛B, 最嫻熟的街頭工匠!";
 		next;
-		select("...^EE0000Magnum Break^000000!");
+		select("...^EE0000突破^000000!");
 		if (Class == Job_Swordman) {
-			mes "[Merchant Daven]";
-			mes "Whoa, whoa!";
-			mes "It was just a joke!";
-			mes "Forgive me!";
+			mes "[商人大衛]";
+			mes "哇, 哇";
+			mes "這只是個玩笑!";
+			mes "別在意!";
 		}
 		else {
-			mes "[Merchant Daven]";
-			mes "Magnum Break?";
-			mes "But you can't even do that, can you?";
+			mes "[商人大衛]";
+			mes "突破?";
+			mes "但你不能做這種事情!不能!";
 		}
 		break;
 	}
 	close;
 }
-
-geffen_in,114,73,5	script	Hadenheim	709,{
-	mes "[Hans Hadenheim]";
-	mes "Man, the Midgard continent sure is big! How's it going, youngster?";
+	
+geffen_in,114,73,5	script	漢斯	4_M_SEAMAN,{
+	mes "[漢斯]";
+	mes "盧恩─米德加爾特王國是無比廣闊的!最近怎樣, 年輕人?";
 	next;
-	mes "[Hans Hadenheim]";
-	mes "This Geffen sure is strange. But it was worth it to travel here all the way from the Schwarzwald Republic.";
+	mes "[漢斯]";
+	mes "這格芬肯定是奇怪的.但是, 值得在這里的旅行的方式從斯楚瓦爾茲貝特共和國.";
 	next;
 	if (select("Schwarzwald Republic?:So, why are you traveling?") == 1) {
-		mes "[Hans Hadenheim]";
-		mes "You...";
-		mes "Don't know the";
-		mes "Schwarzwald Republic?";
+		mes "[漢斯]";
+		mes "你...";
+		mes "你知道";
+		mes "斯楚瓦爾茲貝特共和國??";
 		next;
-		mes "[Hans Hadenheim]";
-		mes "You know, ally of the Rune-Midgarts Kingdom. Um... Our capital city is Juno?";
+		mes "[漢斯]";
+		mes "你知道, 我們的盟友盧恩─米德加爾特王國.嗯...我們的首都朱諾?";
 		next;
-		mes "[Hans Hadenheim]";
-		mes "You should really";
-		mes "read up on your";
-		mes "world events!";
+		mes "[漢斯]";
+		mes "你應該真正的";
+		mes "該了解";
+		mes "世界大事了!";
 		close;
 	}
-	mes "[Hans Hadenheim]";
-	mes "Oh, you know, for business. It seems there's a lot of good money in foreign commerce.";
+	mes "[漢斯]";
+	mes "哦, 這是筆好生意!";
 	next;
-	mes "[Hans Hadenheim]";
-	mes "I mean, all these new cities are being discovered by explorers, so import and export trade is really booming!";
+	mes "[漢斯]";
+	mes "進出口生意的確不怎?好做呢!";
 	next;
-	mes "[Hans Handenheim]";
+	mes "[漢斯]";
 	if (BaseJob == Job_Merchant)
-		mes "You're in the trading business yourself, right? So of course you'd understand that we're in a Golden Age of trade!";
+		mes "我們在一個黃金時代, 你不也正在這時代中做買賣嗎?";
 	else if (Class == Job_Novice) {
-		mes "I guess...";
-		mes "Those kinds of concepts might be too high brow for a rookie like you.";
+		mes "我想...";
+		mes "這個價格未免太高了吧!";
 	}
 	else
-		mes "Anyway...";
+		mes "隨便...";
 	next;
-	mes "[Hans Hadenheim]";
-	mes "Have you been some of these new lands? They're really interesting and you can learn a lot of new things from these foreign cultures.";
+	mes "[漢斯]";
+	mes "你去過其中的一些新的土地?他們是真的很有趣, 你可以學到很多新東西從這些外國文化.";
 	next;
-	mes "[Hans Hadenheim]";
-	mes "Still, if you want to go sightseeing, I personally recommend that you visit my hometown of Juno. It's quite beautiful, you know.";
+	mes "[漢斯]";
+	mes "不過, 如果你要去旅遊, 我個人建議您訪問我的故鄉的朱諾.這很美麗, 你是知道的.";
 	close;
 }
 
-geffen_in,39,127,2	script	Psychic Advisor	704,{
-	mes "[Psychic Advisor]";
-	mes "Ah...";
-	mes "Don't tell me! You've come to have your fortune told, yes? I know,";
-	mes "I know... I can see the future! So what kind of fortune do you want?";
+geffen_in,39,127,2	script	心理顧問	4_M_BIBI,{
+	mes "[心理顧問]";
+	mes "奧...";
+	mes "別告訴我, 你是為了那筆錢而來的.";
+	mes "我知道, 我能預見未來, 你想算什?命?";
 	next;
-	switch(select("Life!:Love!:Money!:Grades!:Future!:Fashion!")) {
+	switch(select("命運!:愛情!:財運!:仕途!:未來!:流行!")) {
 	case 1:
-		mes "[Psychic Advisor]";
+		mes "[心理顧問]";
 		switch(rand(1,5)) {
 		case 1:
-			mes "Life...?";
-			mes "Wow, that's a really broad category. But let me contact some spirits of the spirit world and I'll see what I can do.";
+			mes "生命...?";
+			mes "哦, 讓我和你的靈魂嘗試著溝通下.";
 			next;
-			mes "[Psychic Advisor]";
-			mes "Hmmm...";
-			mes "Alright, I got something. Ummmm, you will live to be very, very old. How old you ask?";
+			mes "[心理顧問]";
+			mes "恩...";
+			mes "恩, 你將活很久, 很久!";
 			next;
-			mes "[Psychic Advisor]";
-			mes "^333333*cough!*^000000ty-nine years old. Isn't that good news? That's a ripe old age, and you have plenty of blissful years left to enjoy.";
+			mes "[心理顧問]";
+			mes "^333333*咳嗽!*^0000009歲!";
 			next;
-			mes "[Psychic Advisor]";
-			mes "Also, you'll always be successful. You'll successfully win in life and you'll successfully lose in life!";
+			mes "[心理顧問]";
+			mes "在你的一生中, 你也會很順利, 很成功的!";
 			next;
-			mes "[Psychic Advisor]";
-			mes "You might not understand that little nugget of wisdom now, but as you learn more about this crazy, crazy world, it will make more sense.";
+			mes "[心理顧問]";
+			mes "你可能不太明白我在說些什?吧?";
 			next;
 			break;
 		case 2:
-			mes "Hmm...";
-			mes "What can I tell you about life? Let me contact the spirit world real quick~";
+			mes "恩...";
+			mes "我能告訴你什??趕快讓我先和你的靈魂溝通下!";
 			next;
-			mes "[Psychic Advisor]";
-			mes "Alright, I got it!";
-			mes "Your dreams";
-			mes "will come true!";
+			mes "[心理顧問]";
+			mes "好!我搞定啦!";
+			mes "你的夢想";
+			mes "將成為現實!";
 			next;
-			mes "[Psychic Advisor]";
-			mes "Of course, I'm not sure exactly which dreams will come true, but hopefully the good dreams that you've had will become reality, rather than any of your weird nightmares.";
+			mes "[心理顧問]";
+			mes "當然, 我不知道到底是哪個夢想將成為現實, 但希望良好的夢想, 你已經將成為現實, 而不是您的任何奇怪的惡夢...";
 			next;
-			mes "[Psychic Advisor]";
-			mes "Which dreams exactly? Well, the spirits are awfully reticent today. They're not exactly in the mood to talk. Spirits have lives too, you know. Wait, did that make any sense?";
+			mes "[心理顧問]";
+			mes "當然, 我不知道到底是哪個夢想將成為現實, 但希望, 你的夢想已經成為現實, 而不是您的任何怪異惡夢?";
 			next;
 			break;
 		case 3:
-			mes "I sense that you may be about to make a rash decision that you might regret. I must advise you to slow down and think first.";
+			mes "我感覺到, 您可能即將作出的決定, 您可能會感到遺憾.我必須告訴你放慢, 並確認一次.";
 			next;
-			mes "[Psychic Advisor]";
-			mes "Although the pressure may be high, remember that any decision made in excitement is usually a bad decision. Take a deep breath and relax.";
+			mes "[心理顧問]";
+			mes "雖然壓力可能很高, 請記住, 任何決定在興奮的時候做的決定通常是錯誤的.深呼吸和放松.";
 			next;
-			mes "[Psychic Advisor]";
-			mes "Even if you're running out of time, it's better to slowly plan things out so that you don't waste any of your efforts, or make costly mistakes.";
+			mes "[心理顧問]";
+			mes "即使您正在運行的時間, 最好的東西慢慢計劃, 這樣, 你不要浪費您的任何努力, 或者代價高昂的錯誤.";
 			next;
-			mes "[Psychic Advisor]";
-			mes "Remember that calm,";
-			mes "collected patience";
-			mes "is the key to overcoming crisis.";
+			mes "[心理顧問]";
+			mes "請記住";
+			mes "冷靜耐心是";
+			mes "克服危機的關鍵.";
 			next;
 			break;
 		case 4:
-			mes "Hmmm... I sense that you are experiencing a loss of direction in life. Should you prioritize security or happiness?";
+			mes "我感覺到, 你正在經歷著喪失人生方向.如果你優先考慮的安全和幸福?";
 			next;
-			mes "[Psychic Advisor]";
-			mes "I suggest that you think fully and carefully before deciding what path is best for you. And remember, you can only learn from your mistakes.";
+			mes "[心理顧問]";
+			mes "我建議你想得充分和仔細, 然後再決定什?道路是最適合您.請記住, 你只能從您了解的得到錯誤.";
 			next;
-			mes "[Psychic Advisor]";
-			mes "If you plan carefully and perform positive, constructive actions with a good attitude, you can";
-			mes "have it all!";
+			mes "[心理顧問]";
+			mes "如果你仔細計劃和執行積極的, 建設性的行動, 以良好的態度, ";
+			mes "你可以擁有這一切!";
 			next;
 			break;
 		case 5:
 			mes "Hmm...";
-			mes "I sense that you've had a quarrel with someone close to you. Someone for whom you care for dearly.";
+			mes "我感覺到, 你已經與接近你的某人爭吵.有人為您付出代價.";
 			next;
-			mes "[Psychic Advisor]";
-			mes "You must take the initiative! Try and resolve this matter without getting too caught up in your emotions.";
+			mes "[心理顧問]";
+			mes "我感覺到, 你已經與接近你的某人爭吵.有人為您付出代價.";
 			next;
-			mes "[Psychic Advisor]";
-			mes "Try to make amends, swallow your pride and apologize sincerely if you have to. Isn't friendship worth it? I think so.";
+			mes "[心理顧問]";
+			mes "嘗試彌補, 如果您由衷道歉你會感到自豪的.難道為了友誼不值得嗎?我想是這樣.";
 			next;
 		}
-		mes "[Psychic Advisor]";
-		mes "Well, I hope I settled any doubts you've had about the future. That is, after all, my job as a professional psychic consultant. Come back anytime~";
+		mes "[心理顧問]";
+		mes "好吧, 我希望我解決任何你已經對未來的懷疑.這畢竟是我的工作是一個專業心理顧問.隨時回來~";
 		close;
 	case 2:
-		mes "[Psychic Advisor]";
+		mes "[心理顧問]";
 		switch(rand(1,4)) {
 		case 1:
-			mes "You want to know your Love fortune? Oh ho~ Then there must be somebody that you like! Come on, you can tell me!";
+			mes "你想知道您愛的財富?然後就有人認為你喜歡!來吧, 你能告訴我!";
 			next;
-			mes "[Psychic Advisor]";
-			mes "Oh right...";
-			mes "Um, I sense a strong love energy emanating from your soul. It's quite intimidating and pushes away the weak and the spineless.";
+			mes "[心理顧問]";
+			mes "哦, 對了";
+			mes "嗯, 我感覺有一個強有力的能源來自你的靈魂.這恐嚇推動了弱者和骨氣.";
 			next;
-			mes "[Psychic Advisor]";
-			mes "So basically, I foresee that you'll only be attracting really strong people soon. You know, like professional athletes, bodybuilders, construction workers, that sort of thing.";
+			mes "[心理顧問]";
+			mes "所以基本上, 我預見, 您只能吸引真正強大的人.你知道, 像專業運動員, 健美選手, 建築工人, 這樣的人.";
 			next;
-			mes "[Psychic Advisor]";
-			mes "So if this is what you want, congratulations! Fortune smiles upon you with joy this day.";
+			mes "[心理顧問]";
+			mes "所以, 如果這是你想要, 恭喜!財富會對你的微笑.";
 			next;
-			mes "[Psychic Advisor]";
-			mes "But if this is the opposite of what you want, well, I'm sorry. Fortune smiles upon you with sarcasm this day. But it's not too late to change destiny!";
+			mes "[心理顧問]";
+			mes "但是, 如果這是相反的你想要, 那?, 對不起.財富會對你嘲諷.但改變命運為時不晚!";
 			next;
 			break;
 		case 2:
 			mes "Looooove, eh? ";
-			mes "Let me contact";
-			mes "the spirits for a second.";
+			mes "讓我接觸下";
+			mes "精神是第二位的.";
 			next;
-			mes "[Psychic Advisor]";
-			mes "Ah! An old flame will return! I don't know if they'll fall in love with you again, ask you for money, or if that person's back for revenge...";
+			mes "[心理顧問]";
+			mes "???鸞�离�?我不知道他們會再一次愛上你, 或許有人會回來報覆...";
 			next;
-			mes "[Psychic Advisor]";
-			mes "But an old flame will definitely resurface in your life. Somehow. So if that's good news, congratulations! But, if that's bad news, then be careful!";
+			mes "[心理顧問]";
+			mes "但是, 聖火一定會重新出現在您的生活.不知何故.所以, 如果這是個好消息, 恭喜!但是, 如果這是個壞消息, 請小心!";
 			next;
 			break;
 		case 3:
 			mes "Um...";
 			if (Sex == SEX_MALE)
-				mes "The girl that you";
+				mes "你這個女孩";
 			else
-				mes "The boy that you";
-			mes "are currently seeing";
-			mes "is perfect for you!";
+				mes "這名男孩";
+			mes "目前看來";
+			mes "是適合你的!";
 			next;
-			switch(select("How did you know?:You're so wrong!:I'm single!")) {
+			switch(select("你知道什??:大錯特錯:我還單身!")) {
 			case 1:
-				mes "[Psychic Advisor]";
-				mes "Well...";
-				mes "We psychics are pretty accurate at this kind of thing. And it's so good to see that you're really happy with your partner!";
+				mes "[心理顧問]";
+				mes "嗯...";
+				mes "我們靈異師是相當準確的在這種事情.它的那?好地看到, 你真的很高興與您的合作夥伴!";
 				close;
 			case 2:
-				mes "[Psychic Advisor]";
-				mes "You didn't let me finish my sentence. What I meant to say was...";
+				mes "[心理顧問]";
+				mes "你沒有讓我說完這句話.我的意思是說...";
 				next;
-				mes "[Psychic Advisor]";
+				mes "[心理顧問]"				;
 				if (Sex == SEX_MALE)
-					mes "The girl that you";
+					mes "像你這樣的女孩";
 				else
-					mes "The boy that you";
-				mes "are currently seeing is perfect for you if you want to live the rest of your life in utter misery!";
+					mes "像你這樣的男孩";
+				mes "目前看到的是適合你如果你想活, 其余的生活在極度的痛苦!";
 				next;
-				mes "[Psychic Advisor]";
-				mes "But even if you break up, do it as soon as possible and try to be good friends after the matter.";
+				mes "[心理顧問]";
+				mes "但即使你打破, 做到這一點, 盡快和盡量好的朋友後, 這一問題.";
 				next;
-				mes "[Psychic Advisor]";
-				mes "It'll make better people out of both of you. But that's just what I think.";
+				mes "[心理顧問]";
+				mes "這將做出更好的人, 你們兩位.但是, 這只是我怎?想的.";
 				close;
 			case 3:
-				mes "[Psychic Advisor]";
-				mes "Oh...";
-				mes "Um, I'm sorry.";
-				mes "Sometimes, I get the future and the present mixed up. You know, since I'm always looking into the future...?";
+				mes "[心理顧問]";
+				mes "噢...";
+				mes "嗯, 我很抱歉.";
+				mes "有時候, 我的未來和目前相混合.你知道, 因為我一直在尋找的未來... ?";
 				next;
-				mes "[Psychic Advisor]";
+				mes "[心理顧問]";
 				if (Sex == SEX_MALE) {
-					mes "What I meant to say was";
-					mes "^3355FFyou and the perfect woman will soon fall in love^000000. Yes, that's what I meant!";
+					mes "我的意思是說";
+					mes "^3355FF你和完美的女人將很快墜入愛河^ 000000 .是的, 我的意思!";
 				}
 				else {
-					mes "What I meant to say was";
-					mes "^3355FFyou will soon be swept off your feet by the perfect guy^000000. Yes, that's what I meant!";
+					mes "我的意思是說";
+					mes "^3355FF你將很快被一個完美的人席卷^ 000000 .是的, 我出來打醬油的!";
 				}
 				close;
 			}
 			break;
 		case 4:
-			mes "Looking for romance, eh? Life can always use a little more excitement.";
+			mes "尋找浪漫, 對吧?生活也可以多一點的興奮.";
 			next;
-			mes "[Psychic Advisor]";
-			mes "That's strange, I foresee a Love Triangle in your future. No, wait! A Love...";
-			mes "Decagon?";
+			mes "[心理顧問]";
+			mes "這是奇怪的, 我預見三角戀愛中你的未來.不, 等待!愛情...";
+			mes "十角戀?";
 			next;
-			mes "[Psychic Advisor]";
-			mes "What's the shape with eleven sides? Now, you can't expect me to know that off the top of my head. I'm a psychic, not a mathematician!";
+			mes "[心理顧問]";
+			mes "是什?形狀與11雙方?現在, 你不能指望我知道, 我的腦袋頂部是什?形狀, 我是一個精神學家, 而不是一個數學家!";
 			next;
 		}
-		mes "[Psychic Advisor]";
-		mes "Love is always fun! Even in this bleak world, love surrounds us in its inviting glow. Treasure that person who is special to you, and come back for another reading!";
+		mes "[心理顧問]";
+		mes "愛情始終是有趣!即使在這種暗淡的世界中, 愛的輝光包圍著我們.";
 		close;
 	case 3:
-		mes "[Psychic Advisor]";
+		mes "[心理顧問]";
 		switch(rand(1,3)) {
 		case 1:
-			mes "Money? Well, you must be more fortunate in money than I am. After all, I sit here all day and give this service for free!";
+			mes "錢嗎?嗯, 你必須給我些錢.畢竟, 我坐在這里一整天, 給這項服務是免費的!";
 			next;
-			mes "[Psychic Advisor]";
-			mes "Well...";
-			mes "Um, the spirits tell me that you might not win the lottery, no matter how many tickets you buy. I'm sorry, but it's true.";
+			mes "[心理顧問]";
+			mes "嗯...";
+			mes "嗯, 神告訴我, 你可能不會贏得彩票, 不管你買了多少.我很抱歉, 但它是真實的.";
 			next;
-			mes "[Psychic Advisor]";
-			mes "But I just saved you a lifetime's worth of lottery tickets! That could be quite a hefty sum of money!";
+			mes "[心理顧問]";
+			mes "買一生的彩票, 這可能是相當巨額款項!";
 			next;
 			break;
 		case 2:
-			mes "Ah yes. Let me contact the spirit world. They usually have sound financial advice, despite the fact that don't have any sort of economy over there.";
+			mes "啊.讓我接觸精神的世界.他們通常有健全的財務咨詢, 盡管事實上沒有任何類型的經濟在那邊.";
 			next;
-			mes "[Psychic Advisor]";
-			mes "First off, be accountable for your own money and use a budget that works for you. A good rule of thumb? For every ten zeny you earn, put one zeny aside and either save it or invest it for later.";
+			mes "[心理顧問]";
+			mes "首先, 必須負責你自己的錢和使用預算, 有一個很好的經驗法則, 你每賺十個仲尼, 把錢存起來或以後投資.";
 			next;
-			mes "[Psychic Advisor]";
-			mes "And whatever you do, don't work as a psychic advisor in Rune-Midgarts. The real cash, apparently, is in discovering new countries. Why didn't I do that?!";
+			mes "[心理顧問]";
+			mes "而且不管您怎?做, 心理顧問在盧恩─米德加爾特王國是不工作的.真正的現金, 顯然是在?現新的國家.為什?我不這樣做?!";
 			next;
 			break;
 		case 3:
-			mes "So you want to know about money, eh? Let me commune with the spirits of the supernatural realm...";
+			mes "所以, 你想了解錢, 嗯?讓我的精神境界超自然...";
 			next;
-			mes "[Psychic Advisor]";
-			mes "Ah yes. They are telling me that it's best to be moderate in all things. Certainly, you must make sure that your expenditures don't exceed your budget.";
+			mes "[心理顧問]";
+			mes "啊.他們告訴我, 最好是準備好所有東西.當然, 你必須確保您的遠征不超過您的預算.";
 			next;
-			mes "[Psychic Advisor]";
-			mes "However, you should also avoid gambling with your money. By that, I mean you should save and invest carefully. Don't be tempted into risky get-rich-quick schemes!";
+			mes "[心理顧問]";
+			mes "不過, 您也應避免賭博.我的意思是你應該儲蓄和謹慎投資.不要被有風險能快速致富的辦法誘惑!";
 			next;
-			mes "[Psychic Advisor]";
-			mes "On the other hand, get-rich-not-as-quick schemes are okay, so long as you know what you are doing. I'm right, aren't I?";
+			mes "[心理顧問]";
+			mes "另一方面, 致富不是能快速獲得就好了, 只要你知道自己在做什?.就夠了, 不是嗎?";
 			next;
 		}
-		mes "[Psychic Advisor]";
-		mes "Well, you need money to live, but having money alone isn't living. Don't forget that there are other important things. And try not to stress out, okay?";
+		mes "[心理顧問]";
+		mes "嗯, 你需要錢生活, 但沒有錢是不能單獨生活.不要忘了, 還有其他一些重要的事情.盡量不強調了, 好嗎?";
 		close;
 	case 4:
-		mes "[Psychic Advisor]";
+		mes "[心理顧問]";
 		switch(rand(1,4)) {
 		case 1:
-			mes "Your grades? You're still in school? I'm impressed! Your eyes tell me you are rather mature for your age. Alright, let me contact the spirits...";
+			mes "您的等級?你還在上學?我很深刻的印象!你的眼睛告訴我你是相當成熟的年齡.好吧, 讓我接觸你的精神...";
 			next;
-			mes "[Psychic Advisor]";
-			mes "Hm? All the spirits said was 'Did you study?' Well, I guess I answered your question with yet another question!";
+			mes "[心理顧問]";
+			mes "哼?所有的靈魂說,  '你學習? '好吧, 我想回答您的問題, 還有一個問題!";
 			next;
 			break;
 		case 2:
-			mes "You're asking me about your grades? That's weird. I mean, they only ask about your report card at school, right?";
+			mes "你問我關於您的等級?這是奇怪的.我的意思是, 他們只問你的報告卡在學校, 對不對?";
 			next;
-			mes "[Psychic Advisor]";
-			mes "An education is really important, but don't be discouraged if your grades aren't as good as you'd like.";
+			mes "[心理顧問]";
+			mes "教育是非常重要的, 但不要氣餒如果您的等級不夠您想要的.";
 			next;
-			mes "[Psychic Advisor]";
-			mes "Perhaps your style of learning isn't really supported by your school, or maybe you're not that interested in academics. Understandable.";
+			mes "[心理顧問]";
+			mes "也許你的學習縫合是沒有真正的學校支持你, 或者是你不感興趣的.可以理解的.";
 			next;
-			mes "[Psychic Advisor]";
-			mes "The spirits tell me that you should experiment with different learning styles, so that you can make sure that you get the grades that you want.";
+			mes "[心理顧問]";
+			mes "神告訴我, 你應該嘗試不同的學習方式, 這樣您就可以確保你的職責, 你想要的.";
 			next;
-			mes "[Psychic Advisor]";
-			mes "Yeah...";
-			mes "The spirits are";
-			mes "awfully lazy today.";
+			mes "[心理顧問]";
+			mes "是啊...";
+			mes "今天的精神";
+			mes "非常懶惰";
 			next;
 			break;
 		case 3:
 			mes "^FF0000F MINUS^000000!";
 			mes "Hahahahahahaha~!";
 			next;
-			mes "[Psychic Advisor]";
-			mes "Oh, I'm sorry, I just love doing that. Okay, let me ask the spirits for real this time. Hmmmm...";
+			mes "[心理顧問]";
+			mes "噢, 對不起, 我只是喜歡這樣做.好吧, 請讓我的靈魂真正的在這個時候升起...";
 			next;
-			mes "[Psychic Advisor]";
-			mes "Hmm. The spirits are being awfully rude today. They're saying, 'If you're so worried about your grades, why don't you ask your teacher?'";
+			mes "[心理顧問]";
+			mes "嗯.神今天非常的粗魯.他們說,  '如果你擔心這樣的成績, 你為什?不問你的老師?'";
 			next;
-			mes "[Psychic Advisor]";
-			mes "Now that I think about it, they do have a point. Why don't you ask your teacher, professor or whatever to see if you have any problems?";
+			mes "[心理顧問]";
+			mes "現在我想想, 他們確實有責任.你為什?不問你的老師, 教授或任何看到如果您有任何問題的?";
 			next;
-			mes "[Psychic Advisor]";
-			mes "I mean, they're being paid to help you. And well, my service is free. So... Yeah.";
+			mes "[心理顧問]";
+			mes "我的意思是, 他們正在向您提供幫助.以及, 我的服務是免費的.所以....";
 			next;
 			break;
 		case 4:
-			mes "Oh cool!";
-			mes "I sense that you will soon be receiving straight A's...";
-			mes "In Effort!";
+			mes "噢酷了!";
+			mes "我感覺到, 你很快就會得到直線A的...";
+			mes "努力吧!";
 			next;
-			mes "[Psychic Advisor]";
-			mes "Now, I couldn't tell you what your real grades are. You might be destined to get an A in every class or subject, but if I told you that...";
+			mes "[心理顧問]";
+			mes "現在, 我不能告訴你你的真實成績.您可能注定要得到一個A在每一個階級或主題, 但如果我告訴你,  ...";
 			next;
-			mes "[Psychic Advisor]";
-			mes "You'd probably get cocky, slack off on studying, fail your classes and cause a time paradox. I mean, I have to actually be in the future to actually see it, you know?";
+			mes "[心理顧問]";
+			mes "你可能會獲得自信, 放松學習, 我的意思是, 我必須實際上是在今後實際看到它, 你知道嗎?";
 			next;
-			mes "[Psychic Advisor]";
-			mes "Instead of worrying about time paradoxes, why don't you make your own destiny?";
+			mes "[心理顧問]";
+			mes "而是擔心時間的悖論, 你為什?不承認自己的命運?";
 			next;
 		}
-		mes "[Psychic Advisor]";
-		mes "Well, in any case, concentrating on your studies is tough, but it can be rewarding. I hope you do well in whatever you choose to do~";
+		mes "[心理顧問]";
+		mes "那?, 在任何情況下, 專注於你的研究很艱難, 但可以獲得獎勵.我希望你做好你選擇~";
 		close;
 	case 5:
-		mes "[Psychic Advisor]";
-		mes "The future? I thought it was implied that any fortune I tell you is about the future in the specific field that you choose.";
+		mes "未來?我覺得這是隱含的, 我告訴你, 謹慎是你對未來選擇的具體領域";
 		next;
-		mes "[Psychic Advisor]";
-		mes "I guess you want to know about the future in general. Let me commune with the spirits, and we'll see what they have to say, okay?";
+		mes "[心理顧問]";
+		mes "我猜你想知道的未來一般.讓我的精神爆?, 我們會看到他們怎?說, 好嗎?";
 		next;
-		mes "[Psychic Advisor]";
+		mes "[心理顧問]";
 		switch(rand(1,4)) {
 		case 1:
-			mes "Hmm...";
-			mes "In the future, Sex, Violence, and Rock and Roll are completely abolished. Mankind experiences an era of complete peace and utter boredom.";
+			mes "嗯...";
+			mes "在未來, 性, 暴力, 以及搖滾是完全廢除.人類經歷了全面和平與極度厭倦的時代.";
 			next;
-			mes "[Psychic Advisor]";
-			mes "I don't know how far in the future that will occur, but it better not happen soon!";
+			mes "[心理顧問]";
+			mes "我不知道如何在未來將出現, 但最好不要很快!";
 			next;
 			break;
 		case 2:
-			mes "In the future, Earth is protected by a single giant robot: Plutonium Overdrive Ignition Negatron G a.k.a POING.";
+			mes "在未來, 保護地球是由一個巨大的機器人：: Plutonium Overdrive Ignition Negatron G a.k.a POING.";
 			next;
-			mes "[Psychic Advisor]";
-			mes "POING fights off many Kylorian invasions for years, until it is finally defeated by Dr. Hubris' Mechanical Overlord: Nyxltron 47.";
+			mes "[心理顧問]";
+			mes "POING打敗了很多Kylorian是入侵多年的, 直到終於打敗博士自大'機械霸王： Nyxltron 47 .";
 			next;
-			mes "[Psychic Advisor]";
-			mes "Luckily, Doctor Pyeus finishes the Gravitron Oblivion Drive for the Plutonium Overdrive Ignition Negatron G system just in time.";
+			mes "[心理顧問]";
+			mes "幸運的是, 醫生Pyeus驅動器Gravitron點火陰荷系統正是時候.";
 			next;
-			mes "[Psychic Advisor]";
-			mes "And so, POING rises again, reborn as the Automatic Hero: GOD-POING. Of course, Nyxltron 47 is destroyed.";
+			mes "[心理顧問]";
+			mes "因此,  POING再次上升, 重生為自動英雄：上帝,  POING .當然,  Nyxltron 47被摧毀.";
 			next;
-			mes "[Psychic Advisor]";
-			mes "That's probably the most important thing you'll ever learn about the future. Trust me, the rest of it's boring.";
+			mes "[心理顧問]";
+			mes "這可能是最重要的事情對你了解的未來.相信我, 其余的是無聊.";
 			next;
 			break;
 		case 3:
-			mes "In the future, believe it or not, the internet will be replaced by a giant brain. I don't know how, but trust me, this brain's huge.";
+			mes "在未來, 相信與否, 互聯網將是一個巨大的大腦.我不知道, 但相信我, 這個大腦的巨大的.";
 			next;
-			mes "[Psychic Advisor]";
-			mes "Thanks to the number of internet web journals, this brain becomes peaceful, and decides not to take over the world as it originally planned.";
+			mes "[心理顧問]";
+			mes "由於一些互聯網期刊, 這個大腦變得和平, 並決定不接管世界, 因為它有原來的計劃.";
 			next;
-			mes "[Psychic Advisor]";
-			mes "Yes...";
-			mes "This weird brain thing definitely becomes a source for good, a loving benefactor to the human race, so long as people keep writing personal entries on the internet.";
+			mes "[心理顧問]";
+			mes "是...";
+			mes "這種奇怪的事情肯定大腦成為一個很好的來源, 一個充滿愛的人對人類, 只要人民保持書面個人作品在互聯網上.";
 			next;
 			break;
 		case 4:
-			mes "In the future, they genetically engineer all sorts of plants.";
-			mes "So many kinds! It's crazy I tell you!";
+			mes "在未來, 基因工程, 各種植物.";
+			mes "許多種!這是瘋了, 我告訴你!";
 			next;
-			mes "[Psychic Advisor]";
-			mes "Eventually, they create trees that grow celebrity impersonators. Today, it looks like a miracle of science, and a threat to Hollywood starlets.";
+			mes "[心理顧問]";
+			mes "最後, 他們創造樹木生長模仿名人.今天, 它看起來像一個科學的奇跡, 並威脅到好萊塢.";
 			next;
-			mes "[Psychic Advisor]";
-			mes "However, the people who buy these trees are the same kind who wear those really tacky shirts...";
+			mes "[心理顧問]";
+			mes "然而, 誰購買這些樹木是誰穿那些真正的俗氣的襯衫...";
 			next;
-			mes "[Psychic Advisor]";
-			mes "You know, the kind with a lame sense of humor where it will have the word 'Cat-o-strophic' and there's this little kitten dressed like a mad scientist or something.";
+			mes "[心理顧問]";
+			mes "你知道, 那種與跛腳的幽默感如果將這個詞'貓鄰strophic ' , 有這個小小貓打扮像一個瘋狂的科學家或一些東西.";
 			next;
 		}
-		mes "[Psychic Advisor]";
-		mes "Well...";
-		mes "That's my prediction. Can you really argue with the wisdom of the spirit world?";
+		mes "[心理顧問]";
+		mes "嗯...";
+		mes "這是我的預測.你能否有真正爭辯的智慧, 精神的世界?";
 		close;
 	case 6:
-		mes "[Psychic Advisor]";
-		mes "Fashion...?";
-		mes "What does that have to do with matters of the supernatural? Well, um, let me contact the spirits. Ah! Here we go...";
+		mes "時裝... ?";
+		mes "這是什?必須做的事項, 超自然?嗯, 嗯, 讓我的靈魂接觸.?≡謖飫? 我們去...";
 		next;
-		mes "[Psychic Advisor]";
+		mes "[心理顧問]";
 		switch(rand(1,5)) {
 		case 1:
 			mes "...";
 			next;
-			mes "[Psychic Advisor]";
+			mes "[心理顧問]";
 			mes "...";
 			mes "......";
 			next;
-			mes "[Psychic Advisor]";
-			mes "I'm seeing something...";
-			mes "It looks like, a...";
+			mes "[心理顧問]";
+			mes "我看到的東西...";
+			mes "看起來, 好像字母a. ..";
 			next;
-			mes "[Psychic Advisor]";
+			mes "[心理顧問]";
 			mes "A...";
-			mes "A... Fish?";
-			mes "On someone's head?";
+			mes "字母a. ..魚?";
+			mes "在某人的頭?";
 			next;
-			mes "[Psychic Advisor]";
+			mes "[心理顧問]";
 			mes "...";
-			mes "It was the most horrible vision!";
+			mes "這是最可怕的設想!";
 			next;
 			break;
 		case 2:
-			mes "It feels nice to wear expensive headgears! And it's nice to wear fancy clothing too! But remember...";
+			mes "我感覺很好!他美麗幻想穿衣服呢!但是, 請記住...";
 			next;
-			mes "[Psychic Advisor]";
-			mes "No matter how much zeny you may put into your wardrobe, you'll look silly unless you match the things you wear.";
+			mes "[心理顧問]";
+			mes "不管有多少仲尼您可以把您的衣櫃變得看起來愚蠢, 除非你的東西你穿.";
 			next;
-			mes "[Psychic Advisor]";
-			mes "Now, here's a good example of a mismatched outfit. Imagine some Crusader wearing a Crown, Elven ears and an Iron Cain.";
+			mes "[心理顧問]";
+			mes "現在, 這里的一個很好的例子不匹配的服裝.想像一下, 一些身穿十字軍冠, 精靈的耳環和一個鐵戒指.";
 			next;
-			mes "[Psychic Advisor]";
-			mes "Instead of looking cool, they look sort of like an Evil Keebler Prince. Spooky, huh?";
+			mes "[心理顧問]";
+			mes "相反看很酷, 看起來有點像一個邪惡的幽靈王子.";
 			next;
 			break;
 		case 3:
-			mes "I predict...";
-			mes "That Cowboy Hats will be very popular among female";
-			mes "Super Novices";
-			mes "very soon!";
+			mes "我預測...";
+			mes "這牛仔帽將是非常受女性歡迎的";
+			mes "超級新手";
+			mes "很快!";
 			next;
-			mes "[Psychic Advisor]";
-			mes "Come on, wouldn't you agree? Cowboy Hats look great on Super Novices!";
+			mes "[心理顧問]";
+			mes "來吧, 你不同意嗎?牛仔帽期待偉大的超級新手!";
 			next;
 			break;
 		case 4:
-			mes "Sometimes, it's a cute idea to follow a theme. Like, if you wear both Angel Wing and Angel Wing Ears at the same time.";
+			mes "有時候, 這是一個可愛的想法遵循的主題.一樣, 如果你佩戴天使翼和翼天使同一時間舉行. ";
 			next;
-			mes "[Psychic Advisor]";
-			mes "Of course, that might be too expensive for most people, but you get the idea.";
+			mes "[心理顧問]";
+			mes "當然, 這可能是太昂貴了對大多數人來說, 但你的想法呢.";
 			next;
 			break;
 		case 5:
-			mes "I now predict that the Sombrero will be come very popular when a mass group of Bards form a guild in which the members only wear Sombreros.";
+			mes "我現在預測, 桑布雷羅將是非常受歡迎的一個大規模組織, 冰城成立的一個協會, 其中的成員只穿著寬邊帽.";
 			next;
-			mes "[Psychic Advisor]";
-			mes "Or was it the Feathered Bonnet that's supposed to skyrocket in popularity? Both of those hats are just sooo stylish, especially on Bards...";
+			mes "[心理顧問]";
+			mes "或者是它的羽毛帽是要暴漲受歡迎?這兩個帽子只是時尚, 特別是在冰城...";
 			next;
 		}
-		mes "[Psychic Advisor]";
-		mes "Well...";
-		mes "We psychic consultants aren't really trained for fashion matters, but I hope I was at least a little bit of help to you.";
+		mes "[心理顧問]";
+		mes "嗯...";
+		mes "我們其實並不是真正的訓練方式非常重要, 但是我希望我至少有一點點幫助你.";
 		close;
 	}
 }
-
-geffen_in,109,72,2	script	Monster Scholar	90,{
-	mes "[Estheres]";
-	mes "Hello, I'm the resident expert of Monsterology here in Geffen. Is there anything in particular that you're curious about?";
+	
+geffen_in,109,72,2	script	怪物學者	4_F_01,{
+	mes "[埃斯厄爾斯]";
+	mes "您好, 我的駐地專家怪物易學在這里格芬.有什?特別, 你很好奇嗎?";
 	next;
-	switch(select("Monsters in the Area.:Recent Monster News.:Era of Monsters:Jellopy Theory.")) {
+	switch(select("這個區域的怪物.:怪物的新聞.:怪物的時代:傑勒比結晶理論.")) {
 	case 1:
-		mes "[Estheres]";
-		mes "Well, as you may already know, since Wizards and Mages train in Geffen, monsters tend to stay away from the city. So tired adventurers are welcome to rest here.";
+		mes "[埃斯厄爾斯]";
+		mes "那?您可能已經知道, 因為巫師和魔法師列車格芬, 妖怪往往遠離城市.因此, 累了冒險家, 歡迎在這里休息.";
 		next;
-		mes "[Estheres]";
-		mes "Still, if you want to seek out strong monsters, you can cross the bridge to the West and fight Kobolds.";
+		mes "[埃斯厄爾斯]";
+		mes "不過, 如果你想尋求強大的怪物, 你可以過橋的西和打擊柯達.";
 		next;
-		mes "[Estheres]";
+		mes "[埃斯厄爾斯]";		
 		if (BaseLevel > 40)
-			mes "You look strong enough for that kind of challenge. But if you see anyone more reckless cross the Western bridge, you might want to give them a warning.";
-		else
-			mes "Um, but if you're planning to go there, you better not go alone. I really recommend that you be well prepared if you're gonna fight those kinds of monsters.";
+			mes "你看起來足夠強大的那種挑戰.但是, 如果你看到任何人更加膽大妄為跨西方橋梁, 您可能會想要給他們一個警告.";
+		else 
+			mes "嗯, 但是如果你打算去那里, 你最好不要單獨前往.我真的建議您做好了準備, 如果你一定打擊這些類型的怪物.";
 		break;
 	case 2:
-		mes "[Estheres]";
-		mes "Recent news?";
-		mes "Well, the Juno Monster Museum is now open to the public. They have a fascinating exhibit and various monsters are now on display!";
+		mes "[埃斯厄爾斯]";
+		mes "最近的消息嗎?";
+		mes "那?, 朱諾怪物現在博物館向公眾開放.他們有迷人的展覽和各種怪物現展出!";
 		next;
-		mes "[Estheres]";
-		mes "I mean, I've read about all sorts of monsters in the Prontera and Juno Libraries, and encountered a few in the wild, but now I get a chance to see some strong monsters in real life!";
+		mes "[埃斯厄爾斯]";
+		mes "我的意思是, 我讀過有關的各種怪物在普隆德拉和朱諾圖書館, 並遇到了一些在野外, 但現在我有機會看到一些強大的怪物在現實生活中!";
 		next;
-		mes "[Estheres]";
-		mes "What's also exciting is the exploration achieved by you adventurers for the Rune-Midgarts Kingdom.";
+		mes "[埃斯厄爾斯]";
+		mes "令人興奮的是探索所取得的盧恩─米德加爾特王國的冒險家";
 		next;
-		mes "[Estheres]";
-		mes "When a new land is discovered, there are usually unique monsters that are indigenous to that area.";
+		mes "[埃斯厄爾斯]";
+		mes "當一項新的土地被?現, 還有獨特的怪物通常是土著人, 以這方面的工作.";
 		next;
-		mes "[Estheres]";
-		mes "So new monsters are basically being discovered all the time! The variety of creatures that roam this world is really quite fascinating.";
+		mes "[埃斯厄爾斯]";
+		mes "因此, 新的怪物基本上是所有被?現的時間!各種各樣的生物漫遊這個世界確實很迷人.";
 		break;
 	case 3:
-		mes "[Estheres]";
-		mes "The truth is that monsters have existed since ancient times. The Era of Monsters was when the power of the monsters was at its peak.";
+		mes "[埃斯厄爾斯]";
+		mes "事實是, 已經存在的怪物自古以來.時代的怪獸時的力量是怪物的高峰.";
 		next;
-		mes "[Estheres]";
-		mes "They've plagued humans for a long time, but were completely annihilated in a great war between mankind and the monsters.";
+		mes "[埃斯厄爾斯]";
+		mes "他們已經困擾人類很長一段時間, 但完全被殲滅了巨大的人類之間的戰爭和怪物.";
 		next;
-		mes "[Estheres]";
-		mes "However, as the balance of nature has changed, the monsters have inevitably returned. Not too many people know this, but most monsters were gentle creatures at one time. It's sad, really...";
+		mes "[埃斯厄爾斯]";
+		mes "然而, 由於平衡的性質已經?生了變化, 該怪物不可避免地回來了.沒有太多人知道這一點, 但大多數的怪物是溫柔的動物一次.這是可悲的, 真的...";
 		break;
 	case 4:
-		mes "[Estheres]";
-		mes "Ah yes, Jellopy.";
-		mes "It seems that almost every monster around is composed of Jellopy. But is it just a crystallization made by some monsters, or is it... More?";
+		mes "[埃斯厄爾斯]";
+		mes "啊, 果凍";
+		mes "看來, 幾乎每一個怪物周圍組成果凍.但它只是一個結晶一些怪物, 還是...更多嗎?";
 		next;
-		mes "[Estheres]";
-		mes "From our research of ancient monsters and studies of recently discovered monsters, it seems that that traces of Jellopy cannot be found in stronger beasts.";
+		mes "[埃斯厄爾斯]";
+		mes "從我們研究古代的怪物和研究最近?現的怪物, 但似乎痕跡果凍無法找到更有力的野獸.";
 		next;
-		mes "[Estheres]";
-		mes "Still, may of us believe that there might be some relation to Jellopy and monsters, although it may be hard to believe that there is any.";
+		mes "[埃斯厄爾斯]";
+		mes "盡管如此, 可我們認為, 可能有一些關系果凍和怪物, 但它可能是很難相信有任何.";
 		next;
-		mes "[Estheres]";
-		mes "It's possible that Jellopy may be linked to a monster's personality and strength. So, if you mixed Jellopy with something, you'd create a stronger monster.";
+		mes "[埃斯厄爾斯]";
+		mes "這有可能是果凍可能與一個怪物的個性和力量.因此, 如果您混合果凍東西, 你會建立一個更強大怪物.";
 		next;
-		mes "[Estheres]";
-		mes "Of course, doing that kind of experimentation just seems dangerous. You might be able to unleash some really scary monsters into the world...";
+		mes "[埃斯厄爾斯]";
+		mes "當然, 做這樣的實驗似乎危險.您或許能夠?揮一些非?膳碌墓治鍶諶朧瀾?..";
 		break;
 	}
 	close;
@@ -1406,23 +1404,23 @@ geffen_in,109,72,2	script	Monster Scholar	90,{
 
 // Lvl 4 weapon quest related NPC ------------------------------------------------------
 
-geffen,203,146,5	script	Citizen	97,{
-	mes "[Citizen]";
-	mes "There was a skillful weapon smith";
-	mes "in Al De Baran who had 4 sons.";
-	mes "Unfortunately he lost all of his sons";
-	mes "while developing a powerful weapon.";
-	mes "The father survived alone from the tragedy.";
+geffen,203,146,5	script	市民	97,{
+	mes "[市民]";
+	mes "這有一個精湛的武器師傅";
+	mes "就是德巴蘭有四個兒子的人";
+	mes "不幸的是, 他失去了所有他的兒子, ";
+	mes "為國家的戰鬥中";
+	mes "幸存下來的父親獨自從悲劇.";
 	next;
-	mes "[Citizen]";
-	mes "How sad it will be for the father...";
-	mes "Because of the incident, the weapon smith";
-	mes "retired from his work and hid himself somewhere.";
-	mes "After that, no one could ever see";
-	mes "the powerful weapon that he and his sons were developing.";
+	mes "[市民]";
+	mes "怎?和父親說這些";
+	mes "由於事件?生後,  武器鐵匠師傅";
+	mes "退出他的工作, 並躲在某處.";
+	mes "在這之後, 沒有人能看到以往任何時候都強大的武器, ";
+	mes "他和他的兩個兒子都是在?展研究中.";
 	next;
-	mes "[Citizen]";
-	mes "I don't think that 4 sons of him";
-	mes "went to the heaven with the anxiety.";
+	mes "[市民]";
+	mes "我不認為他的四個兒子";
+	mes "帶著焦慮去了天堂.";
 	close;
 }

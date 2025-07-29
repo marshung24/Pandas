@@ -1,4 +1,4 @@
-//===== rAthena Script ======================================= 
+﻿//===== rAthena Script ======================================= 
 //= Juno Airport Staff
 //===== By: ================================================== 
 //= L0ne_W0lf, Muad_Dib
@@ -12,20 +12,21 @@
 //= 1.0 First version.
 //============================================================ 
 
-y_airport,143,43,5	script	Airport Staff#y_air1a::y_airport1	90,{
-	mes "[Airport Staff]";
-	mes "Welcome to Juno Airport where we offer domestic flights to Einbroch, Lighthalzen and Hugel,";
-	mes "and international flights to Izlude and Rachel.";
-	mes "How may I be of service?";
+y_airport,143,43,5	script	機場 職員#y_air1a::y_airport1	90,{
+	mes "[機場 職員]";
+	mes "歡迎來到朱諾國際機場.";
+	mes "我們公司提供前往艾音布羅克、里希塔樂鎮和毀葛的國內航班,";
+	mes "以及前往依斯魯得島和拉赫的國際航班.";
+	mes "請問您需要什?服務?";
 	next;
-	if (select("Board the Airship.:Cancel.") == 1) {
-		mes "[Airport Staff]";
-		mes "The boarding fee for all";
-		mes "flights is 1,200 zeny. If you";
-		mes "use a Free Ticket for Airship,";
-		mes "the boarding fee will be waived.So would you like to depart?";
+	if (select("我想搭乘飛空艇:取消") == 1) {
+		mes "[機場 職員]";
+		mes "搭乘飛空艇需要 1,200 金幣.";
+		mes "但是如果您有飛空艇免費搭乘?的話,";
+		mes "就可以免費搭乘飛空艇.";
+		mes "您是否還想要搭乘飛空艇呢?";
 		next;
-		if (select("Yes:No") == 1) {
+		if (select("是的:不要") == 1) {
 			if (countitem(7311) > 0) {
 				delitem 7311,1; //Free_Flying_Ship_Ticket
 				warp "y_airport",148,51;
@@ -36,126 +37,108 @@ y_airport,143,43,5	script	Airport Staff#y_air1a::y_airport1	90,{
 				warp "y_airport",148,51;
 				end;
 			}
-			mes "[Airport Staff]";
-			mes "I'm sorry, but you don't";
-			mes "have 1,200 zeny to pay";
-			mes "for the boarding fee.";
+			mes "[機場 職員]";
+			mes "很抱歉, 您身上並沒有 1,200 金幣";
+			mes "可用於支付飛空艇的搭乘費用!";
 			close;
 		}
 	}
-	mes "[Airport Staff]";
-	mes "Thank you and";
-	mes "have a nice day.";
+	mes "[機場 職員]";
+	mes "感謝您對我們的支持, 歡迎再來.";
+	mes "祝您有個美好的一天~";
 	close;
 }
 
-y_airport,158,43,5	duplicate(y_airport1)	Airport Staff#y_air1b	90
-y_airport,126,43,5	duplicate(y_airport1)	Airport Staff#y_air1c	90
+y_airport,158,43,5	duplicate(y_airport1)	機場 職員#y_air1b	90
+y_airport,126,43,5	duplicate(y_airport1)	機場 職員#y_air1c	90
 
-y_airport,143,49,3	script	Arrival Staff#y_air2a::y_airport2	90,{
-	mes "[Airport Staff]";
-	mes "Welcome to Juno Airport. If you've just arrived from your";
-	mes "flight, let me guide you to the main terminal. Otherwise, please";
-	mes "board the departing Airship to reach your intended destination.";
+y_airport,143,49,3	script	機場 職員#y_air2a::y_airport2	90,{
+	mes "[機場 職員]";
+	mes "歡迎來到朱諾國際機場.";
+	mes "如果這里是您旅行的目的地, 那?就由我來幫您辦理離站手續.";
+	mes "如果不是, 那?請繼續搭乘飛空艇, 去您想去的地方.";
 	next;
-	if (select("Exit to main terminal:Cancel") == 1) {
-		mes "[Airport Staff]";
-		mes "Once you're in the main terminal, you must pay the fee once again";
-		mes "to board a departing Airship. You should only exit if your intended";
-		mes "destination is Juno. Proceed to";
-		mes "exit to the main terminal?";
+	if (select("我要離開機場內部:取消") == 1) {
+		mes "[機場 職員]";
+		mes "當您離站以後, 若還想再次登機, 就要重新付錢了.";
+		mes "只有當您想去^ff0000朱諾^000000的時候,";
+		mes "才合適在這里離站.";
+		mes "請問您堅持要在這里離站嗎?";
 		next;
-		if (select("Yes:No") == 1) {
+		if (select("是的:不要") == 1) {
 			warp "y_airport",142,40;
 			end;
 		}
 	}
-	mes "[Airport Staff]";
-	mes "Alright, thank you";
-	mes "for your patronage";
-	mes "and I hope you have";
-	mes "a pleasant flight~";
+	mes "[機場 職員]";
+	mes "好的, 感謝您選擇了我們的服務.";
+	mes "祝您旅途愉快~";
 	close;
 }
 
-y_airport,126,51,3	duplicate(y_airport2)	Arrival Staff#y_air2b	90
-y_airport,158,50,3	duplicate(y_airport2)	Arrival Staff#y_air2c	90
+y_airport,126,51,3	duplicate(y_airport2)	機場 職員#y_air2b	90
+y_airport,158,50,3	duplicate(y_airport2)	機場 職員#y_air2c	90
 
-y_airport,145,63,5	script	Domestic Boarding	91,{
-	mes "[Boarding Staff]";
-	mes "Would you like to board the";
-	mes "Airship that flies to Einbroch,";
-	mes "Lighthalzen and Hugel? If so,";
-	mes "please let me guide you to that";
-	mes "Airship's boarding area.";
+y_airport,145,63,5	script	國內登機	91,{
+	mes "[登機服務員]";
+	mes "請問您是否要搭乘前往艾音布羅克、里希塔樂鎮和毀葛的飛空艇呢?";
+	mes "是的話, 就讓我來帶您去相關站台吧.";
+
 	next;
-	if (select("Yes:No") == 1) {
+	if (select("好的:不要") == 1) {
 		warp "yuno",59,244;
 		end;
 	}
-	mes "[Boarding Staff]";
-	mes "Very well, then.";
-	mes "Thank you for your";
-	mes "patronage, and I hope";
-	mes "you enjoy your travels~";
+	mes "[登機服務員]";
+	mes "好的, 再次感謝您的光臨.";
+	mes "祝您旅途愉快~";
 	close;
 }
 
-y_airport,140,63,5	script	International Boarding	91,{
-	mes "[Boarding Staff]";
-	mes "Would you like to board";
-	mes "the Airship which flies to";
-	mes "Juno, Izlude and Rachel?";
-	mes "If so, let me guide";
-	mes "you to the boarding area.";
+y_airport,140,63,5	script	國際登機	91,{
+	mes "[登機服務員]";
+	mes "請問您是否要搭乘前往";
+	mes "依斯魯得島和拉赫的飛空艇呢?";
+	mes "是的話, 就讓我來帶您去相關站台吧.";
 	next;
-	if (select("Yes:No") == 1) {
+	if (select("好的:不要") == 1) {
 		warp "yuno",47,244;
 		end;
 	}
-	mes "[Boarding Staff]";
-	mes "Alright, then.";
-	mes "Thank you for flying";
-	mes "with us, and I hope you";
-	mes "enjoy your travels on our";
-	mes "state of the art Airships.";
+	mes "[登機服務員]";
+	mes "好的, 感謝您使用我們的服務.";
+	mes "希望您在我們的機場過的舒心, 祝您旅途愉快~";
 	close;
 }
 
-yuno,14,262,5	script	Airship Staff#yuno01	91,{
-	mes "[Airship Staff]";
-	mes "Welcome to Juno Airport.";
-	mes "Please use this door to";
-	mes "board the Airship that will";
-	mes "be flying all the way to Izlude";
-	mes "in the Rune-Midgarts Kingdom,";
-	mes "and to Rachel in the Arunafeltz";
-	mes "Republic.";
+yuno,14,262,5	script	飛空艇 職員#yuno01	91,{
+	mes "[飛空艇 職員]";
+	mes "歡迎來到朱諾國際機場.";
+	mes "進入旁邊的門就可以搭乘飛空艇.";
+	mes "乘坐本航線您可以前往:";
+	mes "盧恩-米德加茲王國境內的依斯魯得島,";
+	mes "以及阿魯娜配滋教國境內的拉赫.";
 	next;
-	mes "[Airship Staff]";
-	mes "Otherwise, if Juno is";
-	mes "your intended destination,";
-	mes "please head down the stairs";
-	mes "and ask the Arrival Staff to lead";
-	mes "you to the main terminal. Thank";
-	mes "you, and enjoy your travels.";
+	mes "[飛空艇 職員]";
+	mes "如果朱諾是您旅行的目的地的話,";
+	mes "請從這里下樓梯, 然後進入航站樓,";
+	mes "里面的職員將會幫助您辦理離站手續.";
+	mes "祝您旅途愉快.";
 	close;
 }
 
-yuno,88,263,3	script	Airship Staff#yuno02	91,{
-	mes "[Airship Staff]";
-	mes "Welcome to Juno Airport.";
-	mes "Please use this door to";
-	mes "board the Airship which stops";
-	mes "over Einbroch, Lighthalzen and";
-	mes "Hugel in the Schwarzwald Republic.";
+yuno,88,263,3	script	飛空艇 職員#yuno02	91,{
+	mes "[飛空艇 職員]";
+	mes "歡迎來到朱諾國際機場.";
+	mes "進入旁邊的門就可以搭乘飛空艇.";
+	mes "乘坐本航線您可以前往:";
+	mes "秀?茲?德共和國境內的艾音布羅克、";
+	mes "里希塔樂鎮和毀葛.";
 	next;
-	mes "[Airship Staff]";
-	mes "Otherwise, if Juno is";
-	mes "your intended destination,";
-	mes "please head down the stairs";
-	mes "and ask the Arrival Staff to lead";
-	mes "you to the main terminal. Thank";
-	mes "you, and enjoy your travels.";
+	mes "[飛空艇 職員]";
+	mes "如果朱諾是您旅行的目的地的話,";
+	mes "請從這里下樓梯, 然後進入航站樓,";
+	mes "里面的職員將會幫助您辦理離站手續.";
+	mes "祝您旅途愉快.";
 	close;
 }
