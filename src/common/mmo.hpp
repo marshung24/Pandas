@@ -118,7 +118,7 @@ typedef uint32 t_itemid;
 #define MAX_GUILDEXPULSION 32 ///Max Guild expulsion
 #define MAX_GUILDALLIANCE 16 ///Max Guild alliance
 #ifdef RENEWAL
-#define MAX_GUILDSKILL	20 ///Max Guild skills
+#define MAX_GUILDSKILL	30 ///Max Guild skills
 #else
 #define MAX_GUILDSKILL	15 ///Max Guild skills
 #endif

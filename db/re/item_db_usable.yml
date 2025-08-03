@@ -8417,9 +8417,9 @@ Body:
     Name: Charm Of Happiness
     Type: Usable
     Buy: 1800
-    Weight: 100
+    Weight: 50
     Script: |
-      sc_start SC_INCALLSTATUS,20000,10;
+      sc_start SC_INCALLSTATUS,600000,10;
   - Id: 12329
     AegisName: Recall_MaleGM
     Name: Summon Male GameMaster Scroll
@@ -11530,7 +11530,7 @@ Body:
       NoAuction: true
     Script: |
       specialeffect2 EF_HASTEUP;
-      sc_start SC_MAGICCANDY,60000,0;
+      sc_start SC_MAGICCANDY,600000,0;
   - Id: 12597
     AegisName: Opor_Ayam
     Name: Opor Ayam
@@ -35784,7 +35784,7 @@ Body:
     Name: Manchu-Han Imperial Feast
     Type: Usable
     Buy: 20000
-    Weight: 1200
+    Weight: 50
     Script: |
       sc_start SC_INCALLSTATUS,3600000,6;
   - Id: 14609

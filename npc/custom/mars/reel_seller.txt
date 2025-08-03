@@ -1,0 +1,41 @@
+﻿prontera,105,81,5	script	卷軸商人	100,{
+	mes "[卷軸商人]";
+	mes "需要什麼卷軸呢？";
+	callshop "ReelItem01", 1;
+	end;
+}
+
+-	script	reel_seller_init	-1,{
+	OnInit:
+		// 初始化空的 shop 商店
+		npcshopdelitem "ReelItem01", 501; // 移除預設垃圾道具
+
+		npcshopadditem "ReelItem01", 12215, 5000; // 天使之賜福卷軸
+		npcshopadditem "ReelItem01", 12216, 5000; // 加速術卷軸
+		npcshopadditem "ReelItem01", 12217, 5000; // 撒水祈福Lv.5卷軸
+		npcshopadditem "ReelItem01", 12218, 5000; // 聖母之祈福Lv.5卷軸
+		npcshopadditem "ReelItem01", 12219, 5000; // 風之步 10等級卷軸
+		npcshopadditem "ReelItem01", 12220, 5000; // 速度激發Lv.5卷軸
+		npcshopadditem "ReelItem01", 14540, 5000; // 神聖鎧甲卷軸
+		npcshopadditem "ReelItem01", 14539, 5000; // 陰暗鎧甲卷軸
+		npcshopadditem "ReelItem01", 23374, 5000; // 火靈鎧甲卷軸
+		npcshopadditem "ReelItem01", 23375, 5000; // 水靈鎧甲卷軸
+		npcshopadditem "ReelItem01", 23376, 5000; // 風靈鎧甲卷軸
+		npcshopadditem "ReelItem01", 23377, 5000; // 地靈鎧甲卷軸
+		npcshopadditem "ReelItem01", 12406, 5000; // 念屬性卷軸
+		npcshopadditem "ReelItem01", 14603, 5000; // 蜂后卷軸
+		npcshopadditem "ReelItem01", 14598, 5000; // 幽靈波利卷軸
+		npcshopadditem "ReelItem01", 14602, 5000; // 塔奧群卡卷軸
+		npcshopadditem "ReelItem01", 14597, 5000; // 皮里恩卷軸
+		npcshopadditem "ReelItem01", 14530, 5000; // 敏捷的卷軸
+		npcshopadditem "ReelItem01", 14531, 5000; // 集中力的卷軸
+		npcshopadditem "ReelItem01", 23204, 5000; // 力量防護卷軸
+		npcshopadditem "ReelItem01", 14517, 5000; // 護貝藥化學頭盔保護卷軸
+		npcshopadditem "ReelItem01", 14518, 5000; // 護貝藥化學盾牌保護卷軸
+		npcshopadditem "ReelItem01", 14519, 5000; // 護貝藥化學鎧甲保護卷軸
+		npcshopadditem "ReelItem01", 14520, 5000; // 護貝藥化學武器保護卷軸
+
+		end;
+}
+
+-	shop	ReelItem01	-1,501:0

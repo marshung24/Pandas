@@ -1,0 +1,28 @@
+﻿prontera,102,63,5	script	影子裝備商人	100,{
+	mes "[影子裝備商人]";
+	mes "需要什麼影子裝備呢？";
+	callshop "EquipmentShadowItem01", 1;
+	end;
+}
+
+-	script	equipment_shadow_seller_init	-1,{
+	OnInit:
+		// 初始化空的 shop 商店
+		npcshopdelitem "EquipmentShadowItem01", 501; // 移除預設垃圾道具
+
+		npcshopadditem "EquipmentShadowItem01", 24339, 100000; // 影子全能耳環
+		npcshopadditem "EquipmentShadowItem01", 24340, 100000; // 影子全能墜子
+		npcshopadditem "EquipmentShadowItem01", 24423, 100000; // 影子風暴手套
+		npcshopadditem "EquipmentShadowItem01", 24424, 100000; // 影子風暴鎧甲
+		npcshopadditem "EquipmentShadowItem01", 24554, 100000; // 影子超自然波鎧甲
+		npcshopadditem "EquipmentShadowItem01", 24310, 100000; // 影子妖術師神盾
+		npcshopadditem "EquipmentShadowItem01", 24642, 100000; // 影子貓薄荷隕石鎧甲
+		npcshopadditem "EquipmentShadowItem01", 24633, 100000; // 影子忍術戰靴
+		npcshopadditem "EquipmentShadowItem01", 24243, 100000; // 影子改良戰靴
+		npcshopadditem "EquipmentShadowItem01", 24244, 100000; // 影子改良神盾
+		npcshopadditem "EquipmentShadowItem01", 24245, 100000; // 影子改良鎧甲
+
+		end;
+}
+
+-	shop	EquipmentShadowItem01	-1,501:0

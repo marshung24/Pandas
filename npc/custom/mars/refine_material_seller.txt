@@ -1,0 +1,22 @@
+﻿prontera,99,66,5	script	精煉材料商人	100,{
+	mes "[精煉材料商人]";
+	mes "需要什麼材料呢？";
+	callshop "RefineMaterials", 1;
+	end;
+}
+
+-	script	refine_materials_init	-1,{
+	OnInit:
+		// 初始化空的 shop 商店
+		npcshopdelitem "RefineMaterials", 501; // 移除預設垃圾道具
+
+		npcshopadditem "RefineMaterials", 984, 10000;  // Oridecon
+		npcshopadditem "RefineMaterials", 985, 10000;  // Elunium
+		npcshopadditem "RefineMaterials", 6240, 30000; // Enriched Oridecon
+		npcshopadditem "RefineMaterials", 6241, 30000; // Enriched Elunium
+		npcshopadditem "RefineMaterials", 6224, 50000; // HD Oridecon
+		npcshopadditem "RefineMaterials", 6223, 50000; // HD Elunium
+		end;
+}
+
+-	shop	RefineMaterials	-1,501:0

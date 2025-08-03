@@ -1,0 +1,117 @@
+prontera,116,79,5	script	背包管理員	117,{
+
+	.@char_id = getcharid(3);
+	.@ids_key$ = "#restock_" + .@char_id + "_ids$";
+	.@amts_key$ = "#restock_" + .@char_id + "_amounts$";
+
+	mes "[背包管理員]";
+	mes "你要做什麼？";
+	percentheal 100, 100;
+	next;
+	switch(select("整理背包:打開倉庫:儲存位置:查看補貨清單:記錄消耗品清單:取消")) {
+
+	// === 整理背包（補貨 + 模擬存倉） ===
+	case 1:
+		if (getd(.@ids_key$) == "") {
+			mes "尚未設定補貨清單。請先選擇『記憶目前狀態』。";
+			close;
+		}
+
+		explode(@restock_ids$, getd(.@ids_key$), ",");
+		explode(@restock_amounts$, getd(.@amts_key$), ",");
+
+		getstoragelist;
+
+		mes "[整理背包]";
+		for (.@i = 0; .@i < getarraysize(@restock_ids$); .@i++) {
+			.@item_id = atoi(@restock_ids$[.@i]);
+			.@target  = atoi(@restock_amounts$[.@i]);
+			.@have    = countitem(.@item_id);
+
+			if (.@have < .@target) {
+				.@need = .@target - .@have;
+				mes "- [" + .@item_id + "]" + getitemname(.@item_id) + " 目前有 " + .@have + " 個，需要補充 " + .@need + " 個。";
+
+				.@in_storage = 0;
+				for (.@j = 0; .@j < @inventorylist_count; .@j++) {
+					if (@inventorylist_id[.@j] == .@item_id) {
+						.@in_storage = @inventorylist_amount[.@j];
+						break;
+					}
+				}
+
+				if (.@in_storage > 0) {
+					.@take = (.@in_storage >= .@need) ? .@need : .@in_storage;
+					storagedelitem .@item_id, .@take;
+					getitem .@item_id, .@take;
+					mes "- 補充 " + getitemname(.@item_id) + " × " + .@take;
+				} else {
+					mes getitemname(.@item_id) + " 在倉庫中不足，無法補貨。";
+				}
+			} else if (.@have > .@target) {
+				.@excess = .@have - .@target;
+				delitem .@item_id, .@excess;
+				storagegetitem .@item_id, .@excess;
+				mes "- 存入多的： " + getitemname(.@item_id) + " x " + .@excess;
+			}
+		}
+		mes "整理完成！";
+		close;
+
+	// === 打開倉庫 ===
+	case 2:
+		openstorage;
+		close;
+
+	// === 儲存位置 ===
+	case 3:
+		savepoint "prontera",110,80,1,1;
+		close;
+
+	// === 查看補貨清單 ===
+	case 4:
+		mes "[補貨清單]";
+		if (getd(.@ids_key$) == "") {
+			mes "你尚未設定補貨清單。";
+		} else {
+			explode(@restock_ids$, getd(.@ids_key$), ",");
+			explode(@restock_amounts$, getd(.@amts_key$), ",");
+			for (.@i = 0; .@i < getarraysize(@restock_ids$); .@i++) {
+				mes "- [" + @restock_ids$[.@i] + "]" + getitemname(atoi(@restock_ids$[.@i])) + " × " + @restock_amounts$[.@i];
+			}
+		}
+		close;
+
+	// === 記憶目前狀態（只記錄消耗品） ===
+	case 5:
+		deletearray @restock_ids$;
+		deletearray @restock_amounts$;
+		getinventorylist;
+
+		for (.@i = 0; .@i < @inventorylist_count; .@i++) {
+			.@item_id = @inventorylist_id[.@i];
+			.@amount  = @inventorylist_amount[.@i];
+			.@type = getiteminfo(.@item_id, ITEMINFO_TYPE);
+
+			if ((.@type == 0 || .@type == 2 || .@type == 3) && .@amount > 0) {
+				setarray @restock_ids$[getarraysize(@restock_ids$)], .@item_id + "";
+				setarray @restock_amounts$[getarraysize(@restock_amounts$)], .@amount + "";
+			}
+		}
+
+		setd(.@ids_key$, implode(@restock_ids$, ","));
+		setd(.@amts_key$, implode(@restock_amounts$, ","));
+
+		mes "[背包管理員]";
+		mes "已記錄你背包中的消耗品作為補貨清單：";
+		for (.@i = 0; .@i < getarraysize(@restock_ids$); .@i++) {
+			mes "- [" + @restock_ids$[.@i] + "]" + getitemname(atoi(@restock_ids$[.@i])) + " × " + @restock_amounts$[.@i];
+		}
+		close;
+
+	// === 取消 ===
+	case 6:
+		mes "再見～";
+		close;
+	}
+}

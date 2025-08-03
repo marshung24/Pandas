@@ -1,0 +1,87 @@
+// npc/custom/mars/buffer_use.txt
+-	script	BufferSkill	-1,{
+	OnUseSkill:
+		if (getskilllv("SM_BUFFER_USE")) {
+			callsub OnBufferUse;
+		}
+		end;
+
+	OnBufferUse:
+		if (attachrid(rid)) {
+			dispbottom "OnBufferUse 被觸發了。";
+		} else {
+			debugmes "無法 attach rid:" + rid;
+		}
+
+	// BufferSkill::OnBufferUse:
+	// 	if (attachrid(rid)) {
+	// 		dispbottom "- OnBufferUse 被觸發了。";
+	// 	} else {
+	// 		debugmes "- 無法 attach rid:" + rid;
+	// 		end;
+	// 	}
+
+	/*
+
+@useskill 10900 1 mars
+	
+@reloadscript
+	*/
+		// 料理ID清單
+		// - 烤野豬(12429)、狼血雞尾酒(12430)、米洛斯燒肉(12431)
+		// - 小雪獸冰茶(12432)、捕蟲草藥草煎(12433)、畢帝特龍尾麵(12434)
+		// - 智力料理(12204)、教皇餅乾(12379)、幸運配方(12328)
+		// - 魔力糖果(12596)、特級防禦藥水(14614)、極限藥水(23475)
+		// - 天使之賜福卷軸(13585)、加速術卷軸(13577)、聖母之祈福卷軸(13589)、力量防護卷軸(23204)、風靈鎧甲卷軸(23376)
+		setarray .@buffer_items[0],12429,12430,12431,12432,12433,12434,12204,12379,12328,12596,14614,23475,13585,13577,13589,23204,23376;
+
+		for ( .@i = 0; .@i < getarraysize(.@buffer_items); .@i++ ) {
+			dispbottom "檢查道具 ID：" + .@buffer_items[.@i];
+
+			if (countitem(.@buffer_items[.@i]) > 0) {
+				if (delitem(.@buffer_items[.@i], 1)) {
+					// getitem .@buffer_items[.@i], 1;
+					// useitem_safe(.@buffer_items[.@i]);
+					// useitem_safe(.@buffer_items[.@i]);
+					// useitem_safe(.@buffer_items[.@i]);
+					useitem_safe(.@buffer_items[.@i]);
+				dispbottom "使用道具：" + getitemname(.@buffer_items[.@i]);
+				}
+				//delitem .@buffer_items[.@i], 1;
+				//useitem .@buffer_items[.@i];
+			} else {
+				dispbottom "缺少道具：" + getitemname(.@buffer_items[.@i]);
+			}
+		}
+
+		dispbottom "已使用加持道具。";
+		end;
+}
+
+-	script	GiveBufferUse	-1,{
+	OnPCLoginEvent:
+			if (!getskilllv("SM_BUFFER_USE")) {
+				@res = skill("SM_BUFFER_USE", 1, 1); // 賦予 BufferSkill
+				dispbottom "已賦予 BufferSkill，回傳值：" + @res;
+			}
+			end;
+}
+
+/*
+參考：
+  - Id: 2535
+    Name: ALL_BUYING_STORE
+    Description: Open Buying Store
+    MaxLevel: 1
+    TargetType: Self
+    DamageFlags:
+      NoDamage: true
+    Flags:
+      IsQuest: true
+    Requires:
+      SpCost: 1
+      ItemCost:
+        - Item: Buy_Market_Permit
+          Amount: 1
+
+*/

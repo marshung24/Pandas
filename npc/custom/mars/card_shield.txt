@@ -1,0 +1,22 @@
+﻿prontera,105,60,5	script	卡片(盾牌)商人	100,{
+	mes "[卡片(盾牌)商人]";
+	mes "需要什麼卡片呢？";
+	callshop "CardShieldItem01", 1;
+	end;
+}
+
+-	script	card_shield_seller_init	-1,{
+	OnInit:
+		// 初始化空的 shop 商店
+		npcshopdelitem "CardShieldItem01", 501; // 移除預設垃圾道具
+
+		npcshopadditem "CardShieldItem01", 4045, 100000; // 鍬形蟲
+		npcshopadditem "CardShieldItem01", 4136, 100000; // 卡利斯格
+		npcshopadditem "CardShieldItem01", 4254, 100000; // 獸牙怪
+		npcshopadditem "CardShieldItem01", 4250, 100000; // 行刑者
+		npcshopadditem "CardShieldItem01", 4609, 100000; // 卡利斯格騎士團卡片
+
+		end;
+}
+
+-	shop	CardShieldItem01	-1,501:0

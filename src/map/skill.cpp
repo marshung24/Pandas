@@ -13234,6 +13234,16 @@ int skill_castend_nodamage_id (struct block_list *src, struct block_list *bl, ui
 		clif_skill_nodamage(src, src, skill_id, skill_lv, 1);
 		break;
 
+	case SM_BUFFER_USE:
+		// std::shared_ptr<s_skill_db> skill = skill_db.find(skill_id);
+		// ShowWarning("你使用了自定義技能: missing code case for skill %s(%d)\n", skill ? skill->name : "UNKNOWN", skill_id);
+		//clif_displaymessage(bl->fd, "你使用了自定義技能。");
+		
+		// npc_event_do("BufferSkill::OnBufferUse");
+		npc_event_do_id("BufferSkill::OnBufferUse", sd->bl.id);
+
+		break;
+
 	default: {
 		std::shared_ptr<s_skill_db> skill = skill_db.find(skill_id);
 		ShowWarning("skill_castend_nodamage_id: missing code case for skill %s(%d)\n", skill ? skill->name : "UNKNOWN", skill_id);

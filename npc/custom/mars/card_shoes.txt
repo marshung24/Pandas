@@ -1,0 +1,20 @@
+﻿prontera,105,57,5	script	卡片(鞋子)商人	100,{
+	mes "[卡片(鞋子)商人]";
+	mes "需要什麼卡片呢？";
+	callshop "CardShoesItem01", 1;
+	end;
+}
+
+-	script	card_shoes_seller_init	-1,{
+	OnInit:
+		// 初始化空的 shop 商店
+		npcshopdelitem "CardShoesItem01", 501; // 移除預設垃圾道具
+
+		npcshopadditem "CardShoesItem01", 4441 , 100000; // 墮落大神官
+		npcshopadditem "CardShoesItem01", 4658 , 100000; // 滅絕木乃伊犬
+		npcshopadditem "CardShoesItem01", 31017, 100000; // 暴虐甜餅人
+
+		end;
+}
+
+-	shop	CardShoesItem01	-1,501:0

@@ -313,7 +313,7 @@ function	script	F_VoteKafra	{
 	case 8: cutin "kafra_08",2; break;
 	case 9: cutin "kafra_09",2; break;
 	}
-	mes "[Kafra Voting Staff]";
+	mes "[卡普拉服務]";
 	mes "Greetings, adventurer.";
 	mes "As you may be aware, we";
 	mes "are holding an election to";
@@ -323,32 +323,32 @@ function	script	F_VoteKafra	{
 	next;
 	switch(select("Reason for Election:Cast a Vote:Use Teleport Service:Cancel")) {
 	case 1:
-		mes "[Kafra Voting Staff]";
+		mes "[卡普拉服務]";
 		mes "Cool Event Corp and the";
 		mes "Kafra Corporation have both";
 		mes "been planning to provide a";
 		mes "Teleport Service to dungeons.";
 		next;
-		mes "[Kafra Voting Staff]";
+		mes "[卡普拉服務]";
 		mes "But due to technological";
 		mes "limitations, only one company";
 		mes "can serve as provider for this";
 		mes "Dungeon Teleport Service at a";
 		mes "time. There, both companies have agreed to hold special elections.";
 		next;
-		mes "[Kafra Voting Staff]";
+		mes "[卡普拉服務]";
 		mes "Each company has its own";
 		mes "policies and guarantees in";
 		mes "regards to the Dungeon Teleport Service, and in this election, the";
 		mes "customers will ultimately decide and choose what's best for them.";
 		next;
-		mes "[Kafra Voting Staff]";
+		mes "[卡普拉服務]";
 		mes "For now, the Dungeon";
 		mes "Teleport Service will be";
 		mes "provided in a series of trial periods. This way, customers can";
 		mes "see the benefits of both companies before making the final decision.";
 		next;
-		mes "[Kafra Voting Staff]";
+		mes "[卡普拉服務]";
 		mes "If you are qualified,";
 		mes "please vote in each election";
 		mes "to decide which company will";
@@ -357,7 +357,7 @@ function	script	F_VoteKafra	{
 		break;
 	case 2:
 		//if (lhz_boss < 17) {
-		//	mes "[Kafra Voting Staff]";
+		//	mes "[卡普拉服務]";
 		//	mes "Oh, I'm so sorry, but you";
 		//	mes "are currently not qualified to";
 		//	mes "vote. For voting qualification";
@@ -371,7 +371,7 @@ function	script	F_VoteKafra	{
 		//else {
 			if ($DTS_Result == 0) {
 				if (lhz_vote <= $DTS_VoteCount) {
-					mes "[Kafra Voting Staff]";
+					mes "[卡普拉服務]";
 					mes "We, the Kafra Corporation,";
 					mes "are planning to provide the";
 					mes "Dungeon Teleport Service";
@@ -391,7 +391,7 @@ function	script	F_VoteKafra	{
 						mes "^FF0000Al De Baran Clock Tower, Level 3 Lava Dungeon, Level 2^000000";
 					}
 					next;
-					mes "[Kafra Voting Staff]";
+					mes "[卡普拉服務]";
 					mes "If you are interested in";
 					mes "a Teleport Service to this";
 					mes "area, then please vote for";
@@ -400,7 +400,7 @@ function	script	F_VoteKafra	{
 					next;
 					switch(select("No:Yes")) {
 					case 1:
-						mes "[Kafra Voting Staff]";
+						mes "[卡普拉服務]";
 						mes "I understand. But if you";
 						mes "happen to change your mind,";
 						mes "you are welcome to come back";
@@ -410,7 +410,7 @@ function	script	F_VoteKafra	{
 					case 2:
 						set lhz_vote,$DTS_VoteCount+1;
 						set $DTS_KafraVotes,$DTS_KafraVotes+1;
-						mes "[Kafra Voting Staff]";
+						mes "[卡普拉服務]";
 						mes "Thanks for your vote!";
 						mes "We'll continue to do our best";
 						mes "to provide the highest quality";
@@ -420,7 +420,7 @@ function	script	F_VoteKafra	{
 					}
 				}
 				else {
-					mes "[Kafra Voting Staff]";
+					mes "[卡普拉服務]";
 					mes "I'm sorry, but you've ";
 					mes "already participated in";
 					mes "this election. When the next";
@@ -431,14 +431,14 @@ function	script	F_VoteKafra	{
 			}
 			else if ($DTS_Result == 3) {
 				if (lhz_vote <= $DTS_VoteCount) {
-					mes "[Kafra Voting Staff]";
+					mes "[卡普拉服務]";
 					mes "After totalling the number of";
 					mes "votes from the last election,";
 					mes "we have concluded that the";
 					mes "minimum voter participation";
 					mes "condition was not satisfied.";
 					next;
-					mes "[Kafra Voting Staff]";
+					mes "[卡普拉服務]";
 					mes "Therefore, another election to";
 					mes "determine which company will";
 					mes "provide the Dungeon Teleport";
@@ -460,7 +460,7 @@ function	script	F_VoteKafra	{
 						mes "^FF0000Al De Baran Clock Tower, Level 3 Lava Dungeon, Level 2^000000";
 					}
 					next;
-					mes "[Kafra Voting Staff]";
+					mes "[卡普拉服務]";
 					mes "If you are interested in";
 					mes "a Teleport Service to these";
 					mes "areas, then please vote for";
@@ -469,7 +469,7 @@ function	script	F_VoteKafra	{
 					next;
 					switch(select("No:Yes")) {
 					case 1:
-						mes "[Kafra Voting Staff]";
+						mes "[卡普拉服務]";
 						mes "I understand. But if you";
 						mes "happen to change your mind,";
 						mes "you are welcome to come back";
@@ -479,7 +479,7 @@ function	script	F_VoteKafra	{
 					case 2:
 						set lhz_vote,$DTS_VoteCount+1;
 						set $DTS_KafraVotes,$DTS_KafraVotes+1;
-						mes "[Kafra Voting Staff]";
+						mes "[卡普拉服務]";
 						mes "Thanks for your vote!";
 						mes "We'll continue to do our best";
 						mes "to provide the highest quality";
@@ -489,21 +489,21 @@ function	script	F_VoteKafra	{
 					}
 				}
 				else {
-					mes "[Kafra Voting Staff]";
+					mes "[卡普拉服務]";
 					mes "After totalling the number of";
 					mes "votes from the last election,";
 					mes "we have concluded that the";
 					mes "minimum voter participation";
 					mes "condition was not satisfied.";
 					next;
-					mes "[Kafra Voting Staff]";
+					mes "[卡普拉服務]";
 					mes "Therefore, another election to";
 					mes "determine which company will";
 					mes "provide the Dungeon Teleport";
 					mes "Service will be held. However,";
 					mes "since you've already voted, you cannot vote again in this election.";
 					next;
-					mes "[Kafra Voting Staff]";
+					mes "[卡普拉服務]";
 					mes "Your participation in these";
 					mes "elections is much appreciated,";
 					mes "and we encourage you to vote";
@@ -512,7 +512,7 @@ function	script	F_VoteKafra	{
 				}
 			}
 			else {
-				mes "[Kafra Voting Staff]";
+				mes "[卡普拉服務]";
 				mes "I'm sorry, but there are";
 				mes "no elections taking place at";
 				mes "this time. When the polls are";
@@ -524,7 +524,7 @@ function	script	F_VoteKafra	{
 		break;
 	case 3:
 		if ($DTS_Result == 2) {
-			mes "[Kafra Voting Staff]";
+			mes "[卡普拉服務]";
 			mes "Thank you for choosing the";
 			mes "Dungeon Teleport Service.";
 			mes "Please keep in mind that the";
@@ -542,7 +542,7 @@ function	script	F_VoteKafra	{
 						end;
 					}
 					else {
-						mes "[Kafra Voting Staff]";
+						mes "[卡普拉服務]";
 						mes "I'm sorry, but you don't";
 						mes "have enough money to pay";
 						mes "the 4,000 zeny fee to teleport";
@@ -551,7 +551,7 @@ function	script	F_VoteKafra	{
 					}
 					break;
 				case 2:
-					mes "[Kafra Voting Staff]";
+					mes "[卡普拉服務]";
 					mes "We, here at Kafra Corporation,";
 					mes "are always endeavoring to provide you with the best services. We hope that we meet your adventuring needs and standards of excellence.";
 					break;
@@ -567,7 +567,7 @@ function	script	F_VoteKafra	{
 						end;
 					}
 					else {
-						mes "[Kafra Voting Staff]";
+						mes "[卡普拉服務]";
 						mes "I'm sorry, but you don't";
 						mes "have enough money to pay";
 						mes "the 4,000 zeny fee to teleport";
@@ -583,7 +583,7 @@ function	script	F_VoteKafra	{
 						end;
 					}
 					else {
-						mes "[Kafra Voting Staff]";
+						mes "[卡普拉服務]";
 						mes "I'm sorry, but you don't";
 						mes "have enough money to pay";
 						mes "the 4,000 zeny fee to teleport";
@@ -592,7 +592,7 @@ function	script	F_VoteKafra	{
 					}
 					break;
 				case 3:
-					mes "[Kafra Voting Staff]";
+					mes "[卡普拉服務]";
 					mes "We, here at Kafra Corporation,";
 					mes "are always endeavoring to provide you with the best services. We hope that we meet your adventuring needs and standards of excellence.";
 					break;
@@ -608,7 +608,7 @@ function	script	F_VoteKafra	{
 						end;
 					}
 					else {
-						mes "[Kafra Voting Staff]";
+						mes "[卡普拉服務]";
 						mes "I'm sorry, but you don't";
 						mes "have enough money to pay";
 						mes "the 4,000 zeny fee to teleport";
@@ -624,7 +624,7 @@ function	script	F_VoteKafra	{
 						end;
 					}
 					else {
-						mes "[Kafra Voting Staff]";
+						mes "[卡普拉服務]";
 						mes "I'm sorry, but you don't";
 						mes "have enough money to pay";
 						mes "the 4,000 zeny fee to teleport";
@@ -640,7 +640,7 @@ function	script	F_VoteKafra	{
 						end;
 					}
 					else {
-						mes "[Kafra Voting Staff]";
+						mes "[卡普拉服務]";
 						mes "I'm sorry, but you don't";
 						mes "have enough money to pay";
 						mes "the 4,000 zeny fee to teleport";
@@ -649,7 +649,7 @@ function	script	F_VoteKafra	{
 					}
 					break;
 				case 4:
-					mes "[Kafra Voting Staff]";
+					mes "[卡普拉服務]";
 					mes "We, here at Kafra Corporation,";
 					mes "are always endeavoring to provide you with the best services. We hope that we meet your adventuring needs and standards of excellence.";
 					break;
@@ -657,7 +657,7 @@ function	script	F_VoteKafra	{
 			}
 		}
 		else if ($DTS_Result == 1) {
-			mes "[Kafra Voting Staff]";
+			mes "[卡普拉服務]";
 			mes "I'm sorry, but because of";
 			mes "the results from the most";
 			mes "recent election, Cool Event";
@@ -665,7 +665,7 @@ function	script	F_VoteKafra	{
 			mes "the Dungeon Teleport Service. We apologize for the inconvenience.";
 		}
 		else {
-			mes "[Kafra Voting Staff]";
+			mes "[卡普拉服務]";
 			mes "I'm sorry, but the";
 			mes "Dungeon Teleport Service";
 			mes "is not active during the voting";
@@ -675,7 +675,7 @@ function	script	F_VoteKafra	{
 		}
 		break;
 	case 4:
-		mes "[Kafra Voting Staff]";
+		mes "[卡普拉服務]";
 		mes "We, here at Kafra Corporation,";
 		mes "are always endeavoring to provide you with the best services. We hope that we meet your adventuring needs and standards of excellence.";
 		break;
@@ -685,28 +685,28 @@ function	script	F_VoteKafra	{
 	end;
 }
 
-yuno,162,191,4	script	Kafra Voting Staff#yuno	861,{
+yuno,162,191,4	script	卡普拉服務#yuno	861,{
 	callfunc "F_VoteKafra",9;
 }
-prontera,164,125,4	script	Kafra Voting Staff#prt	116,{
+prontera,164,125,4	script	卡普拉服務#prt	116,{
 	callfunc "F_VoteKafra",2;
 }
-moc_ruins,104,133,4	script	Kafra Voting Staff#moc	116,{
+moc_ruins,104,133,4	script	卡普拉服務#moc	116,{
 	callfunc "F_VoteKafra",2;
 }
-geffen,122,37,4	script	Kafra Voting Staff#gef	116,{
+geffen,122,37,4	script	卡普拉服務#gef	116,{
 	callfunc "F_VoteKafra",2;
 }
-payon,158,182,4	script	Kafra Voting Staff#pay	116,{
+payon,158,182,4	script	卡普拉服務#pay	116,{
 	callfunc "F_VoteKafra",2;
 }
-alberta,119,70,4	script	Kafra Voting Staff#alb	116,{
+alberta,119,70,4	script	卡普拉服務#alb	116,{
 	callfunc "F_VoteKafra",2;
 }
-aldebaran,145,102,4	script	Kafra Voting Staff#alde	116,{
+aldebaran,145,102,4	script	卡普拉服務#alde	116,{
 	callfunc "F_VoteKafra",2;
 }
-lighthalzen,163,60,4	script	Kafra Voting Staff#lght	861,{
+lighthalzen,163,60,4	script	卡普拉服務#lght	861,{
 	callfunc "F_VoteKafra",9;
 }
 

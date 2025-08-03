@@ -33373,6 +33373,49 @@ BUILDIN_FUNC(whodropitem) {
 }
 #endif // Pandas_ScriptCommand_WhoDropItem
 
+/**
+ * 指令: useitem_safe
+ *
+ * 描述: 安全地使用指定的道具, 若道具不存在或無法使用則返回失敗，一次只用一個
+ *
+ * 用法: useitem_safe <道具編號>;
+ * 回傳: 成功回傳 1, 失敗回傳 0
+ */
+BUILDIN_FUNC(useitem_safe) {
+	struct map_session_data *sd;
+	int item_id = script_getnum(st, 2);
+
+	if (!script_rid2sd(sd)) {
+		script_pushint(st, 0); // 無效角色
+		return SCRIPT_CMD_FAILURE;
+	}
+
+	struct item_data *id = itemdb_search(item_id);
+	if (!id) {
+		script_pushint(st, 0); // 無此道具
+		return SCRIPT_CMD_FAILURE;
+	}
+
+	// 從玩家背包中尋找 item_id 的索引位置後呼叫使用函式
+	for (int i = 0; i < MAX_INVENTORY; i++) {
+		struct item *it = &sd->inventory.u.items_inventory[i];
+		if (it->nameid == item_id && it->amount > 0) {
+			// 呼叫核心函式使用道具
+			if (pc_useitem(sd, i) == 0) {
+				script_pushint(st, 1); // 使用成功
+				return SCRIPT_CMD_SUCCESS;
+			} else {
+				break; // 使用失敗（如不能用）
+			}
+		}
+	}
+
+	script_pushint(st, 0); // 沒有該道具或使用失敗
+	return SCRIPT_CMD_FAILURE;
+}
+
+
+
 // PYHELP - SCRIPTCMD - INSERT POINT - <Section 2>
 
 /// script command definitions

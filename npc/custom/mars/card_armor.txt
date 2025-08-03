@@ -1,0 +1,25 @@
+﻿prontera,105,69,5	script	卡片(鎧甲)商人	100,{
+	mes "[卡片(鎧甲)商人]";
+	mes "需要什麼卡片呢？";
+	callshop "CardArmorItem01", 1;
+	end;
+}
+
+-	script	card_armor_seller_init	-1,{
+	OnInit:
+		// 初始化空的 shop 商店
+		npcshopdelitem "CardArmorItem01", 501; // 移除預設垃圾道具
+
+		npcshopadditem "CardArmorItem01", 4451, 100000; // 骷髏觸角魔
+		npcshopadditem "CardArmorItem01", 4456, 100000; // 尼德霍格幻影卡
+		npcshopadditem "CardArmorItem01", 4457, 100000; // 夜勝魔
+		npcshopadditem "CardArmorItem01", 4561, 100000; // 闇●智者 西里亞
+		npcshopadditem "CardArmorItem01", 4602, 100000; // 覺醒闇答萊屍
+		npcshopadditem "CardArmorItem01", 4302, 100000; // 塔奧群卡
+		npcshopadditem "CardArmorItem01", 4408, 100000; // 幽暗夢魘
+		npcshopadditem "CardArmorItem01", 4652, 100000; // 滅絕古埃及王
+
+		end;
+}
+
+-	shop	CardArmorItem01	-1,501:0

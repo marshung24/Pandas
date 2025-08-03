@@ -42,12 +42,12 @@
 
 valkyrie,48,86,4	script	Valkyrie#	811,{
 	if (ADVJOB != 0 || Upper == 1) {
-		mes "[Valkyrie]";
+		mes "[女武神]";
 		mes "Welcome";
 		mes "to Valhalla,";
 		mes "the Hall of Honor.";
 		next;
-		mes "[Valkyrie]";
+		mes "[女武神]";
 		mes "Please make";
 		mes "yourself comfortable";
 		mes "while you are here.";
@@ -55,48 +55,48 @@ valkyrie,48,86,4	script	Valkyrie#	811,{
 		close;
 	}
 	else if (BaseLevel > 98 && JobLevel > 49 && Class >= Job_Knight && Class <= Job_Crusader2) {
-		mes "[Valkyrie]";
+		mes "[女武神]";
 		mes "Welcome";
 		mes "to Valhalla,";
 		mes "the Hall of Honor.";
 		next;
-		mes "[Valkyrie]";
+		mes "[女武神]";
 		mes "You will now end";
 		mes "your present life and";
 		mes "begin an entirely new life.";
 		mes "Honor to the warriors!";
 		next;
 		if (Weight > 0 || Zeny > 0 || checkcart() != 0 || checkfalcon() != 0 || checkriding() != 0) {
-			mes "[Valkyrie]";
-			mes "There are a few things you must";
-			mes "do before we start. You must";
-			mes "first empty your mind and body.";
-			mes "Honor comes when you abandon";
-			mes "all your selfish desires...";
+			mes "[女武神]";
+			mes "您必須有幾件事";
+			mes "在開始之前要做。你必須";
+			mes "首先要清空你的思想和身體。";
+			mes "當你放棄時，榮譽來了";
+			mes "你所有的自私慾望...";
 			next;
-			mes "[Valkyrie]";
-			mes "You cannot take anything with you to the next life. Your items, zeny, pets and Pushcart all have to be left behind.";
+			mes "[女武神]";
+			mes "您不能隨身攜帶任何東西。您的物品，Zeny，Pets和Pusphcart都必須留在後面。";
 			next;
-			mes "[Valkyrie]";
-			mes "When you are ready";
-			mes "please return to me,";
-			mes "brave adventurer.";
+			mes "[女武神]";
+			mes "當你準備好";
+			mes "請返回我，";
+			mes "勇敢的冒險家。";
 			close2;
 			warp "yuno_in02",93,205;
 			end;
 		}
 		else {
-			mes "[Valkyrie]";
+			mes "[女武神]";
 			mes "I see you've already";
 			mes "released yourself from";
 			mes "all worldy attachments,";
 			mes ""+ strcharinfo(0) +".";
 			next;
-			mes "[Valkyrie]";
+			mes "[女武神]";
 			mes "That's an admirable attitude for an adventurer such as yourself. Honor comes when you abandon all personal desires for the sake of mankind.";
 			next;
 			if (SkillPoint) {
-				mes "[Valkyrie]";
+				mes "[女武神]";
 				mes "Hmm... I sense that you have";
 				mes "some lingering attachment or";
 				mes "unfinished business in your";
@@ -106,42 +106,42 @@ valkyrie,48,86,4	script	Valkyrie#	811,{
 				warp "yuno_in02",93,205;
 				end;
 			}
-			mes "[Valkyrie]";
+			mes "[女武神]";
 			mes "Now, let me remove all";
 			mes "of your present memories...";
 			mes "However, you will be able to";
 			mes "remember the most honorable";
 			mes "moments of this life.";
 			next;
-			mes "[Valkyrie]";
+			mes "[女武神]";
 			mes "With one,";
 			mes "I will ask the";
 			mes "goddess Urd to remove";
 			mes "all of your present";
 			mes "memories.";
 			next;
-			mes "[Valkyrie]";
+			mes "[女武神]";
 			mes "With two,";
 			mes "I will ask the";
 			mes "goddess Verdandi to keep";
 			mes "and record the most honorable moments of your present life.";
 			next;
-			mes "[Valkyrie]";
+			mes "[女武神]";
 			mes "With three,";
 			mes "I will ask the";
 			mes "goddess Skuld to";
 			mes "guide you to your";
 			mes "next life.";
 			next;
-			mes "[Valkyrie]";
+			mes "[女武神]";
 			mes "One...";
 			callfunc "F_ClearJobVar";
 			next;
-			mes "[Valkyrie]";
+			mes "[女武神]";
 			mes "One...";
 			mes "Two......";
 			next;
-			mes "[Valkyrie]";
+			mes "[女武神]";
 			mes "One...";
 			mes "Two......";
 			mes "And Three.";
@@ -155,7 +155,7 @@ valkyrie,48,86,4	script	Valkyrie#	811,{
 			skill "NV_TRICKDEAD",1,SKILL_PERM;
 			completequest 1000;
 			next;
-			mes "[Valkyrie]";
+			mes "[女武神]";
 			mes "Congratulations.";
 			mes "You are now reborn";
 			mes "into a brand new life.";
@@ -164,10 +164,10 @@ valkyrie,48,86,4	script	Valkyrie#	811,{
 			getitem 1202,1; //Knife_
 			getitem 2302,1; //Cotton_Shirt_
 			next;
-			mes "[Valkyrie]";
+			mes "[女武神]";
 			mes "I wish that the release the goddess Urd has granted you proves to be a blessing. I hope that the memories Verdandi has recorded will always honor you.";
 			next;
-			mes "[Valkyrie]";
+			mes "[女武神]";
 			mes "And I pray that the new life to which the goddess Skuld will guide you will be even more honorable than your last.";
 			close2;
 			switch (ADVJOB) {
@@ -199,12 +199,12 @@ valkyrie,48,86,4	script	Valkyrie#	811,{
 		}
 	}
 	else {
-		mes "[Valkyrie]";
+		mes "[女武神]";
 		mes "Welcome";
 		mes "to Valhalla,";
 		mes "the Hall of Honor.";
 		next;
-		mes "[Valkyrie]";
+		mes "[女武神]";
 		mes "Unfortunately, you have not yet been invited here. I ask you to leave immediately. Honor to the warriors!";
 		close2;
 		warp "yuno_in02",93,205;

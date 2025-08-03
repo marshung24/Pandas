@@ -1,0 +1,21 @@
+﻿prontera,105,72,5	script	卡片(飾品)商人	100,{
+	mes "[卡片(飾品)商人]";
+	mes "需要什麼卡片呢？";
+	callshop "CardAccessoriesItem01", 1;
+	end;
+}
+
+-	script	card_accessories_seller_init	-1,{
+	OnInit:
+		// 初始化空的 shop 商店
+		npcshopdelitem "CardAccessoriesItem01", 501; // 移除預設垃圾道具
+
+		npcshopadditem "CardAccessoriesItem01", 4577, 100000; // 埃維亞
+		npcshopadditem "CardAccessoriesItem01", 27125, 100000; // 無頭騾
+
+		end;
+}
+
+-	shop	CardAccessoriesItem01	-1,501:0
+
+

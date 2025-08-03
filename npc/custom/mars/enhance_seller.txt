@@ -1,0 +1,29 @@
+﻿prontera,108,84,5	script	強化藥品商人	100,{
+	mes "[強化藥品商人]";
+	mes "需要什麼藥品呢？";
+	callshop "EnhanceItem01", 1;
+	end;
+}
+
+-	script	enhance_seller_init	-1,{
+	OnInit:
+		// 初始化空的 shop 商店
+		npcshopdelitem "EnhanceItem01", 501; // 移除預設垃圾道具
+
+				npcshopadditem "EnhanceItem01", 12269, 1000; // 救命丹(紅)
+				npcshopadditem "EnhanceItem01", 12270, 1000; // 救命丹(黃)
+				npcshopadditem "EnhanceItem01", 12272, 1000; // 軍備乾糧B
+				npcshopadditem "EnhanceItem01", 12273, 1000; // 軍備乾糧C
+				npcshopadditem "EnhanceItem01", 12414, 1000; // 瓜拿那糖果
+				npcshopadditem "EnhanceItem01", 12418, 1000; // 揮擊藥水
+				npcshopadditem "EnhanceItem01", 12419, 1000; // 魔力藥水
+				npcshopadditem "EnhanceItem01", 12596, 1000; // 魔力糖果
+				npcshopadditem "EnhanceItem01", 14614, 1000; // 特級防禦藥水
+				npcshopadditem "EnhanceItem01", 23475, 1000; // 極限藥水
+				npcshopadditem "EnhanceItem01", 12514, 1000; // 研磨劑
+				npcshopadditem "EnhanceItem01", 7776, 1000; // 健身房會員券
+
+		end;
+}
+
+-	shop	EnhanceItem01	-1,501:0

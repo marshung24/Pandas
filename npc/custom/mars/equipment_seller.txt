@@ -1,0 +1,28 @@
+﻿prontera,102,66,5	script	裝備商人	100,{
+	mes "[裝備商人]";
+	mes "需要什麼裝備呢？";
+	callshop "EquipmentItem01", 1;
+	end;
+}
+
+-	script	equipment_seller_init	-1,{
+	OnInit:
+		// 初始化空的 shop 商店
+		npcshopdelitem "EquipmentItem01", 501; // 移除預設垃圾道具
+
+		npcshopadditem "EquipmentItem01", 5966 ,100000; // 柯杜威之耳
+		npcshopadditem "EquipmentItem01", 19249 ,100000; // 魔術電路
+		npcshopadditem "EquipmentItem01", 2908 ,100000; // 光之戒指
+		npcshopadditem "EquipmentItem01", 22171 ,100000; // 古代英雄戰靴
+		npcshopadditem "EquipmentItem01", 2198 ,100000; // 守護精靈神盾
+		npcshopadditem "EquipmentItem01", 15279 ,100000; // 智慧涌現魔甲
+		npcshopadditem "EquipmentItem01", 2909 ,100000; // 暗之戒指
+		npcshopadditem "EquipmentItem01", 20966 ,100000; // 時光智慧斗篷
+		npcshopadditem "EquipmentItem01", 26118 ,100000; // 古代英雄魔杖
+		npcshopadditem "EquipmentItem01", 19299 ,100000; // 神木嫩葉
+		npcshopadditem "EquipmentItem01", 19086 ,100000; // 機械電眼
+
+		end;
+}
+
+-	shop	EquipmentItem01	-1,501:0

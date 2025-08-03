@@ -1,0 +1,22 @@
+﻿prontera,105,54,5	script	卡片(武器)商人	100,{
+	mes "[卡片(武器)商人]";
+	mes "需要什麼卡片呢？";
+	callshop "CardWeaponItem01", 1;
+	end;
+}
+
+-	script	card_weapon_seller_init	-1,{
+	OnInit:
+		// 初始化空的 shop 商店
+		npcshopdelitem "CardWeaponItem01", 501; // 移除預設垃圾道具
+
+		npcshopadditem "CardWeaponItem01", 4477, 100000; // 地獄阿修羅機械戰士
+		npcshopadditem "CardWeaponItem01", 4440, 100000; // 強化行妖術者
+		npcshopadditem "CardWeaponItem01", 4607, 100000; // 頑靈惡童
+		npcshopadditem "CardWeaponItem01", 4625, 100000; // 時間支配者
+		npcshopadditem "CardWeaponItem01", 4692, 100000; // 真●妖術師
+
+		end;
+}
+
+-	shop	CardWeaponItem01	-1,501:0

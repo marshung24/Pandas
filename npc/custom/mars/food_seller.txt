@@ -1,0 +1,34 @@
+﻿prontera,105,84,5	script	料理商人	100,{
+	mes "[料理商人]";
+	mes "需要什麼料理呢？";
+	callshop "FoodsItem01", 1;
+	end;
+}
+
+-	script	food_seller_init	-1,{
+	OnInit:
+		// 初始化空的 shop 商店
+		npcshopdelitem "FoodsItem01", 501; // 移除預設垃圾道具
+
+		npcshopadditem "FoodsItem01", 12429, 5000; // 烤野豬
+		npcshopadditem "FoodsItem01", 12430, 5000; // 狼血雞尾酒
+		npcshopadditem "FoodsItem01", 12431, 5000; // 米洛斯燒肉
+		npcshopadditem "FoodsItem01", 12432, 5000; // 小雪獸冰茶
+		npcshopadditem "FoodsItem01", 12433, 5000; // 捕蟲草藥草煎
+		npcshopadditem "FoodsItem01", 12434, 5000; // 畢帝特龍尾麵
+		npcshopadditem "FoodsItem01", 12202, 5000; // 力量料理
+		npcshopadditem "FoodsItem01", 12203, 5000; // 敏捷料理
+		npcshopadditem "FoodsItem01", 12204, 5000; // 智力料理
+		npcshopadditem "FoodsItem01", 12205, 5000; // 靈巧料理
+		npcshopadditem "FoodsItem01", 12206, 5000; // 幸運料理
+		npcshopadditem "FoodsItem01", 12207, 5000; // 體力料理
+		npcshopadditem "FoodsItem01", 12379, 5000; // 教皇餅乾
+		npcshopadditem "FoodsItem01", 12327, 5000; // 幸運配方
+		npcshopadditem "FoodsItem01", 12328, 5000; // 幸運配方
+		npcshopadditem "FoodsItem01", 14608, 5000; // 滿漢全席
+		npcshopadditem "FoodsItem01", 12437, 5000; // 攻速增加濃縮汁
+
+		end;
+}
+
+-	shop	FoodsItem01	-1,501:0

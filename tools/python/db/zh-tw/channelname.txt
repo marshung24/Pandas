@@ -1,4 +1,4 @@
-#global,#世界
+﻿#global,#世界
 [Global],[世界]
 #support,#客服
 [Support],[客服]

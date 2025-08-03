@@ -1,0 +1,22 @@
+﻿prontera,105,66,5	script	卡片(披肩)商人	100,{
+	mes "[卡片(披肩)商人]";
+	mes "需要什麼卡片呢？";
+	callshop "CardCapeItem01", 1;
+	end;
+}
+
+-	script	card_cape_seller_init	-1,{
+	OnInit:
+		// 初始化空的 shop 商店
+		npcshopdelitem "CardCapeItem01", 501; // 移除預設垃圾道具
+
+		npcshopadditem "CardCapeItem01", 4133, 100000; // 幽靈劍士
+		npcshopadditem "CardCapeItem01", 4576, 100000; // 喬伊亞
+		npcshopadditem "CardCapeItem01", 4629, 100000; // 邪靈長老
+		npcshopadditem "CardCapeItem01", 4657, 100000; // 滅絕狂暴木乃伊
+		npcshopadditem "CardCapeItem01", 4671, 100000; // 闇●妖術師 西里亞
+
+		end;
+}
+
+-	shop	CardCapeItem01	-1,501:0

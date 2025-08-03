@@ -1,0 +1,126 @@
+﻿prontera,116,79,5	script	背包管理員	117,{
+
+	mes "[背包管理員]";
+	mes "你要做什麼？";
+	percentheal 100, 100;
+	next;
+	switch(select("整理背包:打開倉庫:儲存位置:查看補貨清單:記錄消耗品清單:取消")) {
+
+	// === 整理背包（補貨 + 存倉） ===
+	case 1:
+		if (getarraysize(@restock_ids) == 0) {
+			mes "尚未設定補貨清單。請先選擇『記憶目前狀態』。";
+			close;
+		}
+
+
+		mes "正在打開倉庫...";
+		// openstorage;
+		getstoragelist; // 這會產生 @inventorylist_id, @inventorylist_amount 等倉庫資料
+
+		// === 補貨階段（從倉庫模擬取出）===
+		mes "[整理背包]";
+	for (.@i = 0; .@i < getarraysize(@restock_ids); .@i++) {
+		.@item_id = @restock_ids[.@i];
+		.@target  = @restock_amounts[.@i];
+		.@have    = countitem(.@item_id);
+
+		// === 補貨 ===
+		if (.@have < .@target) {
+			.@need = .@target - .@have;
+
+			mes "" + "[" + .@item_id + "]" + getitemname(.@item_id) + " 目前有 " + .@current_amount + " 個，需要補充 " + .@need + " 個。";
+
+
+			// 檢查倉庫中有沒有該物品
+			.@in_storage = 0;
+			for (.@j = 0; .@j < @inventorylist_count; .@j++) {
+				if (@inventorylist_id[.@j] == .@item_id) {
+					.@in_storage = @inventorylist_amount[.@j];
+					break;
+				}
+			}
+
+			// 如果倉庫中有足夠的物品，則模擬取出
+			if (.@in_storage > 0) {
+				.@take = (.@in_storage >= .@need) ? .@need : .@in_storage;
+				storagedelitem .@item_id, .@take;
+				getitem .@item_id, .@take;
+				mes "補充 " + getitemname(.@item_id) + " × " + .@take;
+			} else {
+				mes getitemname(.@item_id) + " 在倉庫中不足，無法補貨。";
+			}
+		}
+
+		// === 模擬存入多餘數量 ===
+		else if (.@have > .@target) {
+			.@excess = .@have - .@target;
+
+			delitem .@item_id, .@excess;
+			storagegetitem .@item_id, .@excess; // 在 PandasWS 中為「模擬放入倉庫」
+			mes "存入多的： " + getitemname(.@item_id) + " x " + .@excess;
+		}
+	}
+
+		mes "整理完成！";
+		close;
+
+	// === 打開倉庫 ===
+	case 2:
+		openstorage;
+		close;
+
+	// === 儲存位置 ===
+	case 3:
+		savepoint "prontera",110,80,1,1;
+		close;
+
+	// === 查看補貨清單 ===
+	case 4:
+		mes "[補貨清單]";
+		if (getarraysize(@restock_ids) == 0) {
+			mes "你尚未設定補貨清單。";
+		} else {
+			for (.@i = 0; .@i < getarraysize(@restock_ids); .@i++) {
+				mes "- " + "[" + @restock_ids[.@i] + "]" + getitemname(@restock_ids[.@i]) + " × " + @restock_amounts[.@i];
+			}
+		}
+
+		close;
+
+	// === 記憶目前狀態（只記錄消耗品） ===
+	case 5:
+		// 清除原本的補貨設定
+		deletearray @restock_ids;
+		deletearray @restock_amounts;
+
+		// 取得玩家目前背包中的所有物品資訊
+		getinventorylist;
+
+		// 將每個物品的 ID 與數量存進 @restock_ids 與 @restock_amounts 陣列中
+		for (.@i = 0; .@i < @inventorylist_count; .@i++) {
+			.@item_id = @inventorylist_id[.@i];
+			.@amount  = @inventorylist_amount[.@i];
+			.@type = getiteminfo(.@item_id, ITEMINFO_TYPE);
+
+
+			// 只記錄「消耗品」類型（道具類型 0,2,3）
+			if ((.@type == 0 || .@type == 2 || .@type == 3) && .@amount > 0) {
+				setarray @restock_ids[getarraysize(@restock_ids)], .@item_id;
+				setarray @restock_amounts[getarraysize(@restock_amounts)], .@amount;
+			}
+		}
+
+		mes "[背包管理員]";
+		mes "已記錄你背包中的消耗品作為補貨清單：";
+		for (.@i = 0; .@i < getarraysize(@restock_ids); .@i++) {
+			mes "- " + "[" + @restock_ids[.@i] + "]" + getitemname(@restock_ids[.@i]) + " × " + @restock_amounts[.@i];
+		}
+		close;
+
+	// === 取消 ===
+	case 6:
+		mes "再見～";
+		close;
+	}
+}

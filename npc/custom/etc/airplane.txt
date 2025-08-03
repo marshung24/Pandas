@@ -239,7 +239,7 @@ function	script	F_Porter	{
 
 Board:
 	mes "^FF0000[Porter]^000000";
-	mes "The plane is currently ported.  Would you like to board?";
+	mes "飛機現在已停靠。你想登機嗎？";
 	next;
 	menu "Yes.",L_Yes,"No.",L_Nope,"View Hourly Itinerary.",Itin;
 
@@ -254,8 +254,8 @@ L_Nope:
 
 Notime:
 	mes "^FF0000[Porter]^000000";
-	if(Sex==SEX_FEMALE) mes "Sorry, ma'am, but the plane currently isn't ported.  However, you can view the airplane's hourly itinerary.";
-	else mes "Sorry, sir, but the plane currently isn't ported.  However, you can view the airplane's hourly itinerary.";
+	if(Sex==SEX_FEMALE) mes "對不起，女士，但目前沒有停靠中的飛機。但是，您可以查看飛機的小時行程。";
+	else mes "抱歉，先生，但目前沒有停靠中的飛機。但是，您可以查看飛機的小時行程。";
 	next;
 	menu "Yes, please.",Itin,"No thanks.",L_Nope;
 	close;

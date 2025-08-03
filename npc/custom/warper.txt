@@ -24,13 +24,13 @@ function Go; function Disp; function Pick; function Restrict;
 // --------------------------------------------------
 
 menu	"Last Warp ^777777["+lastwarp$+"]^000000",-,
-    	" ~ Towns",Towns,
-    	" ~ Fields",Fields,
-    	" ~ Dungeons",Dungeons,
-    	" ~ Guild Castles",Castles,
-    	" ~ Guild Dungeons",Guild_Dungeons,
-    	" ~ Instances",Instances,
-    	" ~ Special Areas",Special;
+    	" ~ 城鎮",Towns,
+    	" ~ 原野",Fields,
+    	" ~ 地牢",Dungeons,
+    	" ~ 公會城堡",Castles,
+    	" ~ 公會地牢",Guild_Dungeons,
+    	" ~ 副本",Instances,
+    	" ~ 特殊區域",Special;
 
 	if (lastwarp$ == "")
 		message strcharinfo(0),"You haven't warped anywhere yet.";
@@ -126,15 +126,16 @@ function Restrict {
 // --------------------------------------------------
 	Towns:
 // --------------------------------------------------
-menu	"Prontera",T1, "Alberta",T2, "Aldebaran",T3, "Amatsu",T4, "Ayothaya",T5,
-    	"Brasilis",T6, "Comodo",T7, "Dewata",T8, "Eclage",T9, "Einbech",T10,
-		"Einbroch",T11, "El Dicastes",T12, "Geffen",T13, "Hugel",T14, "Ice Castle",T15,
-		"Izlude",T16, "Jawaii",T17, "Juno",T18, "Kunlun",T19, "Lasagna",T20,
-		"Lighthalzen",T21, "Luoyang",T22, "Lutie",T23, "Malangdo",T24, "Malaya",T25,
-		"Manuk",T26, "Midgarts Expedition Camp",T27, "Mora",T28, "Morocc",T29, "Moscovia",T30,
-		"Nameless Island (Day)",T31, "Nameless Island (Night)",T32, "Niflheim",T33, "Payon",T34, "Rachel",T35,
-		"Rockridge",T36, "Special Security Area, Cor",T37, "Splendide",T38, "Thor Camp",T39, "Umbala",T40,
-		"Varmundt's Mansion",T41, "Veins",T42, "Verus Findspot",T43, "Wolf Village",T44;
+menu	"普隆德拉 Prontera",T1, "艾爾貝塔 Alberta",T2, "艾爾帕蘭 Aldebaran",T3, "天安 Amatsu",T4, "阿育泰雅 Ayothaya",T5,
+    	"布拉基利斯 Brasilis",T6, "克魔多 Comodo",T7, "帝瓦他 Dewata",T8, "艾克雷奇 Eclage",T9, "愛音貝希 Einbech",T10,
+		"愛音布羅克 Einbroch",T11, "艾爾迪卡斯特 El Dicastes",T12, "吉芬 Geffen",T13, "休吉爾 Hugel",T14, "冰雪城 Ice Castle",T15,
+		"伊斯魯德 Izlude",T16, "夏威夷 Jawaii",T17, "朱諾 Juno",T18, "崑崙 Kunlun",T19, "拉薩尼亞 Lasagna",T20,
+		"雷根貝勒 Lighthalzen",T21, "洛陽 Luoyang",T22, "魯蒂 Lutie",T23, "馬朗多 Malangdo",T24, "瑪拉雅 Malaya",T25,
+		"馬納克 Manuk",T26, "密德加爾特遠征營 Midgarts Expedition Camp",T27, "莫拉 Mora",T28, "摩拉克 Morocc",T29, "莫斯科比亞 Moscovia",T30,
+		"無名島（白天）Nameless Island (Day)",T31, "無名島（夜晚）Nameless Island (Night)",T32, "尼芙菲姆 Niflheim",T33, "培羅 Payon",T34, "拉赫 Rachel",T35,
+		"搖滾之丘 Rockridge",T36, "特殊警備區域 科爾 Special Security Area, Cor",T37, "斯普蘭迪德 Splendide",T38, "索爾營地 Thor Camp",T39, "烏姆巴拉 Umbala",T40,
+		"巴爾蒙特宅邸 Varmundt's Mansion",T41, "維恩斯 Veins",T42, "貝勒斯挖掘地 Verus Findspot",T43, "狼之村 Wolf Village",T44;
+
 
 T1: Go("prontera",155,183);
 T2: Go("alberta",28,234);
@@ -199,17 +200,17 @@ T44: Restrict("RE");
 	Fields:
 // --------------------------------------------------
 @f = true;
-menu	"Amatsu Fields",F1, "Ayothaya Fields",F2, "Bifrost Fields", F3,
-    	"Brasilis Fields",F4, "Comodo Fields",F5, "Dewata Fields",F6,
-    	"Eclage Fields",F7, "Einbroch Fields",F8, "El Dicastes Fields",F9,
-    	"Frozen Scale Fields",F10, "Geffen Fields",F11, "Grey Wolf Forest",F12,
-		"Hugel Fields",F13, "Juno Fields",F14, "Kiwawa Desert",F15,
-		"Kunlun Fields",F16, "Lasagna Fields",F17, "Lighthalzen Fields",F18,
-		"Luoyang Field",F19, "Lutie Field",F20, "Malaya Fields",F21,
-		"Manuk Fields",F22, "Mjolnir Fields",F23, "Moscovia Fields",F24,
-		"Niflheim Fields",F25, "Payon Forests",F26, "Prontera Fields",F27,
-		"Rachel Fields",F28, "Sograt Deserts",F29, "Splendide Fields",F30,
-		"Umbala Fields",F31, "Veins Fields",F32;
+menu	"天安郊外 Amatsu Fields",F1, "阿育泰雅郊外 Ayothaya Fields",F2, "比夫羅斯郊外 Bifrost Fields", F3,
+    	"布拉基利斯郊外 Brasilis Fields",F4, "克魔多郊外 Comodo Fields",F5, "帝瓦他郊外 Dewata Fields",F6,
+    	"艾克雷奇郊外 Eclage Fields",F7, "艾恩布羅克郊外 Einbroch Fields",F8, "迪卡斯特郊外 El Dicastes Fields",F9,
+    	"冰鱗原野 Frozen Scale Fields",F10, "吉芬郊外 Geffen Fields",F11, "灰狼森林 Grey Wolf Forest",F12,
+		"休格爾郊外 Hugel Fields",F13, "朱諾郊外 Juno Fields",F14, "奇瓦瓦沙漠 Kiwawa Desert",F15,
+		"崑崙郊外 Kunlun Fields",F16, "拉薩尼亞郊外 Lasagna Fields",F17, "雷根貝勒郊外 Lighthalzen Fields",F18,
+		"洛陽郊外 Luoyang Field",F19, "魯蒂郊外 Lutie Field",F20, "馬來亞郊外 Malaya Fields",F21,
+		"馬納克郊外 Manuk Fields",F22, "妙勒尼爾山道 Mjolnir Fields",F23, "莫斯科比亞郊外 Moscovia Fields",F24,
+		"尼芙菲姆郊外 Niflheim Fields",F25, "培羅森林 Payon Forests",F26, "普隆德拉郊外 Prontera Fields",F27,
+		"拉赫郊外 Rachel Fields",F28, "索格拉特沙漠 Sograt Deserts",F29, "斯普蘭迪德郊外 Splendide Fields",F30,
+		"烏姆巴拉郊外 Umbala Fields",F31, "維恩斯郊外 Veins Fields",F32;
 
 F1: setarray @c[2],190,197;
 	Disp("Amatsu Field",1,1); Pick("ama_fild");
@@ -304,24 +305,24 @@ F32: Restrict("Pre-RE",5);
 	Dungeons:
 // --------------------------------------------------
 @d = true;
-menu	"Abandoned Lab Amicitia",D1, "Abyss Lakes",D2, "Amatsu Dungeon",D3,
-		"Anthell",D4, "Ayothaya Dungeon",D5, "Beach Dungeon",D6,
-		"Bifrost Tower",D7, "Bio Labs",D8, "Brasilis Dungeon",D9,
-		"Byalan Dungeon",D10, "Clock Tower",D11, "Coal Mines",D12,
-		"Culvert",D13, "Cursed Abbey",D14, "Dewata Dungeon",D15,
-		"Einbroch Dungeon",D16, "Flame Basin",D17, "Gefenia",D18,
-		"Geffen Dungeon",D19, "Glast Heim",D20, "Hidden Dungeon",D21,
-		"Ice Dungeon",D22, "Illusion Dungeon",D23, "Issgard Dungeon",D24,
-		"Juperos",D25, "Kiel Dungeon",D26, "Kunlun Dungeon",D27,
-		"Lasagna Dungeon",D28, "Luoyang Dungeon",D29, "Magma Dungeon",D30,
-		"Malangdo Dungeon",D31, "Moscovia Dungeon",D32, "Nidhogg's Dungeon",D33,
-		"Niflheim Dungeon",D34, "Odin Temple",D35, "Orc Dungeon",D36,
-		"Oz Labyrinth Dungeon",D37, "Payon Dungeon",D38, "Prontera Underground",D39,
-		"Pyramids",D40, "Rachel Sanctuary",D41, "Rock Ridge Dungeon",D42,
-		"Rudus Dungeon",D43, "Scaraba Hole",D44, "Sphinx",D45,
-		"Sunken Ship",D46, "Thanatos Tower",D47, "Thor Volcano",D48,
-		"Toy Factory",D49, "Turtle Dungeon",D50, "Umbala Dungeon",D51,
-		"Varmundt's Dungeon",D52, "Verus Area",D53;
+menu	"廢棄研究所 Abandoned Lab Amicitia",D1, "深淵湖 Abyss Lakes",D2, "天安地城 Amatsu Dungeon",D3,
+		"螞蟻洞穴 Anthell",D4, "阿育泰雅地城 Ayothaya Dungeon",D5, "海邊洞穴 Beach Dungeon",D6,
+		"比夫羅斯塔 Bifrost Tower",D7, "生物實驗室 Bio Labs",D8, "布拉基利斯地城 Brasilis Dungeon",D9,
+		"拜楊洞窟 Byalan Dungeon",D10, "鐘塔 Clock Tower",D11, "煤礦 Coal Mines",D12,
+		"下水道 Culvert",D13, "詛咒修道院 Cursed Abbey",D14, "帝瓦他地城 Dewata Dungeon",D15,
+		"艾恩布羅克地城 Einbroch Dungeon",D16, "火焰盆地 Flame Basin",D17, "吉芬尼亞 Gefenia",D18,
+		"吉芬地城 Geffen Dungeon",D19, "古城格拉斯特海姆 Glast Heim",D20, "隱藏地城 Hidden Dungeon",D21,
+		"冰洞窟 Ice Dungeon",D22, "幻影地城 Illusion Dungeon",D23, "伊斯加爾地城 Issgard Dungeon",D24,
+		"朱佩羅斯 Juperos",D25, "基爾工廠地城 Kiel Dungeon",D26, "崑崙地城 Kunlun Dungeon",D27,
+		"拉薩尼亞地城 Lasagna Dungeon",D28, "洛陽地城 Luoyang Dungeon",D29, "熔岩洞窟 Magma Dungeon",D30,
+		"馬朗多地城 Malangdo Dungeon",D31, "莫斯科比亞地城 Moscovia Dungeon",D32, "尼德霍格地城 Nidhogg's Dungeon",D33,
+		"尼芙菲姆地城 Niflheim Dungeon",D34, "奧丁神殿 Odin Temple",D35, "獸人地城 Orc Dungeon",D36,
+		"奧茲迷宮 Oz Labyrinth Dungeon",D37, "培羅地城 Payon Dungeon",D38, "普隆德拉地下道 Prontera Underground",D39,
+		"金字塔 Pyramids",D40, "拉赫聖域 Rachel Sanctuary",D41, "搖滾之丘地城 Rock Ridge Dungeon",D42,
+		"魯都司地城 Rudus Dungeon",D43, "斯卡巴洞穴 Scaraba Hole",D44, "斯芬克斯 Sphinx",D45,
+		"沉沒之船 Sunken Ship",D46, "塔納托斯之塔 Thanatos Tower",D47, "索爾火山 Thor Volcano",D48,
+		"玩具工廠 Toy Factory",D49, "烏龜地城 Turtle Dungeon",D50, "烏姆巴拉地城 Umbala Dungeon",D51,
+		"巴爾蒙特地城 Varmundt's Dungeon",D52, "貝勒斯遺跡 Verus Area",D53;
 
 D1: Restrict("RE");
 	setarray @c[2],253,244,145,278;
@@ -485,9 +486,9 @@ D53: Restrict("RE");
 // --------------------------------------------------
 	Castles:
 // --------------------------------------------------
-menu	"[FE] Aldebaran Castles",C1, "[FE] Geffen Castles",C2, "[FE] Payon Castles",C3,
-    	"[FE] Prontera Castles",C4, "[SE] Arunafeltz Castles",C5, "[SE] Schwarzwald Castles",C6,
-		"[TE] Aldebaran Castles",C7, "[TE] Prontera Castles",C8;
+menu	"[FE] 艾爾帕蘭城堡 Aldebaran Castles",C1, "[FE] 吉芬城堡 Geffen Castles",C2, "[FE] 培羅城堡 Payon Castles",C3,
+    	"[FE] 普隆德拉城堡 Prontera Castles",C4, "[SE] 阿魯納貝茲城堡 Arunafeltz Castles",C5, "[SE] 施瓦茲瓦爾德城堡 Schwarzwald Castles",C6,
+		"[TE] 艾爾帕蘭城堡 Aldebaran Castles",C7, "[TE] 普隆德拉城堡 Prontera Castles",C8;
 
 C1: setarray @c[2],48,83,95,249,142,85,239,242,264,90;
 	Disp("Neuschwanstein:Hohenschwangau:Nuenberg:Wuerzburg:Rothenburg");
@@ -519,9 +520,9 @@ C8: Restrict("RE");
 // --------------------------------------------------
 	Guild_Dungeons:
 // --------------------------------------------------
-menu	"Baldur",G1, "Luina",G2, "Valkyrie",G3, "Britoniah",G4,
-    	"Arunafeltz",G5, "Schwarzwald",G6, "Kafragarten",G7,
-		"Gloria",G8;
+menu	"巴德爾 Baldur",G1, "路依那 Luina",G2, "女武神 Valkyrie",G3, "不列塔尼亞 Britoniah",G4,
+    	"阿魯納貝茲 Arunafeltz",G5, "施瓦茲瓦爾德 Schwarzwald",G6, "卡普拉花園 Kafragarten",G7,
+		"格洛利亞 Gloria",G8;
 
 G1: Restrict("RE",2,3);
 	setarray @c[2],119,93,119,93,120,130;
@@ -549,13 +550,13 @@ G8: Restrict("RE");
 // --------------------------------------------------
 	Instances:
 // --------------------------------------------------
-menu	"Bakonawa Lake",I1, "Bangungot Hospital 2F",I2, "Buwaya Cave",I3,
-		"Devil Tower",I4, "Eclage Interior",I5, "Endless Tower",I6,
-		"Faceworms Nest",I7, "Geffen Magic Tournament",I8, "Ghost Palace",I9,
-		"Hazy Forest",I10, "Horror Toy Factory",I11, "Malangdo Culvert",I12,
-		"Nidhoggur's Nest",I13, "Octopus Cave",I14, "Old Glast Heim",I15,
-		"Orc's Memory",I16, "Sarah and Fenrir",I17, "Sara Memory",I18,
-		"Sealed Shrine",I19, "Wolfchev's Laboratory",I20;
+menu	"巴克諾瓦湖 Bakonawa Lake",I1, "夢魘醫院二樓 Bangungot Hospital 2F",I2, "布哇亞洞穴 Buwaya Cave",I3,
+		"惡魔塔 Devil Tower",I4, "艾克雷奇內部 Eclage Interior",I5, "無盡之塔 Endless Tower",I6,
+		"臉蟲巢穴 Faceworms Nest",I7, "吉芬魔法大會 Geffen Magic Tournament",I8, "幽靈宮殿 Ghost Palace",I9,
+		"迷霧森林 Hazy Forest",I10, "恐怖玩具工廠 Horror Toy Factory",I11, "馬朗多下水道 Malangdo Culvert",I12,
+		"尼德霍格之巢 Nidhoggur's Nest",I13, "章魚洞穴 Octopus Cave",I14, "舊格拉斯特海姆 Old Glast Heim",I15,
+		"獸人記憶 Orc's Memory",I16, "莎拉與芬里爾 Sarah and Fenrir",I17, "莎拉的記憶 Sara Memory",I18,
+		"封印神殿 Sealed Shrine",I19, "沃普雪夫實驗室 Wolfchev's Laboratory",I20;
 
 I1: Restrict("RE");
 	Go("ma_scene01",172,175);
@@ -597,9 +598,9 @@ I20: Restrict("RE");
 // --------------------------------------------------
 	Special:
 // --------------------------------------------------
-menu	"Auction Hall",S1, "Battlegrounds",S2, "Casino",S3, "Dimensional Rift",S4,
-		"Eden Group Headquarters",S5, "Kunlun Arena",S6, "Izlude Arena",S7, 
-		"Monster Race Arena",S8, "Para Market",S9, "Turbo Track",S10;
+menu	"拍賣大廳 Auction Hall",S1, "戰場 Battlegrounds",S2, "賭場 Casino",S3, "次元裂縫 Dimensional Rift",S4,
+		"伊甸園總部 Eden Group Headquarters",S5, "崑崙競技場 Kunlun Arena",S6, "伊斯魯德競技場 Izlude Arena",S7,
+		"怪物競速場 Monster Race Arena",S8, "帕拉市集 Para Market",S9, "極速賽道 Turbo Track",S10;
 
 S1: Go("auction_01",22,68);
 S2: Go("bat_room",154,150);
@@ -1354,6 +1355,7 @@ niflheim,205,179,4	duplicate(Warper)	Warper#nif	811
 pay_arche,42,134,4	duplicate(Warper)	Warper#arc	811
 payon,182,108,4	duplicate(Warper)	Warper#pay	811
 prontera,159,192,4	duplicate(Warper)	Warper#prt	811
+prontera,116,84,4	duplicate(Warper)	Warper#prt02	811
 prt_fild05,279,223,6	duplicate(Warper)	Warper#cul	811
 rachel,135,116,4	duplicate(Warper)	Warper#rac	811
 splendide,205,153,4	duplicate(Warper)	Warper#spl	811

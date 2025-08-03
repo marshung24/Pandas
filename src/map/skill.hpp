@@ -2524,6 +2524,8 @@ enum e_skill {
 	ABR_NET_REPAIR,
 	ABR_NET_SUPPORT,
 	ABR_INFINITY_BUSTER,
+
+	SM_BUFFER_USE = 9901,
 };
 
 /// The client view ids for land skills.

@@ -1,4 +1,4 @@
-//===== rAthena Script =========================================================
+﻿//===== rAthena Script =========================================================
 //= Criatura Academy
 //===== By: ====================================================================
 //= Kisuka (1.0)
@@ -4248,11 +4248,11 @@ iz_ac01,147,50,3	script	Dacquoise#ac	4_COOK,{
 				mes "[Mille Feuille]";
 				mes "Ingredients- ^0000cd1 Clover, 1 Green Herb, 1 Red Herb^000000.";
 				next;
-				cutin "�糪ƽī��.bmp", 3;
+				cutin "�糪ƽī��.bmp", 3;
 				mes "[Dacquoise]";
 				mes "Clover and the Red Herb are dropped by Lunatic or Fabre monsters wandering everywhere on the field outside Izlude.";
 				next;
-				cutin "�ĺ긣ī��.bmp", 3;
+				cutin "�ĺ긣ī��.bmp", 3;
 				mes "[Eclaire]";
 				mes "Green Herbs are dropped by Fabres.";
 				next;
@@ -4274,11 +4274,11 @@ iz_ac01,147,50,3	script	Dacquoise#ac	4_COOK,{
 				mes "[Mille Feuille]";
 				mes "Ingredients are ^0000cd1 Apple & 2 Carrots^000000.";
 				next;
-				cutin "����ī��.bmp", 3;
+				cutin "����ī��.bmp", 3;
 				mes "[Dacquoise]";
 				mes "Apples are dropped by Porings bouncing around the field outside of Izlude.";
 				next;
-				cutin "�糪ƽī��.bmp", 3;
+				cutin "�糪ƽī��.bmp", 3;
 				mes "[Eclaire]";
 				mes "Carrots are given by Lunatics.";
 				next;
@@ -4300,15 +4300,15 @@ iz_ac01,147,50,3	script	Dacquoise#ac	4_COOK,{
 				mes "[Mille Feuille]";
 				mes "Ingredients are ^0000cd1 Jellopy, 1 Fluff, 1 Feather^000000.";
 				next;
-				cutin "����ī��.bmp", 3;
+				cutin "����ī��.bmp", 3;
 				mes "[Dacquoise]";
 				mes "Jellopy are dropped by Porings bouncing around the field of Izlude.";
 				next;
-				cutin "�ĺ긣ī��.bmp", 3;
+				cutin "�ĺ긣ī��.bmp", 3;
 				mes "[Eclaire]";
 				mes "Fluff can be received from Fabre or Lunatic.";
 				next;
-				cutin "�糪ƽī��.bmp", 3;
+				cutin "�糪ƽī��.bmp", 3;
 				mes "[Mille Feuille]";
 				mes "Feathers are dropped by Lunatics or Fabres.";
 				next;
@@ -4330,11 +4330,11 @@ iz_ac01,147,50,3	script	Dacquoise#ac	4_COOK,{
 				mes "[Mille Feuille]";
 				mes "Ingredients are-^0000cd 1 Apple & 1 Clover^000000.";
 				next;
-				cutin "����ī��.bmp", 3;
+				cutin "����ī��.bmp", 3;
 				mes "[Dacquoise]";
 				mes "Apple can be found in Porings in the field outside of Izlude.";
 				next;
-				cutin "�糪ƽī��.bmp", 3;
+				cutin "�糪ƽī��.bmp", 3;
 				mes "[Eclaire]";
 				mes "Clovers are dropped by Lunatics or Fabre in the field outside Izlude.";
 				next;
@@ -5830,11 +5830,11 @@ izlude_d,93,143,3	duplicate(Manufacturing Maniac#0)	Manufacturing Maniac#d	2_M_A
 // - Repairing Blacksmith
 // -----------------------------------------------------------------------------
 izlude,147,131,5	script	Repairing Blacksmith#0	4_F_JOB_BLACKSMITH,5,7,{
-	mes "[Working Blacksmith]";
-	mes "The guy sitting over there has been staring at Wagzak. I was told that only one knife is left after losing all weapons?";
+	mes "[工作的鐵匠]";
+	mes "那邊坐著的那傢伙一直盯著瓦格札克，我聽說失去所有武器後就只剩下一把刀了？";
 	next;
-	mes "[Working Blacksmith]";
-	mes "He can use safe refining... I don't understand why he takes such risks.";
+	mes "[工作的鐵匠]";
+	mes "他可以使用安全煉製……我不明白他為什麼要冒這樣的風險。";
 	close;
 
 OnTouch:
@@ -12823,9 +12823,9 @@ izlude_d,153,126,1	duplicate(Refinery Owner Han#iz)	Refinery Owner Han#iz_d	4_M_
 	.@itemtype = getiteminfo( .@refineitemid, ITEMINFO_TYPE );
 
 	if (.@refinerycnt >= 10) {
-		mes "[Refining Machine Wagjak]";
+		mes "[精煉機瓦格克]";
 		mes "^FF0000- error number 1010 -^000000";
-		mes "At the current version, you can do refining up to level 10.";
+		mes "在當前版本中，您可以將最高到10級的精煉。";
 		close;
 	}
 	if (isbegin_quest(5153) == 1) {

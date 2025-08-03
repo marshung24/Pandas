@@ -1,0 +1,55 @@
+﻿prontera,111,84,5	script	一般秏材商人	100,{
+	mes "[一般秏材商人]";
+	mes "需要什麼商品呢？";
+	callshop "CommonItem01", 1;
+	end;
+}
+
+-	script	common_seller_init	-1,{
+	OnInit:
+		// 初始化空的 shop 商店
+		npcshopdelitem "CommonItem01", 501; // 移除預設垃圾道具
+
+		npcshopadditem "CommonItem01", 23288,100; // 輕量蒼蠅翅膀
+		npcshopadditem "CommonItem01", 12212,100; // 巨大的蒼蠅翅膀
+		npcshopadditem "CommonItem01", 602,100; // 蝴蝶翅膀
+		npcshopadditem "CommonItem01", 611,100; // 放大鏡
+		npcshopadditem "CommonItem01", 607,100; // 天地樹果實
+		npcshopadditem "CommonItem01", 608,100; // 天地樹芽
+		npcshopadditem "CommonItem01", 523,100; // 聖水
+		npcshopadditem "CommonItem01", 522,100; // 瑪絲黛拉果實
+		npcshopadditem "CommonItem01", 525,100; // 萬能藥
+		npcshopadditem "CommonItem01", 526,100; // 蜂膠
+		npcshopadditem "CommonItem01", 645,100; // 集中藥水
+		npcshopadditem "CommonItem01", 656,100; // 覺醒藥水
+		npcshopadditem "CommonItem01", 657,100; // 菠色克藥水
+		npcshopadditem "CommonItem01", 662,100; // 馬牌
+		npcshopadditem "CommonItem01", 678,100; // 毒藥瓶
+		npcshopadditem "CommonItem01", 1025,500; // 蜘蛛絲
+		npcshopadditem "CommonItem01", 715,500; // 黃色魔力礦石
+		npcshopadditem "CommonItem01", 716,500; // 紅色魔力礦石
+		npcshopadditem "CommonItem01", 717,500; // 藍色魔力礦石
+		npcshopadditem "CommonItem01", 990,500; // 火靈礦石
+		npcshopadditem "CommonItem01", 991,500; // 水靈礦石
+		npcshopadditem "CommonItem01", 992,500; // 風靈礦石
+		npcshopadditem "CommonItem01", 993,500; // 地靈礦石
+		npcshopadditem "CommonItem01", 994,500; // 火靈原石
+		npcshopadditem "CommonItem01", 995,500; // 水靈原石
+		npcshopadditem "CommonItem01", 996,500; // 風靈原石
+		npcshopadditem "CommonItem01", 997,500; // 土靈原石
+		npcshopadditem "CommonItem01", 12114,1000; // 火 肯貝特
+		npcshopadditem "CommonItem01", 12115,1000; // 水 肯貝特
+		npcshopadditem "CommonItem01", 12116,1000; // 地 肯貝特
+		npcshopadditem "CommonItem01", 12117,1000; // 風 肯貝特
+		npcshopadditem "CommonItem01", 12118,1000; // 火抵抗藥
+		npcshopadditem "CommonItem01", 12119,1000; // 水抵抗藥
+		npcshopadditem "CommonItem01", 12120,1000; // 地抵抗藥
+		npcshopadditem "CommonItem01", 12121,1000; // 風抵抗藥
+		npcshopadditem "CommonItem01", 12211,1000; // 隨地倉庫使用券
+		npcshopadditem "CommonItem01", 12213,10000; // 技能重置棒
+		npcshopadditem "CommonItem01", 12214,10000; // BOSS雷達
+
+		end;
+}
+
+-	shop	CommonItem01	-1,501:0

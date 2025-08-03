@@ -1,0 +1,24 @@
+﻿prontera,105,63,5	script	卡片(頭部)商人	100,{
+	mes "[卡片(頭部)商人]";
+	mes "需要什麼卡片呢？";
+	callshop "CardHeadItem01", 1;
+	end;
+}
+
+-	script	card_head_seller_init	-1,{
+	OnInit:
+		// 初始化空的 shop 商店
+		npcshopdelitem "CardHeadItem01", 501; // 移除預設垃圾道具
+
+		npcshopadditem "CardHeadItem01", 4586, 100000; // 邪魔馬
+		npcshopadditem "CardHeadItem01", 4528, 100000; // 變種腔棘魚
+		npcshopadditem "CardHeadItem01", 4112, 100000; // 馬爾杜克
+		npcshopadditem "CardHeadItem01", 4366, 100000; // 闇●超魔導師
+		npcshopadditem "CardHeadItem01", 4403, 100000; // 齊爾-D-01
+		npcshopadditem "CardHeadItem01", 4132, 100000; // 蜂后
+		npcshopadditem "CardHeadItem01", 4517, 100000; // 天堂鳥
+
+		end;
+}
+
+-	shop	CardHeadItem01	-1,501:0

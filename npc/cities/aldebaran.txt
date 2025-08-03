@@ -1279,7 +1279,7 @@ aldeba_in,91,244,4	script	卡普拉服務中心#4alde	4_F_KAFRA6,{
 // Kafra Special Reserve Point NPCs
 //============================================================
 // Special Reserve ----------------------------------------------
-aldeba_in,79,161,7	script	卡普拉 職員#reserve1	4_F_KAFRA3,{
+aldeba_in,79,161,7	script	卡普拉職員#reserve1	4_F_KAFRA3,{
 	if (checkweight(1201,1) == 0) {
 		mes "^3355FFWait a minute! Right now,";
 		mes "you're carrying too many items";
@@ -1288,17 +1288,17 @@ aldeba_in,79,161,7	script	卡普拉 職員#reserve1	4_F_KAFRA3,{
 		mes "your things in Kafra Storage.";
 		close;
 	}
-	mes "[卡普拉 職員]";
+	mes "[卡普拉職員]";
 	mes "歡迎, ^6666FF" + strcharinfo(0) + "^000000.  在這里您可以將您的特別儲備點用來兌換一些酷酷的獎勵.";
 	next;
-	mes "[卡普拉 職員]";
+	mes "[卡普拉職員]";
 	mes "每個卡普拉都會和你交易金額不等的儲備點.  我可以交易儲備點從 ^2222FF100 pts 到 3000 pts^000000的物品.";
 	next;
-	mes "[卡普拉 職員]";
+	mes "[卡普拉職員]";
 	if ((MaxWeight - Weight) < 11000) {
 		mes "呃, 但是我認為你現在不能帶太多的東西. 看起來你的背包里面的東西太多了.";
 		next;
-		mes "[卡普拉 職員]";
+		mes "[卡普拉職員]";
 		mes "請把你的東西存入卡普拉倉庫. 想要使用這項服務, 你的背包至少留出 ^FF00001,100^000000 的負重空間";
 		close;
 	}
@@ -1319,7 +1319,7 @@ aldeba_in,79,161,7	script	卡普拉 職員#reserve1	4_F_KAFRA3,{
 		.@choose_sub_select = 1;
 	}
 	if (.@s != 12) {// cancel
-		mes "[卡普拉 職員]";
+		mes "[卡普拉職員]";
 		.@index_points = .@s * 2 - 1;
 		.@index_quantity = .@s * 2;
 		if (.@total < .@select_price[.@index_points]) {
@@ -1336,7 +1336,7 @@ aldeba_in,79,161,7	script	卡普拉 職員#reserve1	4_F_KAFRA3,{
 			if (.@s < 10)
 				getitem .@select_price[0], .@select_price[.@index_quantity];
 			else {
-				mes "[卡普拉 職員]";
+				mes "[卡普拉職員]";
 				if (.@choose_sub_select == 0) {
 					mes "^0000FF第一次抽獎挑戰!!^000000";
 					mes "現在是考驗你運氣的時候了";
@@ -1347,11 +1347,11 @@ aldeba_in,79,161,7	script	卡普拉 職員#reserve1	4_F_KAFRA3,{
 					mes "讓我們看看你今天的運氣. 準備好了嗎?";
 				}
 				next;
-				mes "[卡普拉 職員]";
+				mes "[卡普拉職員]";
 				mes "你要多少次旋轉彩票機? 你可以旋轉1到5次.";
 				next;
 				while( input(.@input,1,5) != 0 ) {
-					mes "[卡普拉 職員]";
+					mes "[卡普拉職員]";
 					mes "哈...?";
 					mes "請你選擇1~5之間的數字.";
 					next;
@@ -1374,11 +1374,11 @@ aldeba_in,79,161,7	script	卡普拉 職員#reserve1	4_F_KAFRA3,{
 					next;
 					.@random_while++;
 				}
-				mes "[卡普拉 職員]";
+				mes "[卡普拉職員]";
 				if (.@choose_sub_select == 0) {
 					mes "呃, 出了什?事! 讓我們看看你贏了什?, 喔, 天那!!";
 					next;
-					mes "[卡普拉 職員]";
+					mes "[卡普拉職員]";
 					if (.@choose_prize <= 10) {
 						getitem 516,100;// Sweet_Potato
 						mes "嗯？四等獎？你得了第四獎！";
@@ -1404,7 +1404,7 @@ aldeba_in,79,161,7	script	卡普拉 職員#reserve1	4_F_KAFRA3,{
 				else {
 					mes "好像有什?東西出來了！可能是什?呢？哦，你獲得了…";
 					next;
-					mes "[卡普拉 職員]";
+					mes "[卡普拉職員]";
 					if (.@choose_prize <= 10) {
 						getitem 501,100;// Red_Potion
 						mes "四等獎...?!";
@@ -1435,12 +1435,12 @@ aldeba_in,79,161,7	script	卡普拉 職員#reserve1	4_F_KAFRA3,{
 			next;
 		}
 	}
-	mes "[卡普拉 職員]";
+	mes "[卡普拉職員]";
 	mes "好吧。請使用我們的服務，收集更多的特殊保留點，以獲得更好的回報。謝謝惠顧。";
 	close;
 }
 
-aldeba_in,88,161,3	script	卡普拉 職員#reserve2	4_F_KAFRA3,{
+aldeba_in,88,161,3	script	卡普拉職員#reserve2	4_F_KAFRA3,{
 	mes "[卡普拉  職員]";
 	mes "歡迎光臨~ "+strcharinfo(0)+" 顧客";
 	mes "現在我們卡普拉中心, 為了顧客們特別舉辦感謝活動";
@@ -1453,12 +1453,12 @@ aldeba_in,88,161,3	script	卡普拉 職員#reserve2	4_F_KAFRA3,{
 	mes "請問您要參加嗎?";
 	next;
 	if(select("我要參加:我不參加")==1) {
-		mes "[卡普拉 職員]";
+		mes "[卡普拉職員]";
 		if ((MaxWeight - Weight) < 11000) {
 			mes "....喔 親愛的... 你這是帶了多少東西?...?";
 			mes "我想你拿不下我所給你的獎勵~";
 			next;
-			mes "[卡普拉 職員]";
+			mes "[卡普拉職員]";
 			mes "請把你的東西存入卡普拉倉庫. 想要使用這項服務, 你的背包至少留出 ^FF000011,000^000000 的負重空間";
 			close;
 
@@ -1469,7 +1469,7 @@ aldeba_in,88,161,3	script	卡普拉 職員#reserve2	4_F_KAFRA3,{
 		setarray .@points[1],5000,7000,10000;
 		.@s = select( "5000p = 第1階段, 機會機會!", "7000p = 第2階段, 機會機會!", "10000p = 第3階段, 機會機會!", "取消" );
 		if (.@s != 4) {
-			mes "[卡普拉 職員]";
+			mes "[卡普拉職員]";
 			if (RESRVPTS < .@points[.@s]) {
 				mes "[卡普拉  職員]";
 				mes "對不起~ 顧客~";
@@ -1494,21 +1494,21 @@ aldeba_in,88,161,3	script	卡普拉 職員#reserve2	4_F_KAFRA3,{
 			else if (.@sound_word == 3)
 				mes "'咕嚕.. 咕嚕.. 當啷!'";
 			next;
-			mes "[卡普拉 職員]";
+			mes "[卡普拉職員]";
 			mes "要出現了~ 讓我們看看你獲得了什?~";
 			mes "猜~猜~是~什~?~";
 			next;
-			mes "[卡普拉 職員]";
+			mes "[卡普拉職員]";
 			mes "^FF0000噢, 我的天那! 這是!!^000000";
 			next;
-			mes "[卡普拉 職員]";
+			mes "[卡普拉職員]";
 			.@choose_prize = rand(1,20);
 			if (.@s == 1) {
 				if (.@choose_prize < 15) {
 					getitem 501,150;// Red_Potion
 					mes "太遺憾了！你得了第四獎！獎品是 ^00FF00150 紅色藥水~^000000";
 					next;
-					mes "[卡普拉 職員]";
+					mes "[卡普拉職員]";
 					mes "哇~ 150藥水！足夠和你的朋友分享了~";
 				}
 				else if (.@choose_prize < 18) {
@@ -1517,7 +1517,7 @@ aldeba_in,88,161,3	script	卡普拉 職員#reserve2	4_F_KAFRA3,{
 					mes "三等獎!";
 					mes "獎勵是 ^00FF0015 集中藥水~^000000";
 					next;
-					mes "[卡普拉 職員]";
+					mes "[卡普拉職員]";
 					mes "當我們需要專注於某事時，我們總是使用它。然而，過量對身體不好~~";
 				}
 				else if (.@choose_prize < 20) {
@@ -1526,7 +1526,7 @@ aldeba_in,88,161,3	script	卡普拉 職員#reserve2	4_F_KAFRA3,{
 					mes "二等獎~~";
 					mes "獎勵是 ^00FF003 藍色藥水~^000000";
 					next;
-					mes "[卡普拉 職員]";
+					mes "[卡普拉職員]";
 					mes "比集中藥劑好！過量對身體不好~";
 				}
 				else if (.@choose_prize == 20) {
@@ -1534,7 +1534,7 @@ aldeba_in,88,161,3	script	卡普拉 職員#reserve2	4_F_KAFRA3,{
 					mes "哇~！第一個…第一！！！恭喜你獲得了第一名~ ~ ~獎品是";
 					mes "你的獎品是 ^00FF001 天地樹芽~^000000";
 					next;
-					mes "[卡普拉 職員]";
+					mes "[卡普拉職員]";
 					mes "你今天的運氣真好. ";
 				}
 			}
@@ -1545,7 +1545,7 @@ aldeba_in,88,161,3	script	卡普拉 職員#reserve2	4_F_KAFRA3,{
 					mes "你獲得了四等獎!!";
 					mes "獎品是 ^00FF0010 白色藥水~^000000";
 					next;
-					mes "[卡普拉 職員]";
+					mes "[卡普拉職員]";
 					mes "魔藥中最偉大的！在昏倒之前使用它~";
 				}
 				else if (.@choose_prize < 18) {
@@ -1554,7 +1554,7 @@ aldeba_in,88,161,3	script	卡普拉 職員#reserve2	4_F_KAFRA3,{
 					mes "三等獎!";
 					mes "你的獎品是 ^00FF0015 覺醒藥水~^000000";
 					next;
-					mes "[卡普拉 職員]";
+					mes "[卡普拉職員]";
 					mes "覺醒藥水比集中藥劑好！過量對身體不好~~";
 				}
 				else if (.@choose_prize < 20) {
@@ -1563,7 +1563,7 @@ aldeba_in,88,161,3	script	卡普拉 職員#reserve2	4_F_KAFRA3,{
 					mes "二等獎~~";
 					mes "獎品是 ^00FF0010 菠色克藥水~^000000";
 					next;
-					mes "[卡普拉 職員]";
+					mes "[卡普拉職員]";
 					mes "過量可能導致瘋狂~";
 				}
 				else if (.@choose_prize == 20) {
@@ -1574,7 +1574,7 @@ aldeba_in,88,161,3	script	卡普拉 職員#reserve2	4_F_KAFRA3,{
 					mes "獎品是 ^00FF003 天地樹果實~^000000";
 					mes "獎品是 ^00FF002 天地樹芽~^000000";
 					next;
-					mes "[卡普拉 職員]";
+					mes "[卡普拉職員]";
 					mes "你今天的運氣真好. ";
 				}
 			}
@@ -1585,7 +1585,7 @@ aldeba_in,88,161,3	script	卡普拉 職員#reserve2	4_F_KAFRA3,{
 					mes "你獲得了四等獎!!";
 					mes "獎品是 ^00FF0010 白色藥水~^000000";
 					next;
-					mes "[卡普拉 職員]";
+					mes "[卡普拉職員]";
 					mes "魔藥中最偉大的！在昏倒之前使用它~";
 				}
 				else if (.@choose_prize < 18) {
@@ -1594,7 +1594,7 @@ aldeba_in,88,161,3	script	卡普拉 職員#reserve2	4_F_KAFRA3,{
 					mes "三等獎!";
 					mes "你的獎品是 ^00FF0010 藍色藥水~^000000";
 					next;
-					mes "[卡普拉 職員]";
+					mes "[卡普拉職員]";
 					mes "當你精神失落的時候, 你可以嘗試使用它. ";
 				}
 				else if (.@choose_prize < 20) {
@@ -1605,7 +1605,7 @@ aldeba_in,88,161,3	script	卡普拉 職員#reserve2	4_F_KAFRA3,{
 					mes "獎品是 ^00FF001 天地樹芽~^000000";
 					mes "獎品是 ^00FF0010 蜂膠~^000000";
 					next;
-					mes "[卡普拉 職員]";
+					mes "[卡普拉職員]";
 					mes "這是多?健康的食物啊!~";
 				}
 				else if (.@choose_prize == 20) {
@@ -1616,7 +1616,7 @@ aldeba_in,88,161,3	script	卡普拉 職員#reserve2	4_F_KAFRA3,{
 					mes "獎品是 ^00FF003 天地樹果實~^000000";
 					mes "獎品是 ^00FF002 天地樹芽~^000000";
 					next;
-					mes "[卡普拉 職員]";
+					mes "[卡普拉職員]";
 					mes "你今天的運氣真好~";
 				}
 			}
@@ -1624,7 +1624,7 @@ aldeba_in,88,161,3	script	卡普拉 職員#reserve2	4_F_KAFRA3,{
 			close;
 		}
 	}
-	mes "[卡普拉 職員]";
+	mes "[卡普拉職員]";
 	mes "這樣就好了~";
 	mes "收集更多的~更多的儲備點~感謝您使用卡普拉公司的服務~ ~";
 	close;
